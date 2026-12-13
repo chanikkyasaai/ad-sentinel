@@ -1,0 +1,102 @@
+{
+  "frDoc": "2026-20722",
+  "adNumber": "2026-21-02",
+  "effectiveDate": "2026-10-26",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "MBB-BK 117 C-1"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 1,
+            "unit": "days",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "MBB-BK 117 C-1",
+        "serialNumber": "7520",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All MBB-BK 117 C-1 helicopters"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "MBB-BK 117 C-2",
+        "serialNumber": "9100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "C-2 not named; only C-1"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "MBB-BK 117 C-1",
+        "serialNumber": "7601",
+        "installedParts": [
+          {
+            "partNumber": "117-820099",
+            "serialNumber": "A1",
+            "manufactureDate": "2015-01-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "P/N 117-820014 appears only in required actions (g)(1), not in (c); applicability is all C-1 regardless of installed parts"
+    }
+  ],
+  "notes": "(g)(1) is 'before the first flight of each day' (daily pre-flight play check, may be done by pilot) - encoded as immediate initial with 1-day repeat; no hours stated. (g)(2) is conditional on play found. (h) mentions EASA AD 2026-0152 but it does not define applicability."
+}

@@ -1,0 +1,26 @@
+{
+  "frDoc": "2021-07422",
+  "adNumber": "2021-08-15",
+  "effectiveDate": "2021-05-17",
+  "productType": "appliance",
+  "applicability": {
+    "models": ["GMN-00962"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["011-02571-0( )"],
+    "byReference": [],
+    "otherConditions": ["GTS processor unit with software version 3.13 or earlier, except software version 3.12.1", "installed on airplanes certificated in any category", "marketed as GTS 825, GTS 855, or GTS 8000"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(f)", "initial": [{"amount":24,"unit":"months","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"appliance","model":"GMN-00962","partNumber":"011-02571-00","serialNumber":"4A1001234","installedParts":[],"modifications":[]}, "expected": "NEEDS_REVIEW", "why": "model and P/N match the 011-02571-0( ) family, but installed software version (3.13 or earlier except 3.12.1) is not recorded" },
+    { "asset": {"kind":"appliance","model":"GTX 345","partNumber":"011-03383-00","serialNumber":"5B2000001","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "different Garmin unit and P/N" },
+    { "asset": {"kind":"appliance","model":"GMN-00962","partNumber":"011-02571-10","serialNumber":"4A1009999","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "P/N 011-02571-10 is outside the 011-02571-0( ) dash-number family (edge of wildcard)" }
+  ],
+  "notes": "Appliance AD; model GMN-00962 named in (c); marketing names GTS 825/855/8000 kept in otherConditions. P/N wildcard 011-02571-0( ) means any single dash suffix after -0. Applicability hinges on software version which is not an asset field, so no definitive APPLIES case. Interpretation of 011-02571-10 as outside the wildcard is mine (the parenthetical follows '-0')."
+}

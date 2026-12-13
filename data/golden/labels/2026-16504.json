@@ -1,0 +1,33 @@
+{
+  "frDoc": "2026-16504",
+  "adNumber": "2026-16-06",
+  "effectiveDate": "2026-09-17",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["767-300", "767-300F"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": ["provisioned for blended winglets modified in accordance with STC ST01920SE, with or without winglets installed"]
+  },
+  "supersedes": ["2018-11-14"],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(k)",
+        "initial": [{ "amount": 3000, "unit": "cycles", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "767-300", "serialNumber": "24875", "installedParts": [], "modifications": ["STC ST01920SE"] }, "expected": "APPLIES", "why": "767-300 modified per STC ST01920SE (with or without winglets installed)" },
+    { "asset": { "kind": "aircraft", "model": "767-200", "serialNumber": "22681", "installedParts": [], "modifications": ["STC ST01920SE"] }, "expected": "NOT_APPLICABLE", "why": "767-200 not listed" },
+    { "asset": { "kind": "aircraft", "model": "767-300F", "serialNumber": "33404", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Listed model but STC ST01920SE provisioning not recorded" }
+  ],
+  "notes": "Group 1-4 definitions and most compliance times (initial and repetitive) are in APB SB AP767-57-010 (Rev 11/Rev 14) and AP767-57-014 paragraph 1.E.; those groups govern actions, not overall applicability. Only (k) (Group 3, new) has an FAA-stated term: SB time or within 3,000 flight cycles after effective date, whichever later; the SB term is not encoded. Retained (g)(2) has 'SB time or within 6 months after July 10, 2018, whichever later'. (j)(3) post-repair Part 3 HFEC: 6,000 FC or 18,000 FH after Part 2 repair, whichever first. '767-300 and -300F series' expanded to 767-300 and 767-300F; whether 767-300ER marketing variants map to 767-300 is not addressed."
+}

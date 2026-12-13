@@ -1,0 +1,68 @@
+{
+  "frDoc": "2026-15467",
+  "adNumber": "2026-15-07",
+  "effectiveDate": "2026-09-03",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PC-12/47E"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "2001",
+          "to": "2999"
+        }
+      ],
+      "list": [
+        "1720"
+      ],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47E",
+        "serialNumber": "2001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N at lower boundary of 2001 through 2999"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47E",
+        "serialNumber": "1721",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N 1721 neither 1720 nor in 2001-2999"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47E",
+        "serialNumber": "1720",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N 1720 individually listed"
+    }
+  ],
+  "notes": "Compliance per EASA AD 2025-0201 (POH temporary revision); owner/pilot may perform. No compliance times stated directly in FAA text."
+}

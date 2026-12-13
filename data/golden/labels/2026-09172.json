@@ -1,0 +1,62 @@
+{
+  "frDoc": "2026-09172",
+  "adNumber": "2026-08-52",
+  "effectiveDate": "2026-05-26",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "EMB-545",
+      "EMB-550"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-550",
+        "serialNumber": "55000123",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all EMB-550 airplanes"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-505",
+        "serialNumber": "50500123",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "EMB-505 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-545",
+        "serialNumber": "55000050",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all EMB-545 airplanes, no serial restriction"
+    }
+  ],
+  "notes": "Emergency AD 2026-08-52 issued April 20, 2026, effective on receipt for those with actual notice; 2026-05-26 for others. Compliance per ANAC Emergency AD 2026-04-02 with exceptions in (h) (before-further-flight replacement on OPC failure; report within 10 days). Pitch trim actuator P/N 492600-1017 mentioned in actions only, not applicability."
+}

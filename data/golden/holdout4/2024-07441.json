@@ -1,0 +1,90 @@
+{
+  "frDoc": "2024-07441",
+  "adNumber": "2024-07-03",
+  "effectiveDate": "2024-04-24",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DA 62"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "62.C001",
+          "to": "62.C044"
+        },
+        {
+          "from": "62.008",
+          "to": "62.203"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 30,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 62",
+        "serialNumber": "62.100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "serial within 62.008-62.203"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 62",
+        "serialNumber": "62.204",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "serial above 62.203"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 62",
+        "serialNumber": "62.C044",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "upper boundary of 62.C001-62.C044, inclusive"
+    }
+  ],
+  "notes": "Two serial ranges with different prefixes (62.Cxxx and 62.xxx). Torque correction before further flight is conditional on the records review. Combinator is 'whichever occurs later'."
+}

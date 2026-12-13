@@ -1,0 +1,29 @@
+{
+  "frDoc": "2023-11136",
+  "adNumber": "2023-09-07",
+  "effectiveDate": "2023-06-29",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["S-92A"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["92104-15011-042","92104-15011-043"],
+    "byReference": [],
+    "otherConditions": ["main rotor stationary swashplate assembly P/N 92104-15011-042 or -043 installed"]
+  },
+  "supersedes": ["2022-02-01"],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(h)(1)", "initial": [{"amount":50,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [{"amount":50,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(h)(2)", "initial": [{"amount":50,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [{"amount":50,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(h)(3)", "initial": [{"amount":50,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [{"amount":50,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(h)(4)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"S-92A","serialNumber":"920150","installedParts":[{"partNumber":"92104-15011-043","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "S-92A with swashplate P/N 92104-15011-043 installed" },
+    { "asset": {"kind":"aircraft","model":"S-76D","serialNumber":"761010","installedParts":[{"partNumber":"92104-15011-043","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "S-76D not listed" },
+    { "asset": {"kind":"aircraft","model":"S-92A","serialNumber":"920300","installedParts":[{"partNumber":"92104-15011-044","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "parts recorded; swashplate dash -044 not affected (only -042/-043)" }
+  ],
+  "notes": "(h)(1) retained: 50 h TIS from February 18, 2022 (effective date of superseded AD 2022-02-01, NOT this AD) - recorded as EFFECTIVE_DATE basis for lack of a fixed-date basis; applies only to swashplates with >=1,600 total h. (h)(3) only for swashplates >=8,600 h (26,500 lb MGW) or >=3,300 h (27,700 lb MGW). Before-further-flight removals in (h)(1), (h)(2), (h)(4) are conditional on findings."
+}

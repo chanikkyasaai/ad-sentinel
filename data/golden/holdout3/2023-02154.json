@@ -1,0 +1,141 @@
+{
+  "frDoc": "2023-02154",
+  "adNumber": "2023-01-08",
+  "effectiveDate": "2023-03-09",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "TAE 125-02-99",
+      "TAE 125-02-114"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "Continental Aerospace Technologies GmbH SB CG 125-1027 P1, Revision 1"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1) Table 1 Group 1, 100 FHs or less",
+        "initial": [
+          {
+            "amount": 115,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1) Table 1 Group 1, more than 100 FHs",
+        "initial": [
+          {
+            "amount": 15,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1) Table 1 Group 2, 100 FHs or less",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1) Table 1 Group 2, more than 100 FHs",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "TAE 125-02-99",
+        "serialNumber": "02-01-12345",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; engine S/N effectivity defined by SB CG 125-1027 P1"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "TAE 125-01",
+        "serialNumber": "01-01-0999",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "TAE 125-01 not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "TAE 125-02-114",
+        "serialNumber": "02-02-04567",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Continental Aerospace Technologies GmbH SB CG 125-1027 P1, Revision 1": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and S/N confirmed in SB Models Affected"
+    }
+  ],
+  "notes": "(g)(1) uses Table 1 with four rows by Group (1 = single-engine install, or twin with affected studs on both engines; 2 = twin with affected studs on one engine) and FH since new at effective date; each row also has 'or during the next scheduled maintenance, whichever occurs first' (not encodable), so FIRST with one numeric term. FHs since new = since first installation on an airplane. Rows labelled with sub-labels of (g)(1). (g)(2) before further flight for engines not installed on an airplane. Actions apply only if studs P/N 05-7211-K009801 with listed batch numbers are installed."
+}

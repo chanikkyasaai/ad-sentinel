@@ -1,0 +1,80 @@
+{
+  "frDoc": "2026-10487",
+  "adNumber": "2026-10-08",
+  "effectiveDate": "2026-07-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "ATR42-500"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "Original airworthiness certificate or original export certificate of airworthiness issued on or before November 22, 2024"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR42-500",
+        "serialNumber": "0650",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2010-03-01"
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; original CofA issue date not recorded (manufactureDate alone does not establish it)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR72-212A",
+        "serialNumber": "1100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR42-500",
+        "serialNumber": "1350",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2025-06-01"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "manufactured after 2024-11-22, so original CofA cannot have been issued on or before that date"
+    }
+  ],
+  "notes": "(b) says this AD 'affects' AD 2024-19-02 (terminates certain tasks per (j)); it does not supersede it, so supersedes is empty. Program revision within 90 days after effective date per (h)(2); task initial times are per EASA AD 2025-0045 limitations or 90 days, whichever later. Applicability itself is not by reference (closed model + CofA date)."
+}

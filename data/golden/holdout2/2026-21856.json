@@ -1,0 +1,65 @@
+{
+  "frDoc": "2026-21856",
+  "adNumber": "2026-22-01",
+  "effectiveDate": "2026-11-12",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "AS350B2",
+      "AS350B3",
+      "AS355N",
+      "AS355NP",
+      "EC130B4"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EC130B4",
+        "serialNumber": "7900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All EC130B4 helicopters"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EC130T2",
+        "serialNumber": "8100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "EC130T2 not named (only EC130B4)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AS350B1",
+        "serialNumber": "2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "AS350B1 not named; only AS350B2/B3 of the AS350 family"
+    }
+  ],
+  "notes": "All times via EASA AD 2026-0146 (cargo hook inspections; 'sling cycle' defined in (g)(2)). Applicability is 'all' of the listed models though the EASA AD actions likely only concern helicopters with a cargo hook installed."
+}

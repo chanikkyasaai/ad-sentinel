@@ -1,0 +1,71 @@
+{
+  "frDoc": "2026-15936",
+  "adNumber": "2026-15-11",
+  "effectiveDate": "2026-09-10",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "737-8",
+      "737-9",
+      "737-8200"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "Boeing Alert Requirements Bulletin 737-53A1408 RB"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "737-8200",
+        "serialNumber": "62001",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Boeing Alert Requirements Bulletin 737-53A1408 RB": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "737-8200 listed and RB effectivity confirmed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "737-800",
+        "serialNumber": "30001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "737-800 (NG) not named; only 737-8, -9, -8200"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "737-9",
+        "serialNumber": "43900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Model listed but affected airplanes defined by Boeing RB 737-53A1408 RB; no confirmation recorded"
+    }
+  ],
+  "notes": "Compliance times are in the RB 'Compliance' paragraph; (h)(1) substitutes AD effective date for RB original issue date."
+}

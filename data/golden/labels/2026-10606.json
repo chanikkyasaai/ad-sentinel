@@ -1,0 +1,44 @@
+{
+  "frDoc": "2026-10606",
+  "adNumber": "2026-10-02",
+  "effectiveDate": "2026-07-02",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["HA-420"],
+    "serials": { "all": false, "ranges": [{ "from": "42000012", "to": "42000230" }], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [{ "amount": 30, "unit": "days", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          { "amount": 6000, "unit": "cycles", "basis": "SINCE_NEW" },
+          { "amount": 30, "unit": "days", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "HA-420", "serialNumber": "42000100", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "HA-420 S/N within 42000012-42000230" },
+    { "asset": { "kind": "aircraft", "model": "HA-420", "serialNumber": "42000231", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "S/N above 42000230" },
+    { "asset": { "kind": "aircraft", "model": "HA-420", "serialNumber": "42000012", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "Lower boundary of inclusive range" }
+  ],
+  "notes": "(g)(1) ALS revision within 30 days. (g)(2) initial compliance for SB-420-53-009 actions: before 6,000 total flights ('flights' encoded as cycles) or within 30 days after effective date, whichever later. Any repetitive intervals are defined in the SB/ALS, not stated in the FAA text."
+}

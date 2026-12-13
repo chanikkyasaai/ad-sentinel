@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-21854",
+  "adNumber": "2026-21-10",
+  "effectiveDate": "2026-11-12",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["SA 365 N"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "SA 365 N", "serialNumber": "6012", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "all SA 365 N helicopters" },
+    { "asset": { "kind": "aircraft", "model": "AS 365 N3", "serialNumber": "6801", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "AS 365 N3 not listed" },
+    { "asset": { "kind": "aircraft", "model": "SA 365 N1", "serialNumber": "6250", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "SA 365 N1 is a separate type-certificated model; (c) names only SA 365 N" }
+  ],
+  "notes": "(c) names only 'SA 365 N' (no other Dauphin variants). An asset recorded as 'SA365N' (no spaces) should be treated as the same model. Compliance by reference to EASA AD 2026-0029."
+}

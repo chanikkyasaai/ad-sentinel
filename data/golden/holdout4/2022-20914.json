@@ -1,0 +1,37 @@
+{
+  "frDoc": "2022-20914",
+  "adNumber": "2022-20-14",
+  "effectiveDate": "2022-12-27",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["204B","205A","205A-1","205B","210","212","412","412CF","412EP","HH-1K","SW205A-1","TH-1F","TH-1L","UH-1A","UH-1B","UH-1E","UH-1F","UH-1H","UH-1L","UH-1P"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)", "initial": [{"amount":3000,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [{"amount":3000,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(i)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(ii)(A)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(ii)(B)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(iii)(A)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(iii)(B)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(iv)(A)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(iv)(B)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(2)(i)", "initial": [{"amount":300,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(2)(ii)", "initial": [{"amount":6300,"unit":"hours","basis":"SINCE_NEW"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(2)(iii)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(3)", "initial": [], "initialCombinator": "SINGLE", "repeat": [{"amount":6000,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"412EP","serialNumber":"36500","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "Bell 412EP listed, all serials" },
+    { "asset": {"kind":"aircraft","model":"407","serialNumber":"53000","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "Bell 407 not listed" },
+    { "asset": {"kind":"aircraft","model":"412EPI","serialNumber":"36600","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "near-miss: 412EPI is not among 412, 412CF, 412EP" }
+  ],
+  "notes": "All hour times are TIS accumulated by the main transmission (component hours), not airframe. (g)(2)(i) applies if transmission >=6,000 total h (unless FPI done within last 6,000 h); (g)(2)(ii) if <6,000 h (6,300 total h on transmission). Before-further-flight items in (g)(1)(i)-(iv) and (g)(2)(iii) are conditional on findings. Restricted-category models listed regardless of TC holder; SW204/SW204HP = UH-1B and SW205 = UH-1H per notes (not added as separate models)."
+}

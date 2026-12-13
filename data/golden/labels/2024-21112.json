@@ -1,0 +1,36 @@
+{
+  "frDoc": "2024-21112",
+  "adNumber": "2024-15-09",
+  "effectiveDate": "2024-10-22",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["525", "525A", "525B"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": ["with Tamarack active technology load alleviation system (ATLAS) winglets installed in accordance with Supplemental Type Certificate No. SA03842NY"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          { "amount": 60, "unit": "hours", "basis": "EFFECTIVE_DATE" },
+          { "amount": 6, "unit": "months", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "525", "serialNumber": "525-0400", "installedParts": [], "modifications": ["STC SA03842NY"] }, "expected": "APPLIES", "why": "Model 525 with STC SA03842NY (Tamarack ATLAS winglets) recorded" },
+    { "asset": { "kind": "aircraft", "model": "525C", "serialNumber": "525C-0100", "installedParts": [], "modifications": ["STC SA03842NY"] }, "expected": "NOT_APPLICABLE", "why": "Model 525C is not listed" },
+    { "asset": { "kind": "aircraft", "model": "525A", "serialNumber": "525A-0100", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Listed model but STC SA03842NY installation status not recorded" }
+  ],
+  "notes": "Applicability depends on STC SA03842NY (Tamarack ATLAS winglets) installation. Model designations written as in AD (525, 525A, 525B)."
+}

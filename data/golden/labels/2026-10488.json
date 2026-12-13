@@ -1,0 +1,86 @@
+{
+  "frDoc": "2026-10488",
+  "adNumber": "2026-10-09",
+  "effectiveDate": "2026-07-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "ATR72-101",
+      "ATR72-102",
+      "ATR72-201",
+      "ATR72-202",
+      "ATR72-211",
+      "ATR72-212",
+      "ATR72-212A"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "original airworthiness certificate or original export certificate of airworthiness issued on or before November 22, 2024"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR72-212A",
+        "serialNumber": "1100",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2015-03-01"
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; applicability depends on original airworthiness certificate issue date (on or before 2024-11-22), which is not a recorded field (manufacture date is only a proxy)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR42-500",
+        "serialNumber": "0800",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "ATR42 models not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR72-212A",
+        "serialNumber": "1750",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2025-06-01"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "manufactured after 2024-11-22, so its original airworthiness certificate cannot have been issued on or before 2024-11-22"
+    }
+  ],
+  "notes": "(b) says this AD 'affects' AD 2024-24-06 (partial terminating action per (j)), it does not supersede it, so supersedes is empty. Compliance per EASA AD 2025-0046 paragraph (3) with FAA exceptions: program revision within 90 days after effective date; initial task times at the EASA limitations or within 90 days after effective date, whichever later. EASA AD 2025-0046 defines actions, not affected products. Edge case assumes airworthiness certificate cannot predate manufacture."
+}

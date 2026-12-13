@@ -1,0 +1,324 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 225 (Tuesday, November 24, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 225 (Tuesday, November 24, 2026)]
+[Rules and Regulations]
+[Pages 75752-75754]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-23873]
+
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-7239; Project Identifier MCAI-2025-01804-R; 
+Amendment 39-23524; AD 2026-23-07]
+RIN 2120-AA64
+
+
+Airworthiness Directives; Airbus Helicopters
+
+AGENCY: Federal Aviation Administration (FAA), DOT.
+
+ACTION: Final rule.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The FAA is adopting a new airworthiness directive (AD) for 
+certain Airbus Helicopters Model H160-B helicopters. This AD was 
+prompted by a determination that a gap without fire-resistant sealant 
+(sealant) may be present in the cargo bay near the fuel segregation 
+box. This AD requires inspecting for any missing sealant and, depending 
+on findings, corrective action. The FAA is issuing this AD to address 
+the unsafe condition on these products.
+
+DATES: This AD is effective December 29, 2026.
+    The Director of the Federal Register approved the incorporation by 
+reference of a certain publication listed in this AD as of December 29, 
+2026.
+
+ADDRESSES: 
+    AD Docket: You may examine the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-7239; or in person at Docket Operations between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays. The AD 
+docket contains this final rule, the mandatory continuing airworthiness 
+information (MCAI), any comments received, and other information. The 
+address for Docket Operations is U.S. Department of Transportation, 
+Docket Operations, M-30, West Building Ground Floor, Room W12-140, 1200 
+New Jersey Avenue SE, Washington, DC 20590.
+    Material Incorporated by Reference:
+
+[[Page 75753]]
+
+    <bullet> For European Union Aviation Safety Agency (EASA) material 
+identified in this AD, contact EASA, Konrad-Adenauer-Ufer 3, 50668 
+Cologne, Germany; phone: +49 221 8999 000; email: <a href="/cdn-cgi/l/email-protection#0c4d487f4c696d7f6d2269797e637c6d226979"><span class="__cf_email__" data-cfemail="77363304371216041659120205180716591202">[email&#160;protected]</span></a>; 
+website: easa.europa.eu. You may find the EASA material on the EASA 
+website at ad.easa.europa.eu.
+    <bullet> You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 10101 Hillwood Parkway, 
+Fort Worth, TX 76177. For information on the availability of this 
+material at the FAA, call (817) 222-5110. It is also available at 
+<a href="http://regulations.gov">regulations.gov</a> under Docket No. FAA-2026-7239.
+
+FOR FURTHER INFORMATION CONTACT: Waqar Shah, Aviation Safety Engineer, 
+FAA, 1600 Stewart Avenue, Suite 410, Westbury, NY 11590; phone: (316) 
+946-4120; email: <a href="/cdn-cgi/l/email-protection#2552445444570b4d0b564d444d654344440b424a53"><span class="__cf_email__" data-cfemail="394e5848584b1751174a515851795f5858175e564f">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION:
+
+Background
+
+    The FAA issued a notice of proposed rulemaking (NPRM) to amend 14 
+CFR part 39 by adding an AD that would apply to certain Airbus 
+Helicopters Model H160-B helicopters. The NPRM was published in the 
+Federal Register on August 14, 2026 (91 FR 52551). The NPRM was 
+prompted by an MCAI, issued by EASA, which is the Technical Agent for 
+the Member States of the European Union. EASA issued EASA AD 2025-0279, 
+dated December 10, 2025 (EASA AD 2025-0279) (also referred to as the 
+MCAI). The MCAI states that it has been determined that a gap without 
+sealant may be present in the cargo bay near the fuel segregation box 
+on certain helicopters. This condition, if not detected and corrected, 
+could jeopardize the fire-resistant characteristic of the cargo 
+compartment, which could result in reduced control of the helicopter in 
+case of fire.
+    In the NPRM, the FAA proposed to require inspecting for any missing 
+sealant and, depending on findings, corrective action. The FAA is 
+issuing this AD to address the unsafe condition on these products.
+    You may examine the MCAI in the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-7239.
+
+Discussion of Final Airworthiness Directive
+
+Comments
+
+    The FAA received no comments on the NPRM or on the determination of 
+the costs.
+
+Conclusion
+
+    These products have been approved by the civil aviation authority 
+of another country and are approved for operation in the United States. 
+Pursuant to the FAA's bilateral agreement with this State of Design 
+Authority, that authority has notified the FAA of the unsafe condition 
+described in the MCAI referenced above. The FAA reviewed the relevant 
+data, considered any comments received, and determined that air safety 
+requires adopting this AD as proposed. Accordingly, the FAA is issuing 
+this AD to address the unsafe condition on these products. Except for 
+minor editorial changes, this AD is adopted as proposed in the NPRM. 
+None of the changes will increase the economic burden on any operator.
+
+Material Incorporated by Reference Under 1 CFR Part 51
+
+    The FAA reviewed EASA AD 2025-0279, which specifies procedures for 
+inspecting the frame four right side upper corner of the cargo bay for 
+any missing sealant, and if there is any missing sealant, applying 
+sealant.
+    This material is reasonably available because the interested 
+parties have access to it through their normal course of business or by 
+means identified in the ADDRESSES section.
+
+Costs of Compliance
+
+    The FAA estimates that this AD affects 13 helicopters of U.S. 
+registry.
+    The FAA estimates the following costs to comply with this AD:
+
+                                                 Estimated Costs
+----------------------------------------------------------------------------------------------------------------
+                                                                                     Cost per      Cost on U.S.
+                Action                         Labor cost           Parts cost        product        operators
+----------------------------------------------------------------------------------------------------------------
+Inspect for missing sealant...........  1 work-hour x $85 per                 $0             $85          $1,105
+                                         hour = $85.
+----------------------------------------------------------------------------------------------------------------
+
+    The FAA estimates the following costs to do any repairs that will 
+be required based on the results of the inspection. The agency has no 
+way of determining the number of helicopters that might need these 
+repairs.
+
+                                               On-Condition Costs
+----------------------------------------------------------------------------------------------------------------
+                   Action                              Labor cost              Parts cost      Cost per product
+----------------------------------------------------------------------------------------------------------------
+Apply sealant..............................  1 work-hour x $85 per hour =                $78                $163
+                                              $85.
+----------------------------------------------------------------------------------------------------------------
+
+Authority for This Rulemaking
+
+    Title 49 of the United States Code specifies the FAA's authority to 
+issue rules on aviation safety. Subtitle I, section 106, describes the 
+authority of the FAA Administrator. Subtitle VII: Aviation Programs, 
+describes in more detail the scope of the Agency's authority.
+    The FAA is issuing this rulemaking under the authority described in 
+Subtitle VII, Part A, Subpart III, Section 44701: General requirements. 
+Under that section, Congress charges the FAA with promoting safe flight 
+of civil aircraft in air commerce by prescribing regulations for 
+practices, methods, and procedures the Administrator finds necessary 
+for safety in air commerce. This regulation is within the scope of that 
+authority because it addresses an unsafe condition that is likely to 
+exist or develop on products identified in this rulemaking action.
+
+Regulatory Findings
+
+    This AD will not have federalism implications under Executive Order 
+13132. This AD will not have a substantial direct effect on the States, 
+on the relationship between the national government and the States, or 
+on the distribution of power and responsibilities among the various 
+levels of government.
+    For the reasons discussed above, I certify that this AD:
+    (1) Is not a ``significant regulatory action'' under Executive 
+Order 12866,
+    (2) Will not affect intrastate aviation in Alaska, and
+
+[[Page 75754]]
+
+    (3) Will not have a significant economic impact, positive or 
+negative, on a substantial number of small entities under the criteria 
+of the Regulatory Flexibility Act.
+
+List of Subjects in 14 CFR Part 39
+
+    Air transportation, Aircraft, Aviation safety, Incorporation by 
+reference, Safety.
+
+The Amendment
+
+    Accordingly, under the authority delegated to me by the 
+Administrator, the FAA amends 14 CFR part 39 as follows:
+
+PART 39--AIRWORTHINESS DIRECTIVES
+
+0
+1. The authority citation for part 39 continues to read as follows:
+
+    Authority:  49 U.S.C. 106(g), 40113, 44701.
+
+
+Sec.  39.13  [Amended]
+
+0
+2. The FAA amends Sec.  39.13 by adding the following new airworthiness 
+directive:
+
+2026-23-07 Airbus Helicopters: Amendment 39-23524; Docket No. FAA-
+2026-7239; Project Identifier MCAI-2025-01804-R.
+
+(a) Effective Date
+
+    This airworthiness directive (AD) is effective December 29, 
+2026.
+
+(b) Affected ADs
+
+    None.
+
+(c) Applicability
+
+    This AD applies to all Airbus Helicopters Model H160-B 
+Helicopters, certificated in any category, that were delivered 
+before October 21, 2025.
+
+(d) Subject
+
+    Joint Aircraft System Component (JASC) 2550, Cargo compartments.
+
+(e) Unsafe Condition
+
+    This AD was prompted by a determination that a gap without fire-
+resistant sealant (sealant) may be present in the cargo bay near the 
+fuel segregation box. The FAA is issuing this AD to detect and 
+correct missing sealant. The unsafe condition, if not addressed, 
+could jeopardize the fire-resistant characteristic of the cargo 
+compartment, which could result in reduced control of the helicopter 
+in case of fire.
+
+(f) Compliance
+
+    Comply with this AD within the compliance times specified, 
+unless already done.
+
+(g) Required Actions
+
+    Except as specified in paragraphs (h) and (i) of this AD: Comply 
+with all required actions and compliance times specified in, and in 
+accordance with, European Union Aviation Safety Agency AD 2025-0279, 
+dated December 10, 2025 (EASA AD 2025-0279).
+
+(h) Exceptions to EASA AD 2025-0279
+
+    (1) Where EASA AD 2025-0279 refers to its effective date, this 
+AD requires using the effective date of this AD.
+    (2) Where EASA AD 2025-0279 requires compliance in terms of 
+flight hours, this AD requires using hours time-in-service.
+    (3) This AD does not adopt the ``Remarks'' section of EASA AD 
+2025-0279.
+
+(i) No Reporting Requirement
+
+    Although the material referenced in EASA AD 2025-0279 specifies 
+to submit certain information to the manufacturer, this AD does not 
+require that action.
+
+(j) Alternative Methods of Compliance (AMOCs)
+
+    (1) The Manager, International Validation Branch, FAA, has the 
+authority to approve AMOCs for this AD, if requested using the 
+procedures found in 14 CFR 39.19. In accordance with 14 CFR 39.19, 
+send your request to your principal inspector or local Flight 
+Standards District Office, as appropriate. If sending information 
+directly to the manager of the International Validation Branch, send 
+it to the attention of the person identified in paragraph (k) of 
+this AD and email to: <a href="/cdn-cgi/l/email-protection#77363a38343711161659101801"><span class="__cf_email__" data-cfemail="b4f5f9fbf7f4d2d5d59ad3dbc2">[email&#160;protected]</span></a>.
+    (2) Before using any approved AMOC, notify your appropriate 
+principal inspector, or lacking a principal inspector, the manager 
+of the local flight standards district office/certificate holding 
+district office.
+
+(k) Additional Information
+
+    For more information about this AD, contact Waqar Shah, Aviation 
+Safety Engineer, FAA, 1600 Stewart Avenue, Suite 410, Westbury, NY 
+11590; phone: (316) 946-4120; email: <a href="/cdn-cgi/l/email-protection#483f2939293a6620663b202920082e2929662f273e"><span class="__cf_email__" data-cfemail="0275637363702c6a2c716a636a426463632c656d74">[email&#160;protected]</span></a>.
+
+(l) Material Incorporated by Reference
+
+    (1) The Director of the Federal Register approved the 
+incorporation by reference of the material listed in this paragraph 
+under 5 U.S.C. 552(a) and 1 CFR part 51.
+    (2) You must use this material as applicable to do the actions 
+required by this AD, unless the AD specifies otherwise.
+    (i) European Union Aviation Safety Agency (EASA) AD 2025-0279, 
+dated December 10, 2025.
+    (ii) [Reserved]
+    (3) For EASA material identified in this AD, contact EASA, 
+Konrad-Adenauer-Ufer 3, 50668 Cologne, Germany; phone: +49 221 8999 
+000; email: <a href="/cdn-cgi/l/email-protection#a5e4e1d6e5c0c4d6c48bc0d0d7cad5c48bc0d0"><span class="__cf_email__" data-cfemail="7b3a3f083b1e1a081a551e0e09140b1a551e0e">[email&#160;protected]</span></a>; website: easa.europa.eu. You may 
+find the EASA material on the EASA website at ad.easa.europa.eu.
+    (4) You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 10101 Hillwood Parkway, 
+Fort Worth, TX 76177. For information on the availability of this 
+material at the FAA, call (817) 222-5110.
+    (5) You may view this material at the National Archives and 
+Records Administration (NARA). For information on the availability 
+of this material at NARA, visit <a href="http://www.archives.gov/federal-register/cfr/ibr-locations">www.archives.gov/federal-register/cfr/ibr-locations</a> or email <a href="/cdn-cgi/l/email-protection#d6b0a4f8bfb8a5a6b3b5a2bfb9b896b8b7a4b7f8b1b9a0"><span class="__cf_email__" data-cfemail="ea8c98c48384999a8f899e838584aa848b988bc48d859c">[email&#160;protected]</span></a>.
+
+    Issued on November 16, 2026.
+Steven W. Thompson,
+Acting Deputy Director, Compliance & Airworthiness Division, Aircraft 
+Certification Service.
+[FR Doc. 2026-23873 Filed 11-23-26; 8:45 am]
+BILLING CODE 4910-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "frDoc": "2021-11443",
+  "adNumber": "2021-10-17",
+  "effectiveDate": "2021-07-07",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["M20V"],
+    "serials": { "all": false, "ranges": [{"from":"33-0001","to":"33-0018"}], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)", "initial": [{"amount":0,"unit":"days","basis":"IMMEDIATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(2)", "initial": [{"amount":0,"unit":"days","basis":"IMMEDIATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"M20V","serialNumber":"33-0010","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "M20V S/N within 33-0001 through 33-0018" },
+    { "asset": {"kind":"aircraft","model":"M20U","serialNumber":"33-0005","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "Model M20U not listed" },
+    { "asset": {"kind":"aircraft","model":"M20V","serialNumber":"33-0019","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "S/N one above upper boundary 33-0018" }
+  ],
+  "notes": "Compliance time is stated once in (f) ('before further flight after the effective date') and governs both (g)(1) and (g)(2). Special flight permit allowed with limitations per (h)."
+}

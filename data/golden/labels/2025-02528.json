@@ -1,0 +1,58 @@
+{
+  "frDoc": "2025-02528",
+  "adNumber": "2025-02-11",
+  "effectiveDate": "2025-03-20",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "J5A", "J5A-80", "J5B", "J5C", "AE-1", "HE-1",
+      "PA-14",
+      "PA-12", "PA-12S",
+      "J3C-40", "J3C-50", "J3C-50S", "J3C-65", "J3C-65S", "PA-11", "PA-11S",
+      "J3F-50", "J3F-50S", "J3F-60", "J3F-60S", "J3F-65", "J3F-65S",
+      "J3L", "J3L-S", "J3L-65", "J3L-65S",
+      "J4", "J4A", "J4A-S",
+      "J4E",
+      "J4F",
+      "PA-15",
+      "PA-16", "PA-16S",
+      "PA-17",
+      "PA-18", "PA-18S", "PA-18 \"105\" (Special)", "PA-18S \"105\" (Special)", "PA-18A",
+      "PA-18 \"125\"", "PA-18S \"125\"", "PA-18AS \"125\"",
+      "PA-18 \"135\"", "PA-18A \"135\"", "PA-18S \"135\"", "PA-18AS \"135\"",
+      "PA-18 \"150\"", "PA-18A \"150\"", "PA-18S \"150\"", "PA-18AS \"150\"",
+      "PA-19", "PA-19S",
+      "PA-20", "PA-20S", "PA-20 \"115\"", "PA-20S \"115\"", "PA-20 \"135\"", "PA-20S \"135\"",
+      "PA-22", "PA-22-108", "PA-22-135", "PA-22S-135", "PA-22-150", "PA-22S-150", "PA-22-160", "PA-22S-160"
+    ],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": ["not equipped with a rudder having a rudder post made from 4130N low-alloy steel"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          { "amount": 2, "unit": "years", "basis": "EFFECTIVE_DATE" },
+          { "amount": 3, "unit": "years", "basis": "EFFECTIVE_DATE" },
+          { "amount": 5, "unit": "years", "basis": "EFFECTIVE_DATE" },
+          { "amount": 10, "unit": "years", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "PA-18 \"150\"", "serialNumber": "18-1234", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Listed model, but applicability excludes airplanes with a 4130N low-alloy steel rudder post; rudder post material not recorded" },
+    { "asset": { "kind": "aircraft", "model": "PA-28-181", "serialNumber": "28-1234", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "PA-28-181 not in table 1" },
+    { "asset": { "kind": "aircraft", "model": "PA-18-150", "serialNumber": "18-5678", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Common alternate spelling of PA-18 \"150\"; still dependent on unrecorded rudder post material" }
+  ],
+  "notes": "Military names dropped (e.g. J5A (Army L-4F) -> J5A, (Army L-4D) J3F-65 -> J3F-65, PA-19 (Army L-18C) -> PA-19). Kept '(Special)' as part of the PA-18 \"105\" designations; ambiguous whether it is a marketing qualifier. Table row 'PA-18A (Restricted), PA-18A \"135\" (Restricted), PA-18A \"150\" (Restricted)' deduplicated into PA-18A, PA-18A \"135\", PA-18A \"150\" (Restricted treated as category marker). Compliance time in (g)(1) depends on airplane 'category' (beacon light / engine hp): Cat I 2 years, Cat II 3 years, Cat III 5 years, Cat IV 10 years after effective date; these are alternatives by category, not FIRST/LATER. (g)(2) installation prohibition as of effective date."
+}

@@ -1,0 +1,44 @@
+{
+  "frDoc": "2026-19760",
+  "adNumber": "2026-19-06",
+  "effectiveDate": "2026-10-13",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["P2006T"],
+    "serials": { "all": false, "ranges": [{ "from": "001", "to": "434" }], "list": ["442"], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          { "amount": 25, "unit": "hours", "basis": "EFFECTIVE_DATE" },
+          { "amount": 30, "unit": "days", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "P2006T", "serialNumber": "250", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "P2006T S/N within 001-434" },
+    { "asset": { "kind": "aircraft", "model": "P2006T", "serialNumber": "440", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "S/N 440 is outside 001-434 and not 442" },
+    { "asset": { "kind": "aircraft", "model": "P2006T", "serialNumber": "442", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "S/N 442 individually listed" }
+  ],
+  "notes": "One-time inspection within 25 flight hours or 30 days after effective date, whichever first ('flight hours' encoded as hours). (g)(3)/(g)(4) are conditional before-further-flight corrective actions."
+}

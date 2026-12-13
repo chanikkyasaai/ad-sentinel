@@ -1,0 +1,45 @@
+ADs: 12
+Model set exact: 6/12 (50.0%)  precision 90.9% recall 38.5%
+By-reference sources found: 0/2 (0.0%)
+Supersedure exact: 12/12 (100.0%)
+Compliance initial terms exact: 9/12 (75.0%)
+Repeat intervals exact: 1/4 (25.0%)
+Verdicts: 25/36 (69.4%)  unsafe misses: 4  over-cautious (review): 7
+Confusion: {
+  'NEEDS_REVIEW->NEEDS_REVIEW': 5,
+  'NOT_APPLICABLE->NOT_APPLICABLE': 15,
+  'APPLIES->NEEDS_REVIEW': 5,
+  'NOT_APPLICABLE->NEEDS_REVIEW': 2,
+  'APPLIES->NOT_APPLICABLE': 2,
+  'APPLIES->APPLIES': 5,
+  'NEEDS_REVIEW->NOT_APPLICABLE': 2
+}
+
+# 2022-02398 2022-03-23 COMPLIANCE
+
+# 2022-03640 2022-04-04 models missing=["C1251","C1252","C1452","C1452H","IO360C","IO360D","IO360DB","IO360H","IO360HB","IO360K","IO360KB","IO470E","IO470S","IO550B","IO550G","O300B","O300C","O300D","O300E","O470A","O470B","O470G","O470J","O470K","O470L","O470M","O470N","O470R","O470S","O470U","O470
+   APPLIES -> NEEDS_REVIEW | label: model listed and qualifying oil filter adapter STC recorded | engine: Applicability paragraph not machine-readable; review the AD text
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: IO-520-E not in the listed IO-520 variants | engine: Applicability paragraph not machine-readable; review the AD text
+
+# 2022-07749 2022-08-03
+   APPLIES -> NEEDS_REVIEW | label: Model 140, serial within 10070-15075 | engine: Model matches; part of the applicability text needs a human reading
+   APPLIES -> NOT_APPLICABLE | label: Model 140A is all serial numbers even though outside the 120/140 range | engine: Model listed, but serial/configuration excludes this asset
+
+# 2022-11059 2022-10-02 models missing=["T5311A","T53L11"] extra=["FORMERMILITARYT53L11"]
+   APPLIES -> NEEDS_REVIEW | label: listed model, no serial restriction | engine: Model matches; part of the applicability text needs a human reading
+
+# 2022-16371 2022-16-03 models missing=["GTSIO520","IO346","IO470","IO520","IO550","LTSIO520","O470","TSIO520","TSIOL550","AEIO320","AEIO360","AEIO540","AIO320","AIO360","GO480","GSO480","HIO360","HIO540","IGO480","IGO540","IGSO480","IGSO540","IO320","IO360","IO540","LIO360","LTIO540","O235","O320",
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: turboprop, not a listed reciprocating engine series | engine: configuration "an S-1200 series magneto" not recorded
+
+# 2022-19936 2022-19-12 models missing=[] extra=["FOLLOWINGROBINSONHELICOPTERCOMPANY"]
+
+# 2023-02152 2023-02-12 models missing=["GTSIO520"] extra=[] refsMissing=["SAP MSB22-01 A"]
+   NEEDS_REVIEW -> NOT_APPLICABLE | label: affected valve P/N recorded, but lot number field unknown and engine must be in MSB Application Table | engine: Model IO-550-N is not listed
+
+# 2023-02154 2023-01-08 models missing=["TAE1250299","TAE12502114"] extra=["AFFECTED","REVISION1","DATEDMAY28","DATEDMAY2021"] refsMissing=["Continental Aerospace Technologies GmbH SB CG 125-1027 P1, Revision 1"] COMPLIANCE
+   NEEDS_REVIEW -> NOT_APPLICABLE | label: model listed; engine S/N effectivity defined by SB CG 125-1027 P1 | engine: Model TAE 125-02-99 is not listed
+   APPLIES -> NOT_APPLICABLE | label: model listed and S/N confirmed in SB Models Affected | engine: Model TAE 125-02-114 is not listed
+
+# 2024-03920 2024-04-02
+   APPLIES -> NEEDS_REVIEW | label: C029-3 S/N 12000 <= 14329 | engine: Model matches; part of the applicability text needs a human reading
+   APPLIES -> NEEDS_REVIEW | label: blade S/N exactly at inclusive upper limit 3099 | engine: Model matches; part of the applicability text needs a human reading

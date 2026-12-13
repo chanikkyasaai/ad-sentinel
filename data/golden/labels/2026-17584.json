@@ -1,0 +1,277 @@
+{
+  "frDoc": "2026-17584",
+  "adNumber": "2026-17-10",
+  "effectiveDate": "2026-09-14",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "O-235",
+      "O-235-A",
+      "O-235-AP",
+      "O-235-B",
+      "O-235-BP",
+      "O-235-C",
+      "O-235-C1",
+      "O-235-C1A",
+      "O-235-C1B",
+      "O-235-C1C",
+      "O-235-C2A",
+      "O-235-C2B",
+      "O-235-C2C",
+      "O-235-E1",
+      "O-235-E1B",
+      "O-235-E2A",
+      "O-235-E2B",
+      "O-235-F1",
+      "O-235-F1B",
+      "O-235-F2A",
+      "O-235-F2B",
+      "O-235-G1",
+      "O-235-G1B",
+      "O-235-G2A",
+      "O-235-G2B",
+      "O-235-H2C",
+      "O-235-J2A",
+      "O-235-J2B",
+      "O-235-K2A",
+      "O-235-K2B",
+      "O-235-K2C",
+      "O-235-L2A",
+      "O-235-L2C",
+      "O-235-M1",
+      "O-235-M2C",
+      "O-235-M3C",
+      "O-235-N2A",
+      "O-235-N2C",
+      "O-235-P1",
+      "O-235-P2A",
+      "O-235-P2C",
+      "O-235-P3C",
+      "O-540-A1A",
+      "O-540-A1A5",
+      "O-540-A1B5",
+      "O-540-A1C5",
+      "O-540-A1D",
+      "O-540-A1D5",
+      "O-540-A2B",
+      "O-540-A3D5",
+      "O-540-A4A5",
+      "O-540-A4B5",
+      "O-540-A4C5",
+      "O-540-A4D5",
+      "O-540-A4E5",
+      "O-540-B1A5",
+      "O-540-B1B5",
+      "O-540-B1D5",
+      "O-540-B2A5",
+      "O-540-B2B5",
+      "O-540-B2C5",
+      "O-540-B4A5",
+      "O-540-B4B5",
+      "O-540-D1A5",
+      "O-540-E4A5",
+      "O-540-E4B5",
+      "O-540-E4C5",
+      "O-540-F1A5",
+      "O-540-F1B5",
+      "O-540-G1A5",
+      "O-540-G2A5",
+      "O-540-H1A5",
+      "O-540-H1A5D",
+      "O-540-H1B5D",
+      "O-540-H2A5",
+      "O-540-H2A5D",
+      "O-540-H2B5D",
+      "O-540-J1A5D",
+      "O-540-J1B5D",
+      "O-540-J1C5D",
+      "O-540-J1D5D",
+      "O-540-J2A5D",
+      "O-540-J2B5D",
+      "O-540-J2C5D",
+      "O-540-J2D5D",
+      "O-540-J3A5",
+      "O-540-J3A5D",
+      "O-540-J3C5D",
+      "O-540-L3C5D",
+      "IO-540-A1A5",
+      "IO-540-AA1A5",
+      "IO-540-AA1B5",
+      "IO-540-AB1A5",
+      "IO-540-AE1A5",
+      "IO-540-AC1A5",
+      "IO-540-AF1A5",
+      "IO-540-B1B5",
+      "IO-540-AG1A5",
+      "IO-540-B1A5",
+      "IO-540-B1C5",
+      "IO-540-C1B5",
+      "IO-540-C1C5",
+      "IO-540-C2C",
+      "IO-540-C4B5",
+      "IO-540-C4B5D",
+      "IO-540-C4C5",
+      "IO-540-C4D5",
+      "IO-540-C4D5D",
+      "IO-540-D4A5",
+      "IO-540-D4B5",
+      "IO-540-D4C5",
+      "IO-540-E1A5",
+      "IO-540-E1B5",
+      "IO-540-E1C5",
+      "IO-540-G1A5",
+      "IO-540-G1B5",
+      "IO-540-G1C5",
+      "IO-540-G1D5",
+      "IO-540-G1E5",
+      "IO-540-G1F5",
+      "IO-540-J4A5",
+      "IO-540-K1A5",
+      "IO-540-K1A5D",
+      "IO-540-K1B5",
+      "IO-540-K1B5D",
+      "IO-540-K1C5",
+      "IO-540-K1D5",
+      "IO-540-K1E5",
+      "IO-540-K1E5D",
+      "IO-540-K1F5",
+      "IO-540-K1F5D",
+      "IO-540-K1G5",
+      "IO-540-K1G5D",
+      "IO-540-K1H5",
+      "IO-540-K1J5",
+      "IO-540-K1J5D",
+      "IO-540-K1K5",
+      "IO-540-K2A5",
+      "IO-540-L1A5",
+      "IO-540-L1A5D",
+      "IO-540-L1B5D",
+      "IO-540-L1C5",
+      "IO-540-M1A5",
+      "IO-540-M1A5D",
+      "IO-540-M1B5D",
+      "IO-540-M1C5",
+      "IO-540-M2A5D",
+      "IO-540-N1A5",
+      "IO-540-P1A5",
+      "IO-540-R1A5",
+      "IO-540-S1A5",
+      "IO-540-T4A5D",
+      "IO-540-T4B5",
+      "IO-540-T4B5D",
+      "IO-540-T4C5D",
+      "IO-540-U1A5D",
+      "IO-540-U1B5D",
+      "IO-540-V4A5",
+      "IO-540-V4A5D",
+      "IO-540-W1A5",
+      "IO-540-W1A5D",
+      "IO-540-W3A5D"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "LW-13445"
+    ],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "Lycoming Mandatory Service Bulletin No. 667A (Table 2 or Table 3)"
+      }
+    ],
+    "otherConditions": [
+      "engine serial number listed in Table 2 or Table 3 of Lycoming MSB 667A, dated March 12, 2026",
+      "installed piston pin P/N LW-13445 with an OEM FAA Form 8130-3 production date between January 7, 2021 and December 15, 2025; also applicable if the Form 8130-3 production date cannot be determined or the form is not available"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 5,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(2)(iii)",
+        "initial": [
+          {
+            "amount": 25,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 150,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-540-K1A5",
+        "serialNumber": "L-12345-48A",
+        "installedParts": [
+          {
+            "partNumber": "LW-13445"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed and P/N LW-13445 installed, but engine S/N must be in MSB 667A Table 2/3 and 8130-3 date checked"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "O-320-E2D",
+        "serialNumber": "L-55555-27A",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Lycoming O-320-E2D not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "O-540-J3A5D",
+        "serialNumber": "L-22222-40A",
+        "installedParts": [
+          {
+            "partNumber": "LW-11775"
+          }
+        ],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Lycoming Mandatory Service Bulletin No. 667A (Table 2 or Table 3)": "in"
+        }
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N confirmed in MSB 667A but parts recorded and no LW-13445 piston pin installed"
+    }
+  ],
+  "notes": "Model list expanded from (c): 'O-235, -A, ...' includes bare O-235 per guide convention (ambiguous whether bare O-235 is intended). Engine serials defined only by MSB 667A Tables 2/3. (h)(1): Table 3 engines with >150 hours TIS since pin installation: before further flight; all others: within 5 hours TIS after effective date if no oil change within last 10 hours TIS. (h)(2) replacement: before further flight if particulates found; Table 2 engines: next cylinder removal or next overhaul (not to exceed TBO per SI 1009BE), whichever first; Table 3 engines with <=150 h since pin installation: within 25 hours TIS after effective date but not beyond 150 hours TIS since pin installation (SINCE_NEW basis approximates 'since installation'). Edge test 3 relies on installedParts being a complete record of piston pins, which is debatable."
+}

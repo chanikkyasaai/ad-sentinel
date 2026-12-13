@@ -1,0 +1,117 @@
+{
+  "frDoc": "2022-11084",
+  "adNumber": "2022-10-06",
+  "effectiveDate": "2022-06-28",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "250-C20",
+      "250-C20B",
+      "250-C20C",
+      "250-C20F",
+      "250-C20J",
+      "250-C20R",
+      "250-C20R/1",
+      "250-C20R/2",
+      "250-C20R/4",
+      "250-C20W",
+      "250-C300/A1",
+      "250-C300/B1"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "23065818",
+      "23055944",
+      "RR30000240"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "3rd-stage turbine wheel P/N 23065818 or 4th-stage turbine wheel P/N 23055944 or RR30000240 installed"
+    ]
+  },
+  "supersedes": [
+    "2017-18-14"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 1775,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 2025,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "250-C20B",
+        "serialNumber": "CAE-830001",
+        "installedParts": [
+          {
+            "partNumber": "RR30000240"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "listed model with 4th-stage wheel RR30000240"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "250-C18",
+        "serialNumber": "CAE-700001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "250-C18 not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "250-C20R/2",
+        "serialNumber": "CAE-295001",
+        "installedParts": [
+          {
+            "partNumber": "23065819"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded, no listed turbine wheel P/N"
+    }
+  ],
+  "notes": "(g)(1)/(g)(2) times are hours since last visual inspection and FPI (LAST_DONE) or next engine shop visit (event, not encodable), whichever first after the effective date. (g)(1) covers (g)(1)(i) and (ii). Military name T63-A-720 dropped."
+}

@@ -1,0 +1,85 @@
+{
+  "frDoc": "2026-17552",
+  "adNumber": "2026-17-01",
+  "effectiveDate": "2026-10-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "A320-211",
+      "A320-212",
+      "A320-214",
+      "A320-216",
+      "A320-231",
+      "A320-232",
+      "A320-233",
+      "A321-111",
+      "A321-112",
+      "A321-131",
+      "A321-211",
+      "A321-212",
+      "A321-213",
+      "A321-231",
+      "A321-232"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "EASA_AD",
+        "id": "EASA AD 2025-0193"
+      }
+    ],
+    "otherConditions": [
+      "having an extended service goal (ESG) in the airworthiness limitations section of the instructions for continued airworthiness"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A320-214",
+        "serialNumber": "1500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; narrowed by EASA AD 2025-0193 and ESG status"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A320-251N",
+        "serialNumber": "8000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "A320-251N not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A321-211",
+        "serialNumber": "2000",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EASA AD 2025-0193": "in"
+        }
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "in EASA AD effectivity but ESG-in-ALS condition not recorded"
+    }
+  ],
+  "notes": "Applicability = listed models as identified in EASA AD 2025-0193 AND having ESG in ALS. Compliance per EASA AD 2025-0193; crack repair before further flight per (h)(3). Airbus SB A320-53-1303 defines the affected area for actions only."
+}

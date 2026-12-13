@@ -1,0 +1,80 @@
+{
+  "frDoc": "2026-15455",
+  "adNumber": "2026-15-01",
+  "effectiveDate": "2026-09-03",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "A330-201",
+      "A330-202",
+      "A330-203",
+      "A330-223",
+      "A330-243",
+      "A330-301",
+      "A330-302",
+      "A330-303",
+      "A330-321",
+      "A330-322",
+      "A330-323",
+      "A330-341",
+      "A330-342",
+      "A330-343"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "Modified in accordance with FAA STC ST04038NY"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A330-243",
+        "serialNumber": "0800",
+        "installedParts": [],
+        "modifications": [
+          "STC ST04038NY"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "model listed and STC ST04038NY recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A350-941",
+        "serialNumber": "0300",
+        "installedParts": [],
+        "modifications": [
+          "STC ST04038NY"
+        ]
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Airbus model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A330-302",
+        "serialNumber": "0900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed but STC ST04038NY status not recorded"
+    }
+  ],
+  "notes": "STC ST04038NY is presumably the EFW A330 P2F freighter conversion (inferred from the EASA exception text, not stated in (c)). Compliance per EASA AD 2025-0047 (AFM-S revision)."
+}

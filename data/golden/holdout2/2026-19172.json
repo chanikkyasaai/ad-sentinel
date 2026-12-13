@@ -1,0 +1,63 @@
+{
+  "frDoc": "2026-19172",
+  "adNumber": "2026-18-51",
+  "effectiveDate": "2026-09-21",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "RB211 Trent 768-60",
+      "RB211 Trent 772-60",
+      "RB211 Trent 772B-60"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "RB211 Trent 772B-60",
+        "serialNumber": "41500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All Trent 772B-60 engines"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "Trent 1000-AE3",
+        "serialNumber": "10500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Trent 1000 not named"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "RB211 Trent 772C-60",
+        "serialNumber": "41800",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "772C-60 is not in the closed list (768-60, 772-60, 772B-60)"
+    }
+  ],
+  "notes": "Final rule adopting emergency AD 2026-18-51 (issued Sep 5, 2026, effective on receipt); 2026-09-21 for others. Times via EASA Emergency AD 2026-0172-E. Applicability is 'all' even though the unsafe condition concerns certain oil pumps."
+}

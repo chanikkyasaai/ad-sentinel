@@ -1,0 +1,255 @@
+{
+  "frDoc": "2023-02986",
+  "adNumber": "2023-02-17",
+  "effectiveDate": "2023-03-20",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "210N",
+      "210R",
+      "P210N",
+      "P210R",
+      "T210N",
+      "T210R",
+      "177",
+      "177A",
+      "177B",
+      "177RG",
+      "F177RG"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(i)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(4)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(4)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(i)",
+        "initial": [
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(k)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "T210N",
+        "serialNumber": "21063500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "model listed, all serials"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "172S",
+        "serialNumber": "172S11000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model 172S not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "T210M",
+        "serialNumber": "21062000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "T210M is named in the unsafe condition (accident airplane) but is not in paragraph (c)"
+    }
+  ],
+  "notes": "(h)(1) eddy current inspection is 'at the applicable compliance time required by paragraph (g)' (not stated directly; effectively 200 hr/12 months or before further flight per (g)(2)/(g)(3)), not labelled. Before-further-flight items in (g)(1)-(g)(3)(ii) and (h)(2)-(h)(4) are conditional on findings. (k) reporting: 30 days after completing inspections (encoded LAST_DONE) or 30 days after effective date, whichever later. (j) installation prohibition has no time."
+}

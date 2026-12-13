@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-21855",
+  "adNumber": "2026-21-09",
+  "effectiveDate": "2026-12-01",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["EC135P1", "EC135P2", "EC135P2+", "EC135P3", "EC135T1", "EC135T2", "EC135T2+", "EC135T3", "EC635T2+", "MBB-BK 117 C-2", "MBB-BK 117 D-2"],
+    "serials": { "all": false, "ranges": [{ "from": "0001", "to": "1999" }], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": ["EC135/EC635 models: S/N up to 1999 only; MBB-BK 117 C-2 and D-2: all S/Ns", "EC135P3H designation = Model EC135P3; EC135T3H = EC135T3; MBB-BK 117 C-2e = MBB-BK 117 C-2"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "MBB-BK 117 D-2", "serialNumber": "20150", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "MBB-BK 117 D-2 all S/Ns affected (serial range restriction applies only to EC135/EC635 models)" },
+    { "asset": { "kind": "aircraft", "model": "EC135T3", "serialNumber": "2005", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "EC135 models affected only up to S/N 1999" },
+    { "asset": { "kind": "aircraft", "model": "EC135P3H", "serialNumber": "1999", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "Note 1 to (c): EC135P3H is Model EC135P3; S/N 1999 is the inclusive upper limit" }
+  ],
+  "notes": "Mixed serial rules: EC135P1/P2/P2+/P3/T1/T2/T2+/T3 and EC635T2+ 'all serial numbers up to 1999'; MBB-BK 117 C-2/D-2 all S/Ns. The range recorded (0001-1999, lower bound assumed) applies only to the EC135/EC635 group; the true union across all models is all serials. FAA (c) does not condition on rescue hoist installation even though the unsafe condition concerns rescue hoist cable drums; EASA AD 2025-0055 may narrow by hoist P/N/S/N but is cited only for actions/compliance. Compliance by reference to EASA AD 2025-0055."
+}

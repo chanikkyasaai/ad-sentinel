@@ -1,0 +1,142 @@
+{
+  "frDoc": "2022-16371",
+  "adNumber": "2022-16-03",
+  "effectiveDate": "2022-08-15",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "GTSIO-520",
+      "IO-346",
+      "IO-470",
+      "IO-520",
+      "IO-550",
+      "LTSIO-520",
+      "O-470",
+      "TSIO-520",
+      "TSIOL-550",
+      "AEIO-320",
+      "AEIO-360",
+      "AEIO-540",
+      "AIO-320",
+      "AIO-360",
+      "GO-480",
+      "GSO-480",
+      "HIO-360",
+      "HIO-540",
+      "IGO-480",
+      "IGO-540",
+      "IGSO-480",
+      "IGSO-540",
+      "IO-320",
+      "IO-360",
+      "IO-540",
+      "LIO-360",
+      "LTIO-540",
+      "O-235",
+      "O-320",
+      "O-360",
+      "O-540",
+      "TIGO-541",
+      "TIO-360",
+      "TIO-540",
+      "TIO-541",
+      "TVO-435",
+      "VO-435",
+      "VO-540",
+      "IO-720"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "Equipped with an S-1200 series magneto with magneto S/N F21EA057 through F21KA009R inclusive, manufactured and sold between May and November 2021",
+      "For Lycoming/Textron Lycoming engines: S-1200 series magneto authorized by Continental PMA Supplements 1-54 with that S/N range"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 25,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)(i)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-550-N",
+        "serialNumber": "689001",
+        "installedParts": [
+          {
+            "partNumber": "10-382000",
+            "serialNumber": "F21GA100",
+            "manufactureDate": "2021-07-15"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "magneto S/N in range and made Jul 2021, but exact engine model list is in Table 1 (graphic, not in text) and 'sold' date not recorded"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PT6A-114A",
+        "serialNumber": "PCE-PC1234",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "turboprop, not a listed reciprocating engine series"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-540-K1A5",
+        "serialNumber": "L-25001-48A",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "series listed; magneto data not recorded"
+    }
+  ],
+  "notes": "Paragraph (c) model Tables 1 and 2 are TIFF graphics omitted from the text; models listed are the series designations from the SUMMARY, not full model lists. (g): 'within 25 operating hours TIS or, if any affected magneto has accumulated more than 25 operating hours TIS, before further flight after the effective date'. Interpreted as 25 hr TIS on the magneto (SINCE_NEW of magneto) or before further flight if already beyond 25 hr; encoded as LATER of {25 h SINCE_NEW, IMMEDIATE}. Could alternatively be read as 25 hr after effective date. (g)(1)/(g)(2) are alternative actions sharing (g)'s time; (g)(2)(i) conditional before further flight after the inspection."
+}

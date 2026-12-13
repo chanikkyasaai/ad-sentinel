@@ -1,0 +1,93 @@
+{
+  "frDoc": "2021-27408",
+  "adNumber": "2021-25-10",
+  "effectiveDate": "2022-01-24",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "TBM 700"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "T700A7920040001",
+      "T700H792000900000",
+      "T700H792001900000",
+      "T700H792001900200",
+      "T700H792001900400",
+      "T700H792001900600"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "oil cooler air induction duct with one of the listed P/Ns installed (Note 1: may be installed via mod 70-0435-79, SB 70-231 R1, or SB 70-219 R2)"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 3,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1200",
+        "installedParts": [
+          {
+            "partNumber": "T700H792001900200"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "listed model, listed duct P/N installed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TB 20",
+        "serialNumber": "2000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "TB 20 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1300",
+        "installedParts": [
+          {
+            "partNumber": "T700H792001900100"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded, no listed duct P/N installed"
+    }
+  ],
+  "notes": "Note 1 service documents describe how affected ducts got installed; they do not define applicability. Model is TBM 700 only (TC model designation)."
+}

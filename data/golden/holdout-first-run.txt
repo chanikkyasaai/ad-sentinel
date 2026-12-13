@@ -1,0 +1,25 @@
+ADs: 18
+Model set exact: 17/18 (94.4%)  precision 100.0% recall 99.3%
+By-reference sources found: 6/6 (100.0%)
+Supersedure exact: 18/18 (100.0%)
+Compliance initial terms exact: 1/4 (25.0%)
+Verdicts: 51/54 (94.4%)  unsafe misses: 1  over-cautious (review): 2
+Confusion: {
+  'APPLIES->APPLIES': 21,
+  'NOT_APPLICABLE->NOT_APPLICABLE': 25,
+  'NEEDS_REVIEW->NEEDS_REVIEW': 5,
+  'APPLIES->NEEDS_REVIEW': 1,
+  'NOT_APPLICABLE->NEEDS_REVIEW': 1,
+  'NEEDS_REVIEW->NOT_APPLICABLE': 1
+}
+
+# 2026-13218 2026-13-16 COMPLIANCE
+
+# 2026-13475 2026-13-07
+   APPLIES -> NEEDS_REVIEW | label: 787-9 in (c)(1) and confirmed within SB250253 RB effectivity | engine: Model matches; applicability is defined by Boeing Requirements Bulletin B787-81205-SB250254-00 RB, Issue 001 —
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: 787-10 governed by (c)(2) SB250254 RB, confirmed out of its effectivity | engine: Model matches; applicability is defined by Boeing Requirements Bulletin B787-81205-SB250254-00 RB, Issue 001 —
+
+# 2026-21902 2026-21-13 models missing=["SA226T(B)"] extra=[] COMPLIANCE
+   NEEDS_REVIEW -> NOT_APPLICABLE | label: Group 1 model listed but no parts data recorded; applicability requires listed actuator P/N installed | engine: Model SA226-T(B) is not listed
+
+# 2026-23860 2026-22-14 COMPLIANCE

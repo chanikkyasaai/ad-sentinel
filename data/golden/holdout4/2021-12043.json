@@ -1,0 +1,114 @@
+{
+  "frDoc": "2021-12043",
+  "adNumber": "2021-11-16",
+  "effectiveDate": "2021-07-15",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PA-36-285",
+      "PA-36-300",
+      "PA-36-375"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "79-01-03",
+    "83-20-03"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 2000,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 25,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-36-375",
+        "serialNumber": "36-7802001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "PA-36-375 listed, all serial numbers"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-25-235",
+        "serialNumber": "25-7405001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PA-25 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-36-285",
+        "serialNumber": "36-7660001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Outside the (g)(1) inspection S/N range 36-7360001-36-7560003, but the AD itself applies to all PA-36-285 S/Ns (life limits in (h) still apply)"
+    }
+  ],
+  "notes": "(g)(1) inspection applies only to PA-36-285/-300 S/Ns 36-7360001 through 36-7560003 with spar carry-through P/N 97370-00 installed; this is a requirement-level condition, not an applicability limit. (g)(1) 2,000 total hours TIS (SINCE_NEW) or 25 hours after effective date, whichever LATER; repeat 100 hours. (g)(3) replacement with P/N 76824-02 terminates (g)(1) repeats. (h) life limits are in table 1, an omitted graphic; the only stated time is the 100 hours TIS after effective date grace for parts at/within 100 hours of their limit, recorded for (h). (g)(2) before further flight only if damage found."
+}

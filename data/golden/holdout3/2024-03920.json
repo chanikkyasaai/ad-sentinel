@@ -1,0 +1,159 @@
+{
+  "frDoc": "2024-03920",
+  "adNumber": "2024-04-02",
+  "effectiveDate": "2024-04-02",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R22",
+      "R22 Alpha",
+      "R22 Beta",
+      "R22 Mariner",
+      "R44",
+      "R44 II",
+      "R66"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "A029-2",
+      "C029-3",
+      "F029-1"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "R22 series: TRB P/N A029-2 with TRB S/N up to 11279 inclusive (REV A through U) installed",
+      "R44/R44 II: TRB P/N C029-3 with TRB S/N up to 14329 inclusive (REV A through Q) installed",
+      "R66: TRB P/N F029-1 with TRB S/N up to 3099 inclusive (REV A through F) installed"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 10,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 1,
+            "unit": "days",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(4)",
+        "initial": [
+          {
+            "amount": 10,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "13500",
+        "installedParts": [
+          {
+            "partNumber": "C029-3",
+            "serialNumber": "12000"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "C029-3 S/N 12000 <= 14329"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44",
+        "serialNumber": "2500",
+        "installedParts": [
+          {
+            "partNumber": "C029-3",
+            "serialNumber": "14330"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "blade S/N 14330 above the 14329 limit"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R66",
+        "serialNumber": "1000",
+        "installedParts": [
+          {
+            "partNumber": "F029-1",
+            "serialNumber": "3099"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "blade S/N exactly at inclusive upper limit 3099"
+    }
+  ],
+  "notes": "(g)(1) repeat is 'before the first flight of each day', encoded approximately as 1 day LAST_DONE. (g)(2) initial and repeat each also include 'or during the next 100 hour or annual inspection, whichever occurs first' (not encodable). Effective date (April 2, 2024) coincidentally matches AD number 2024-04-02. (g)(5) installation prohibition as of 10 months after effective date has no separate action time."
+}

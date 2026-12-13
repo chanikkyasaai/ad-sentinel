@@ -1,0 +1,75 @@
+{
+  "frDoc": "2026-23877",
+  "adNumber": "2026-24-04",
+  "effectiveDate": "2026-12-09",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "429"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "TCCA_AD",
+        "id": "Transport Canada AD CF-2026-50"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "429",
+        "serialNumber": "57250",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Transport Canada AD CF-2026-50": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "Model 429 listed and TC AD effectivity confirmed in"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "412EP",
+        "serialNumber": "36500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model 412EP not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "429",
+        "serialNumber": "57300",
+        "installedParts": [
+          {
+            "partNumber": "429-012-112-101",
+            "serialNumber": "B22",
+            "manufactureDate": "2025-06-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Affected helicopters (pitch link bearings) defined by TC AD CF-2026-50; no confirmation recorded and AD text gives no P/N to match"
+    }
+  ],
+  "notes": "All times via TC AD CF-2026-50 (air time -> hours TIS). Installed part P/N in test 3 is illustrative only."
+}

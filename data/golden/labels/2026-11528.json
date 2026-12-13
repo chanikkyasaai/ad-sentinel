@@ -1,0 +1,68 @@
+{
+  "frDoc": "2026-11528",
+  "adNumber": "2026-12-01",
+  "effectiveDate": "2026-07-14",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PC-12/47E"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "2001",
+          "to": "2476"
+        }
+      ],
+      "list": [
+        "1720"
+      ],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47E",
+        "serialNumber": "2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N within 2001-2476"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47",
+        "serialNumber": "2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model PC-12/47 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47E",
+        "serialNumber": "2477",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N just above range end 2476"
+    }
+  ],
+  "notes": "Actions/compliance times per EASA AD 2025-0271 (POH revision); no compliance amounts stated directly in FAA text."
+}

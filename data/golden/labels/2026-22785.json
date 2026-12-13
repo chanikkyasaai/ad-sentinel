@@ -1,0 +1,56 @@
+{
+  "frDoc": "2026-22785",
+  "adNumber": "2026-22-13",
+  "effectiveDate": "2026-11-24",
+  "productType": "engine",
+  "applicability": {
+    "models": ["O-235-C1", "O-235-C1A", "O-235-C1B", "O-235-C1C", "O-235-C2A", "O-235-C2B", "O-235-C2C", "O-235-E1", "O-235-E1B", "O-235-E2A", "O-235-E2B", "O-235-F1", "O-235-F1B", "O-235-F2A", "O-235-F2B", "O-235-G1", "O-235-G1B", "O-235-G2A", "O-235-G2B", "O-235-H2C", "O-235-J2A", "O-235-J2B", "O-235-K2A", "O-235-K2B", "O-235-K2C", "O-235-L2A", "O-235-L2C", "O-235-M1", "O-235-M2C", "O-235-M3C", "O-235-N2A", "O-235-N2C", "O-235-P1", "O-235-P2A", "O-235-P2C", "O-235-P3C", "O-320-A1A", "O-320-A1B", "O-320-A2A", "O-320-A2B", "O-320-A2C", "O-320-A2D", "O-320-A3A", "O-320-A3B", "O-320-A3C", "O-320-B1A", "O-320-B1B", "O-320-B2A", "O-320-B2B", "O-320-B2C", "O-320-B2D", "O-320-B2E", "O-320-B3A", "O-320-B3B", "O-320-B3C", "O-320-D1A", "O-320-D1B", "O-320-D1C", "O-320-D1D", "O-320-D1F", "O-320-D2A", "O-320-D2B", "O-320-D2C", "O-320-D2F", "O-320-D2J", "O-320-D3G", "O-320-E1A", "O-320-E1B", "O-320-E1C", "O-320-E1F", "O-320-E1J", "O-320-E2A", "O-320-E2B", "O-320-E2C", "O-320-E2D", "O-320-E2F", "O-320-E2G", "O-320-E2H", "O-320-E3D", "O-320-E3H", "IO-320-B1A", "IO-320-B1C", "IO-320-B1D", "IO-320-B1E", "IO-320-B2A", "IO-320-C1A", "IO-320-C1B", "IO-320-D1A", "IO-320-D1B", "IO-320-D1C", "IO-320-E1A", "IO-320-E1B", "IO-320-E2A", "IO-320-E2B", "AIO-320-A1B", "AIO-320-B1B", "AIO-320-C1B", "LIO-320-B1A", "LIO-320-C1A", "AEIO-320-D1B", "AEIO-320-D2B", "AEIO-320-E1A", "AEIO-320-E1B", "AEIO-320-E2A", "AEIO-320-E2B", "VO-435-A1A", "VO-435-A1B", "VO-435-A1C", "VO-435-A1D", "VO-435-A1E", "VO-435-A1F", "VO-435-B1A", "TVO-435-A1A", "TVO-435-B1A", "TVO-435-B1B", "TVO-435-C1A", "TVO-435-D1A", "TVO-435-D1B", "TVO-435-E1A", "TVO-435-F1A", "TVO-435-G1A", "TVO-435-G1B", "O-540-J1A5D", "O-540-J1B5D", "O-540-J1C5D", "O-540-J1D5D", "O-540-J2A5D", "O-540-J2B5D", "O-540-J2C5D", "O-540-J2D5D", "O-540-J3A5", "O-540-J3A5D", "O-540-J3C5D", "O-540-L3C5D", "IO-540-AB1A5", "IO-540-J4A5", "IO-540-W1A5", "IO-540-W1A5D", "IO-540-W3A5D"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["LW-13445"],
+    "byReference": [],
+    "otherConditions": [
+      "installed piston pin P/N LW-13445 manufactured between January 7, 2021 and December 15, 2025",
+      "if the piston pin date of manufacture cannot be determined, the AD is applicable",
+      "not applicable if the current LW-13445 piston pins were installed prior to January 7, 2021"
+    ]
+  },
+  "supersedes": ["2026-17-10"],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [{ "amount": 5, "unit": "hours", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(4)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(5)",
+        "initial": [
+          { "amount": 25, "unit": "hours", "basis": "EFFECTIVE_DATE" },
+          { "amount": 150, "unit": "hours", "basis": "SINCE_NEW" }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "O-320-E2D", "serialNumber": "L-12345-27A", "installedParts": [{ "partNumber": "LW-13445", "serialNumber": "", "manufactureDate": "2023-01-15" }], "modifications": [] }, "expected": "APPLIES", "why": "Listed model with LW-13445 piston pin manufactured within Jan 7, 2021 - Dec 15, 2025" },
+    { "asset": { "kind": "engine", "model": "O-360-A1A", "serialNumber": "L-22222-36A", "installedParts": [{ "partNumber": "LW-13445", "serialNumber": "", "manufactureDate": "2023-01-15" }], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "O-360-A1A not in table 1" },
+    { "asset": { "kind": "engine", "model": "IO-540-W1A5", "serialNumber": "L-33333-48E", "installedParts": [{ "partNumber": "LW-13445", "serialNumber": "", "manufactureDate": "2020-06-01" }], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Listed model but recorded LW-13445 pin manufactured before Jan 7, 2021" }
+  ],
+  "notes": "Table 1 line wrapping drops leading hyphens on some suffixes (E1, J2B, M2C, P3C for O-235; D1A for IO-320); expanded as O-235-E1 etc. VO-435/TVO-435 parenthetical military designations (e.g. O-435-21) dropped. Engines have multiple piston pins; a single recorded pin outside date range does not prove all pins are outside, so edge case 3 could arguably be NEEDS_REVIEW. Group 1/Group 2 compliance split: (h)(1) 5 hours TIS after effective date (except Group 2 >=150 h TIS); (h)(3) Group 1 pins Jan 7 2021-Mar 22 2023: next cylinder removal or next overhaul, whichever first (no fixed time); (h)(4) Group 2 >=150 h TIS: before further flight; (h)(5) Group 2 <150 h: within 25 h after effective date or before 150 total h TIS since pin installation, whichever first ('since installation' encoded as SINCE_NEW; ambiguous). Unknown pin manufacture date = affected/Group 2."
+}

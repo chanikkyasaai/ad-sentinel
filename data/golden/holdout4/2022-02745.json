@@ -1,0 +1,26 @@
+{
+  "frDoc": "2022-02745",
+  "adNumber": "2022-03-09",
+  "effectiveDate": "2022-03-17",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["S-76D"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["C17149HA01"],
+    "byReference": [],
+    "otherConditions": ["Thales GPS TopStar 200 LPV receiver P/N C17149HA01 installed"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)", "initial": [{"amount":130,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"S-76D","serialNumber":"761050","installedParts":[{"partNumber":"C17149HA01","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "S-76D with affected GPS receiver P/N C17149HA01 installed" },
+    { "asset": {"kind":"aircraft","model":"S-76C","serialNumber":"760500","installedParts":[{"partNumber":"C17149HA01","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "Model S-76C not listed" },
+    { "asset": {"kind":"aircraft","model":"S-76D","serialNumber":"761060","installedParts":[{"partNumber":"C17149RA01","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "parts recorded; replacement receiver P/N C17149RA01 installed, not the affected C17149HA01" }
+  ],
+  "notes": "(b) says this AD 'affects' AD 2020-08-02 (does not replace it); (g)(3) terminates AD 2020-08-02 requirements upon doing (g)(1). So supersedes left empty. (g)(2) is an installation prohibition with no compliance time."
+}

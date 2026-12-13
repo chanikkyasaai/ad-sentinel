@@ -1,0 +1,81 @@
+{
+  "frDoc": "2022-08852",
+  "adNumber": "2022-09-13",
+  "effectiveDate": "2022-05-31",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PA-34-200"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "34-7250001",
+          "to": "34-7450220"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-34-200",
+        "serialNumber": "34-7350112",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "model listed, serial inside range"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-34-200T",
+        "serialNumber": "34-7570001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PA-34-200T not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-34-200",
+        "serialNumber": "34-7450220",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "serial at upper range boundary (inclusive)"
+    }
+  ],
+  "notes": "(g)(1) action is to incorporate into maintenance records a 500-hour life limit for bolt P/Ns 693-215 and NAS6207-50D within 90 days; the 500-hour life limit itself is a part life limit, not encoded as a repeat interval. (g)(2) has no compliance time."
+}

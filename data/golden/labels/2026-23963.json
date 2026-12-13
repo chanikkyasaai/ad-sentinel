@@ -1,0 +1,92 @@
+{
+  "frDoc": "2026-23963",
+  "adNumber": "2026-24-02",
+  "effectiveDate": "2026-12-30",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PC-6",
+      "PC-6-H1",
+      "PC-6-H2",
+      "PC-6/350",
+      "PC-6/350-H1",
+      "PC-6/350-H2",
+      "PC-6/A",
+      "PC-6/A-H1",
+      "PC-6/A-H2",
+      "PC-6/B-H2",
+      "PC-6/B1-H2",
+      "PC-6/B2-H2",
+      "PC-6/B2-H4",
+      "PC-6/C-H2",
+      "PC-6/C1-H2"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2021-11-08"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-6/B2-H4",
+        "serialNumber": "900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "model listed, all S/Ns"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47E",
+        "serialNumber": "2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Pilatus model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-6/350-H2",
+        "serialNumber": "350",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "PC-6/350-H2 explicitly listed (less common variant)"
+    }
+  ],
+  "notes": "All S/Ns. Airplanes may also be identified as Fairchild Republic/Fairchild Industries/Fairchild Heli Porter/Fairchild-Hiller airplanes (Note 1). ALS/program revision within 30 days after effective date per (h)(3); task thresholds per EASA AD 2025-0281 limitations or 30 days, whichever later."
+}

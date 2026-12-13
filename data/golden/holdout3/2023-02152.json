@@ -1,0 +1,137 @@
+{
+  "frDoc": "2023-02152",
+  "adNumber": "2023-02-12",
+  "effectiveDate": "2023-02-17",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "GTSIO-520",
+      "IO-470",
+      "IO-520",
+      "IO-550",
+      "IOF-550",
+      "LIO-470",
+      "LIO-520",
+      "LTSIO-520",
+      "O-470",
+      "TSIO-470",
+      "TSIO-520",
+      "TSIO-550",
+      "TSIOF-550",
+      "TSIOL-550"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "SA539988"
+    ],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "SAP MSB22-01 A"
+      }
+    ],
+    "otherConditions": [
+      "Engine listed in Application Table of SAP MSB22-01 A",
+      "(c)(1) SAP cylinder assembly with P/N and S/N in Table 1 of SAP MSB22-01 A installed on or after January 20, 2022",
+      "(c)(2) cylinder assembly repaired and installed on or after January 20, 2022 with SAP intake valve P/N SA539988 lot 19077 O",
+      "(c)(3) SAP intake valve P/N SA539988 lot number 19077 O installed"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-550-N",
+        "serialNumber": "1012345",
+        "installedParts": [
+          {
+            "partNumber": "SA539988",
+            "serialNumber": "19077 O"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "affected valve P/N recorded, but lot number field unknown and engine must be in MSB Application Table"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "O-200-A",
+        "serialNumber": "200999",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "O-200 not a listed model series"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-520-BB",
+        "serialNumber": "555777",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "SAP MSB22-01 A": "out"
+        }
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model series listed but confirmed not in SAP MSB22-01 A Application Table"
+    }
+  ],
+  "notes": "Models listed are series designations as named in (c); exact models are those in the SAP MSB22-01 A Application Table. (g)(2) also has a conditional before-further-flight valve replacement after the 30-day inspection (not split out because it is in the same paragraph). Cylinder P/Ns are only in MSB Table 1."
+}

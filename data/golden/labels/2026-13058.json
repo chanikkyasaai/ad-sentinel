@@ -1,0 +1,63 @@
+{
+  "frDoc": "2026-13058",
+  "adNumber": "2026-13-09",
+  "effectiveDate": "2026-07-14",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "PW210A",
+      "PW210A1",
+      "PW210S"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW210A",
+        "serialNumber": "PCE-PW0123",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all PW210A engines"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW206B",
+        "serialNumber": "PCE-BH0123",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PW206B not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW210S",
+        "serialNumber": "PCE-PW9999",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all PW210S engines; no serial restriction"
+    }
+  ],
+  "notes": "Compliance per Transport Canada AD CF-2026-23 (hours air time replaced by hours TIS; engine start definition in (g))."
+}

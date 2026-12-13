@@ -1,0 +1,29 @@
+{
+  "frDoc": "2021-26332",
+  "adNumber": "2021-22-11",
+  "effectiveDate": "2022-01-10",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["369D","369E","369F","369FF","369H","369HE","369HM","369HS","500N","600N"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["369H7531-9","369H7531-11","369H7531-13"],
+    "byReference": [],
+    "otherConditions": ["pilot-to-copilot tail rotor torque tube P/N 369H7531-9/-11/-13 installed"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)(i)", "initial": [{"amount":100,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(ii)", "initial": [{"amount":5,"unit":"hours","basis":"EFFECTIVE_DATE"},{"amount":30,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "LATER", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(iii)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(2)", "initial": [], "initialCombinator": "SINGLE", "repeat": [{"amount":300,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"369FF","serialNumber":"1234FF","installedParts":[{"partNumber":"369H7531-11","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "listed model with torque tube P/N 369H7531-11 installed" },
+    { "asset": {"kind":"aircraft","model":"MD900","serialNumber":"900-00100","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "MD900 not listed" },
+    { "asset": {"kind":"aircraft","model":"500N","serialNumber":"LN100","installedParts":[{"partNumber":"369H7531-7","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "parts recorded; torque tube dash -7 is not one of -9/-11/-13" }
+  ],
+  "notes": "(g)(1)(i) for <=600 total hours TIS, (g)(1)(ii) for >600 total hours TIS. (g)(1)(iii) and (g)(2) removal before further flight is conditional on findings. (g)(2) repeat 300 h TIS after the (g)(1) inspection."
+}

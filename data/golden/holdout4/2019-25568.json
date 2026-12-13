@@ -1,0 +1,117 @@
+{
+  "frDoc": "2019-25568",
+  "adNumber": "2019-23-10",
+  "effectiveDate": "2019-11-22",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "E33",
+      "E33A",
+      "E33C",
+      "F33",
+      "G33",
+      "35-C33",
+      "35-C33A",
+      "S35",
+      "V35",
+      "V35A",
+      "36",
+      "F33A",
+      "F33C",
+      "V35B",
+      "A36"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "CE-290",
+          "to": "CE-680"
+        },
+        {
+          "from": "CJ-26",
+          "to": "CJ-128"
+        },
+        {
+          "from": "D-9069",
+          "to": "D-9961"
+        },
+        {
+          "from": "E-185",
+          "to": "E-925"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2019-21-08"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "V35",
+        "serialNumber": "D-1000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Model V35 is in group (c)(1), all serial numbers"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A36",
+        "serialNumber": "E-926",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "A36 affected only for S/Ns E-185 through E-925; E-926 is outside"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "F33A",
+        "serialNumber": "CE-290",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "F33A lower range boundary CE-290 is inclusive"
+    }
+  ],
+  "notes": "Serial rules differ by group: (c)(1) models E33,E33A,E33C,F33,G33,35-C33,35-C33A,S35,V35,V35A,36 are all S/Ns; ranges apply only to F33A (CE-290-CE-680), F33C (CJ-26-CJ-128), V35B (D-9069-D-9961), A36 (E-185-E-925). (g) 30 days is after Nov 22, 2019, 'the effective date retained from AD 2019-21-08', which equals this AD's effective date. (h) follow-on actions are 'before further flight after the inspection required by (g)' - sequenced to (g), so no IMMEDIATE initial recorded."
+}

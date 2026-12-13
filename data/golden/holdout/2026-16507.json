@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-16507",
+  "adNumber": "2026-16-05",
+  "effectiveDate": "2026-09-17",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["AS350B2"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "EASA_AD", "id": "EASA AD 2025-0263" }],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "AS350B2", "serialNumber": "9104", "installedParts": [], "modifications": [], "effectivityConfirmations": { "EASA AD 2025-0263": "in" } }, "expected": "APPLIES", "why": "model listed and effectivity per EASA AD 2025-0263 confirmed in" },
+    { "asset": { "kind": "aircraft", "model": "AS350B3", "serialNumber": "8200", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "only AS350B2 listed" },
+    { "asset": { "kind": "aircraft", "model": "AS350B2", "serialNumber": "3567", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "(c) limits to AS350B2 'as specified in' EASA AD 2025-0263; no effectivity confirmation recorded" }
+  ],
+  "notes": "(c) says 'all ... AS350B2 helicopters as specified in EASA AD 2025-0263' - wording mixes 'all' with by-reference; treated as by-reference narrowing (EASA AD likely limits by diode installation/serials). serials.all true because FAA text states no serial range."
+}

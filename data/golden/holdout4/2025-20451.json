@@ -1,0 +1,67 @@
+{
+  "frDoc": "2025-20451",
+  "adNumber": "2025-21-04",
+  "effectiveDate": "2025-12-26",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "AW169"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2024-09-02"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AW169",
+        "serialNumber": "69100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all AW169 helicopters affected"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AW139",
+        "serialNumber": "31500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "AW139 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AW169",
+        "serialNumber": "69200",
+        "installedParts": [
+          {
+            "partNumber": "3G2560V00131"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "model-wide applicability; recorded parts do not narrow scope (float P/Ns only drive actions in EASA Emergency AD 2023-0188-E)"
+    }
+  ],
+  "notes": "Compliance by reference to EASA Emergency AD 2023-0188-E; Group 1 helicopters use June 5, 2024 (AD 2024-09-02 effective date) as the reference date, others this AD's effective date. No FAA-stated times."
+}

@@ -1,0 +1,70 @@
+{
+  "frDoc": "2024-27593",
+  "adNumber": "2024-22-07",
+  "effectiveDate": "2024-12-31",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DHC-8-401",
+      "DHC-8-402"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "TCCA_AD",
+        "id": "Transport Canada AD CF-2024-01"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-8-402",
+        "serialNumber": "4300",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; effectivity defined by Transport Canada AD CF-2024-01"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-8-311",
+        "serialNumber": "500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DHC-8-311 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-8-401",
+        "serialNumber": "4010",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Transport Canada AD CF-2024-01": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and TCCA AD effectivity confirmed in"
+    }
+  ],
+  "notes": "Applicability and compliance times both by reference to TCCA AD CF-2024-01; FAA exceptions only substitute effective date and flight hours for air time."
+}

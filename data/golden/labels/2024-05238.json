@@ -1,0 +1,80 @@
+{
+  "frDoc": "2024-05238",
+  "adNumber": "2024-04-51",
+  "effectiveDate": "2024-03-28",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "PT6A-64",
+      "PT6A-66",
+      "PT6A-66A",
+      "PT6A-66B",
+      "PT6A-66D",
+      "PT6A-67",
+      "PT6A-67A",
+      "PT6A-67AF",
+      "PT6A-67AG",
+      "PT6A-67B",
+      "PT6A-67D",
+      "PT6A-67F",
+      "PT6A-67P",
+      "PT6A-67R",
+      "PT6A-67RM",
+      "PT6A-67T",
+      "PT6A-68",
+      "PT6A-68D",
+      "PT6E-67XP",
+      "PT6E-66XT"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PT6A-67D",
+        "serialNumber": "PCE-RX0001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "model listed in (c); no further narrowing in (c)"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PT6A-60A",
+        "serialNumber": "PCE-RX0001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "P&WC model not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PT6E-66XT",
+        "serialNumber": "PCE-RX0001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "PT6E-66XT is explicitly listed (PT6E family, not PT6A)"
+    }
+  ],
+  "notes": "Final rule of emergency AD 2024-04-51 (issued 2024-02-16), effective on receipt for those given actual notice; 2024-03-28 for everyone else. All actions and compliance times are per Transport Canada Emergency AD CF-2024-05 (hours air time read as flight hours). Applicability in (c) is a closed model list; the TC AD is cited only for actions, though it may itself contain part-level effectivity."
+}

@@ -1,0 +1,68 @@
+{
+  "frDoc": "2026-13538",
+  "adNumber": "2026-13-04",
+  "effectiveDate": "2026-08-10",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "H160-B"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "modified by STC SR00223IB",
+      "date of issuance of original airworthiness certificate or original export certificate of airworthiness on or before October 3, 2024"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "H160-B",
+        "serialNumber": "1020",
+        "installedParts": [],
+        "modifications": [
+          "STC SR00223IB"
+        ],
+        "manufactureDate": "2022-03-01"
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "STC recorded but original airworthiness certificate date not a recorded field"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "H160-B",
+        "serialNumber": "1021",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2022-03-01"
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "STC SR00223IB installation not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "H175",
+        "serialNumber": "5021",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "H175 (EC175B) not listed"
+    }
+  ],
+  "notes": "Compliance per EASA AD 2024-0075 with FAA exceptions (affected passenger window defined by P/N and S/N in Vision Systems Vendor SB 02-050-015 Rev 0 - this defines affected parts for actions, not affected helicopters). No FAA-stated compliance times. Two narrowing conditions (STC + certificate date); no test can be definitively APPLIES from the available fields."
+}

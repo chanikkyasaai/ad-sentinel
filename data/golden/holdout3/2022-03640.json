@@ -1,0 +1,131 @@
+{
+  "frDoc": "2022-03640",
+  "adNumber": "2022-04-04",
+  "effectiveDate": "2022-03-29",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "C-125-1",
+      "C-125-2",
+      "C145-2",
+      "C145-2H",
+      "IO-360-C",
+      "IO-360-D",
+      "IO-360-DB",
+      "IO-360-H",
+      "IO-360-HB",
+      "IO-360-K",
+      "IO-360-KB",
+      "IO-470-E",
+      "IO-470-S",
+      "IO-550-B",
+      "IO-550-G",
+      "O-300-B",
+      "O-300-C",
+      "O-300-D",
+      "O-300-E",
+      "O-470-A",
+      "O-470-B",
+      "O-470-G",
+      "O-470-J",
+      "O-470-K",
+      "O-470-L",
+      "O-470-M",
+      "O-470-N",
+      "O-470-R",
+      "O-470-S",
+      "O-470-U",
+      "O-470-11",
+      "O-470-15",
+      "TSIO-360-E",
+      "TSIO-360-EB",
+      "TSIO-360-F",
+      "TSIO-360-FB",
+      "TSIO-360-GB",
+      "TSIO-360-LB",
+      "TSIO-360-MB",
+      "TSIO-360-SB",
+      "TSIO-520-C",
+      "TSIO-520-CE",
+      "TSIO-520-E",
+      "TSIO-520-UB",
+      "IO-520-A",
+      "IO-520-B",
+      "IO-520-BA",
+      "IO-520-BB",
+      "IO-520-C",
+      "IO-520-D",
+      "IO-520-J",
+      "IO-520-L"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "F&M Enterprises or Stratus Tool Technologies oil filter adapter installed per STC SE8409SW, SE09356SC, or SE10348SC"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-520-D",
+        "serialNumber": "123456-R",
+        "installedParts": [],
+        "modifications": [
+          "STC SE09356SC"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "model listed and qualifying oil filter adapter STC recorded"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-520-E",
+        "serialNumber": "234567-R",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "IO-520-E not in the listed IO-520 variants"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "O-470-U",
+        "serialNumber": "345678-R",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed but oil filter adapter STC status not recorded"
+    }
+  ],
+  "notes": "(g) compliance is 50 flight hours after effective date OR next scheduled oil change, whichever first; the oil-change term cannot be encoded so only the 50-hour term is listed with FIRST. (h) installation prohibition has no compliance time."
+}

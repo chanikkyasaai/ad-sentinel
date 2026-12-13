@@ -1,0 +1,49 @@
+{
+  "frDoc": "2025-19555",
+  "adNumber": "2025-20-18",
+  "effectiveDate": "2025-10-30",
+  "productType": "engine",
+  "applicability": {
+    "models": ["TAE 125-02-125"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)(i)",
+        "initial": [{ "amount": 5, "unit": "hours", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(1)(ii)",
+        "initial": [{ "amount": 55, "unit": "hours", "basis": "LAST_DONE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "TAE 125-02-125", "serialNumber": "02-01-12345", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "Model TAE 125-02-125, no serial restriction" },
+    { "asset": { "kind": "engine", "model": "TAE 125-02-99", "serialNumber": "02-01-12345", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Only TAE 125-02-125 is listed" },
+    { "asset": { "kind": "engine", "model": "TAE 125-02-114", "serialNumber": "02-01-00001", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Sibling TAE 125-02 variant not listed" }
+  ],
+  "notes": "(h)(1)(i): engines with >=50 FH since last coolant replacement (or since new if never replaced) as of effective date: within 5 FH after effective date. (h)(1)(ii): engines with <50 FH: within 5 FH after accumulating 50 FH since last coolant replacement or since new - encoded as 55 hours LAST_DONE (basis is coolant replacement, or SINCE_NEW if never replaced); ambiguous encoding. One-time inspection, no repeat stated. (h)(2)/(h)(3) conditional before-further-flight corrective actions. Coolant-related, not serial-restricted."
+}

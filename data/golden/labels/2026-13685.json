@@ -1,0 +1,68 @@
+{
+  "frDoc": "2026-13685",
+  "adNumber": "2026-13-12",
+  "effectiveDate": "2026-08-11",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "430"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "49001",
+          "to": "49129"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2025-09-03"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "430",
+        "serialNumber": "49050",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N within 49001-49129"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "429",
+        "serialNumber": "57001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Bell model 429 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "430",
+        "serialNumber": "49130",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N just above range end 49129"
+    }
+  ],
+  "notes": "Compliance per Transport Canada AD CF-2024-40, with its effective date replaced by May 13, 2025 (effective date of superseded AD 2025-09-03), and hours air time read as hours TIS."
+}

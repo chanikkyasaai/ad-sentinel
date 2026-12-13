@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-10270",
+  "adNumber": "2026-10-01",
+  "effectiveDate": "2026-06-26",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["ERJ 190-100 ECJ"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "ANAC_AD", "id": "ANAC AD 2024-07-01" }],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "ERJ 190-100 ECJ", "serialNumber": "19000123", "installedParts": [], "modifications": [], "effectivityConfirmations": { "ANAC AD 2024-07-01": "in" } }, "expected": "APPLIES", "why": "Listed model and effectivity confirmed in ANAC AD 2024-07-01" },
+    { "asset": { "kind": "aircraft", "model": "ERJ 190-100 STD", "serialNumber": "19000123", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Only ERJ 190-100 ECJ listed" },
+    { "asset": { "kind": "aircraft", "model": "ERJ 190-100 ECJ", "serialNumber": "19000456", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Listed model but affected airplanes are as identified in ANAC AD 2024-07-01; no effectivity confirmation recorded" }
+  ],
+  "notes": "Serials marked all:true because FAA text has no serial restriction; actual effectivity narrowed by ANAC AD 2024-07-01. Compliance times by reference to ANAC AD; FAA exception (h)(3) requires on-condition actions before further flight after each inspection."
+}

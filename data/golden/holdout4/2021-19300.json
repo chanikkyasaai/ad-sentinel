@@ -1,0 +1,113 @@
+{
+  "frDoc": "2021-19300",
+  "adNumber": "2021-19-08",
+  "effectiveDate": "2021-09-22",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R44",
+      "R44 II"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "C029-3"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "tail rotor blade P/N C029-3 with blade S/N 9410 through 9909 inclusive installed"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(4)",
+        "initial": [
+          {
+            "amount": 3,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "12000",
+        "installedParts": [
+          {
+            "partNumber": "C029-3",
+            "serialNumber": "9500"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "listed model with C029-3 blade S/N 9500 inside 9410-9909"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R66",
+        "serialNumber": "0900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "R66 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44",
+        "serialNumber": "2100",
+        "installedParts": [
+          {
+            "partNumber": "C029-3",
+            "serialNumber": "9910"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "blade S/N 9910 just above the 9909 upper bound"
+    }
+  ],
+  "notes": "(g)(1) check is before further flight then before each flight; per-flight repeat not encodable in units, repeat left empty. (g)(4) removal within 3 months terminates the checks. Blade S/N range is a part serial (otherConditions), not aircraft serials."
+}

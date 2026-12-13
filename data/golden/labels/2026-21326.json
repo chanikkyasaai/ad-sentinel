@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-21326",
+  "adNumber": "2026-20-16",
+  "effectiveDate": "2026-11-23",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["787-8", "787-9", "787-10"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": ["equipped with Rolls-Royce Deutschland Model Trent 1000-AE3, 1000-CE3, 1000-D3, 1000-G3, 1000-H3, 1000-J3, or 1000-K3 engines"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "787-9", "serialNumber": "38123", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Listed model, but applicability requires Trent 1000-AE3/CE3/D3/G3/H3/J3/K3 engines; engine type not recorded" },
+    { "asset": { "kind": "aircraft", "model": "777-300ER", "serialNumber": "38124", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "777-300ER not listed" },
+    { "asset": { "kind": "aircraft", "model": "787-10", "serialNumber": "60123", "installedParts": [{ "partNumber": "725Z2300-307", "serialNumber": "", "manufactureDate": "" }], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Fan cowl P/N 725Z2300-307 relates only to the parts installation prohibition, not applicability; engine type still unrecorded" }
+  ],
+  "notes": "FAA (c) states models plus engine-equipment condition directly; it does not say 'as identified in' the RB, but (h) indicates the RB 'Effectivity' paragraph is used, so actual airplane effectivity may be narrower (RB B787-81205-SB540022-00 RB). Not listed under byReference because (c) does not cite it; arguable. Compliance times by reference to Boeing Special Attention Requirements Bulletin B787-81205-SB540022-00 RB."
+}

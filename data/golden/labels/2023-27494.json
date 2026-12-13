@@ -1,0 +1,44 @@
+{
+  "frDoc": "2023-27494",
+  "adNumber": "2023-25-02",
+  "effectiveDate": "2023-12-19",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["PA-46-350P", "PA-46-500TP", "PA-46-600TP"],
+    "serials": {
+      "all": false,
+      "ranges": [
+        { "from": "4636811", "to": "4636814" },
+        { "from": "4636816", "to": "4636829" },
+        { "from": "4697692", "to": "4697700" },
+        { "from": "4698224", "to": "4698240" },
+        { "from": "4698242", "to": "4698274" }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "PA-46-350P", "serialNumber": "4636812", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "PA-46-350P S/N within 4636811-4636814" },
+    { "asset": { "kind": "aircraft", "model": "PA-46-310P", "serialNumber": "4636812", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "PA-46-310P not listed" },
+    { "asset": { "kind": "aircraft", "model": "PA-46-350P", "serialNumber": "4636815", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "S/N 4636815 is the gap between the two PA-46-350P ranges" }
+  ],
+  "notes": "Serial ranges are per model: PA-46-350P 4636811-4636814 and 4636816-4636829; PA-46-500TP 4697692-4697700; PA-46-600TP 4698224-4698240 and 4698242-4698274 (4698241 not included). Union recorded in ranges. Compliance: before further flight after effective date, actions per Piper SB 1409A (SB defines actions only)."
+}

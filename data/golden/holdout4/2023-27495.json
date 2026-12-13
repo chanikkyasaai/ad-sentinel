@@ -1,0 +1,138 @@
+{
+  "frDoc": "2023-27495",
+  "adNumber": "2023-22-17",
+  "effectiveDate": "2024-01-19",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DHC-3"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 6,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(4)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(5)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-3",
+        "serialNumber": "123",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "DHC-3 all serial numbers"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-2 Mk. I",
+        "serialNumber": "1500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DHC-2 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-3",
+        "serialNumber": "466",
+        "installedParts": [],
+        "modifications": [
+          "STC SA09857SC"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "Turbine-conversion STC does not change the model; AD covers all DHC-3 with no carve-out"
+    }
+  ],
+  "notes": "(g)(1) one-time inspection within 6 months. (g)(2)-(5) before further flight only if findings. (h)(1) report within 30 days after an inspection done on/after the effective date (basis is the inspection date, recorded LAST_DONE); (h)(2) within 30 days after effective date for earlier inspections. Transport Canada AD CF-2022-41 related info only. STC number in test case 3 is illustrative."
+}

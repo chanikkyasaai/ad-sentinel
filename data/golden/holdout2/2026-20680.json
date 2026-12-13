@@ -1,0 +1,102 @@
+{
+  "frDoc": "2026-20680",
+  "adNumber": "2026-20-10",
+  "effectiveDate": "2026-11-12",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "787-8",
+      "787-9",
+      "787-10"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "Boeing Alert Requirements Bulletin B787-81205-SB270055-00 RB"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2019-20-07"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(i)",
+        "initial": [
+          {
+            "amount": 60,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(j)",
+        "initial": [
+          {
+            "amount": 60,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "787-9",
+        "serialNumber": "38500",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Boeing Alert Requirements Bulletin B787-81205-SB270055-00 RB": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "787-9 listed and RB effectivity confirmed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "777-300ER",
+        "serialNumber": "40000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "777 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "787-10",
+        "serialNumber": "60100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Model listed but affected airplanes are as identified in RB SB270055-00 RB Issue 002; no confirmation recorded"
+    }
+  ],
+  "notes": "Replaces AD 2019-20-07. (i) AFM and (j) maintenance program revisions are retained: 'within 60 days after October 11, 2019' (effective date of AD 2019-20-07, NOT this AD) - encoded EFFECTIVE_DATE but the reference date is 2019-10-11. (g) and (l) times by reference to RBs SB270051-00 and SB270055-00; (l) terminates (g),(i),(j)."
+}

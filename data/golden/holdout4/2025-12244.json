@@ -1,0 +1,99 @@
+{
+  "frDoc": "2025-12244",
+  "adNumber": "2025-13-02",
+  "effectiveDate": "2025-08-05",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "EMB-545",
+      "EMB-550"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(4)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(5)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 24,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-550",
+        "serialNumber": "55000100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all EMB-550 airplanes affected"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-505",
+        "serialNumber": "50500100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "EMB-505 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-545",
+        "serialNumber": "55010999",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "no serial restriction; any EMB-545 serial in scope"
+    }
+  ],
+  "notes": "Applicability is all EMB-545/-550 (not by reference). Compliance by reference to ANAC AD 2024-08-02; FAA text directly states on-condition actions before further flight ((h)(2)) and repeat intervals 12 months (operational test, ANAC para (c)) and 24 months (lubrication, ANAC para (e)); initial times are in the ANAC AD."
+}

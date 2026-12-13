@@ -1,0 +1,108 @@
+{
+  "frDoc": "2024-28552",
+  "adNumber": "2024-24-11",
+  "effectiveDate": "2024-12-23",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "SR20",
+      "SR22",
+      "SR22T"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "19181-001",
+      "19181-002",
+      "46505-001"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "equipped with upper power lever P/N 19181-001, 19181-002, or 46505-001"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 1200,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 10,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 15,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          {
+            "amount": 110,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "SR22",
+        "serialNumber": "4001",
+        "installedParts": [
+          {
+            "partNumber": "19181-002"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "SR22 with upper power lever P/N 19181-002 installed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "SF50",
+        "serialNumber": "0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Cirrus SF50 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "SR22T",
+        "serialNumber": "2001",
+        "installedParts": [
+          {
+            "partNumber": "19181-003"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded and no listed upper power lever P/N installed"
+    }
+  ],
+  "notes": "Initial: latest of (i) before the upper power lever accumulates 1,200 hours TIS (part hours; airplane hours may be used if unknown), (ii) within 10 hours TIS after effective date, (iii) within 15 days after effective date. Repeat 110 hours TIS. (h) report within 5 days after inspections or effective date, whichever later. With installedParts [] the case would be NEEDS_REVIEW."
+}

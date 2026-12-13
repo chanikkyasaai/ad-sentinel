@@ -1,0 +1,110 @@
+{
+  "frDoc": "2025-19900",
+  "adNumber": "2025-23-08",
+  "effectiveDate": "2025-12-02",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "182Q",
+      "182R"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "SP01170459-0",
+      "SP01170385-1",
+      "SP01170460-0",
+      "SP01170386-1",
+      "1500004183-1",
+      "1500004182-1"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "Equipped with an affected intercooler inlet/outlet hose (P/Ns per (g)(1)) installed in accordance with STC SA03302AT"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)",
+        "initial": [
+          {
+            "amount": 500,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "182Q",
+        "serialNumber": "18266001",
+        "installedParts": [
+          {
+            "partNumber": "SP01170459-0"
+          }
+        ],
+        "modifications": [
+          "STC SA03302AT"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "model listed, affected hose P/N installed, STC SA03302AT recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "182P",
+        "serialNumber": "18264001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "182R",
+        "serialNumber": "18268001",
+        "installedParts": [
+          {
+            "partNumber": "SP01170459-0"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "affected P/N installed but STC SA03302AT installation not recorded"
+    }
+  ],
+  "notes": "(c) incorporates the affected-part P/Ns by reference to definition (g)(1); listed here as partNumbers. (h)(1): before further flight after the effective date, then every 50 flight hours. (h)(3) wording is ambiguous: 'Within 500 flight hours since first installation of an affected part on the airplane after the effective date of this AD or before further flight, whichever is later' - basis recorded as SINCE_NEW (hours since first installation of the part) combined LATER with before-further-flight. Flight hours recorded as hours."
+}

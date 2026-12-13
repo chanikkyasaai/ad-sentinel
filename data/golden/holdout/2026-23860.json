@@ -1,0 +1,44 @@
+{
+  "frDoc": "2026-23860",
+  "adNumber": "2026-22-14",
+  "effectiveDate": "2026-12-29",
+  "productType": "engine",
+  "applicability": {
+    "models": ["CFM56-7B20","CFM56-7B22","CFM56-7B24","CFM56-7B26","CFM56-7B27","CFM56-7B22/B1","CFM56-7B24/B1","CFM56-7B26/B1","CFM56-7B26/B2","CFM56-7B27/B1","CFM56-7B27/B3","CFM56-7B20/3","CFM56-7B22/3","CFM56-7B24/3","CFM56-7B26/3","CFM56-7B27/3","CFM56-7B22/3B1","CFM56-7B24/3B1","CFM56-7B26/3B1","CFM56-7B26/3B2","CFM56-7B26/3F","CFM56-7B26/3B2F","CFM56-7B27/3B1","CFM56-7B27/3B3","CFM56-7B27/3F","CFM56-7B27/3B1F","CFM56-7B20E","CFM56-7B22E","CFM56-7B24E","CFM56-7B26E","CFM56-7B27E","CFM56-7B22E/B1","CFM56-7B24E/B1","CFM56-7B26E/B1","CFM56-7B26E/B2","CFM56-7B26E/F","CFM56-7B26E/B2F","CFM56-7B27E/B1","CFM56-7B27E/B3","CFM56-7B27E/F","CFM56-7B27E/B1F","CFM56-7B20/2","CFM56-7B22/2","CFM56-7B24/2","CFM56-7B26/2","CFM56-7B27/2","CFM56-7B27A","CFM56-7B27AE","CFM56-7B27A/3"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["2018-26-01"],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          { "amount": 17000, "unit": "cycles", "basis": "SINCE_NEW" },
+          { "amount": 1600, "unit": "cycles", "basis": "LAST_DONE" }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [{ "amount": 1600, "unit": "cycles", "basis": "LAST_DONE" }],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [{ "amount": 0, "unit": "days", "basis": "IMMEDIATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "CFM56-7B26/3", "serialNumber": "890123", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "model listed in (c); all serials affected" },
+    { "asset": { "kind": "engine", "model": "CFM56-5B4/3", "serialNumber": "577201", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "CFM56-5B series not listed in (c)" },
+    { "asset": { "kind": "engine", "model": "CFM56-7B18", "serialNumber": "874550", "installedParts": [], "modifications": ["SB 72-1033"] }, "expected": "NOT_APPLICABLE", "why": "CFM56-7B18 is a 7B-series rating but is not among the models listed in (c); list starts at -7B20" }
+  ],
+  "notes": "Initial threshold 1,600 FCs is measured since the last dovetail inspection done before the effective date (recorded as LAST_DONE). Fan blade CSN is a part-level usage, not engine CSN. (h)(2) is conditional on unserviceable indication."
+}

@@ -1,0 +1,41 @@
+{
+  "frDoc": "2026-13983",
+  "adNumber": "2026-14-05",
+  "effectiveDate": "2026-08-14",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["A319-151N","A319-153N","A319-171N","A319-173N","A320-251N","A320-252N","A320-253N","A320-271N","A320-272N","A320-273N","A321-251N","A321-251NX","A321-252N","A321-252NX","A321-253N","A321-253NX","A321-253NY","A321-271N","A321-271NX","A321-271NY","A321-272N","A321-272NX"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["2025-11-02"],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [{ "amount": 7, "unit": "days", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(i)",
+        "initial": [{ "amount": 7, "unit": "days", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "A321-271NX", "serialNumber": "10234", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "A321-271NX listed in (c)(3); all serials" },
+    { "asset": { "kind": "aircraft", "model": "A320-214", "serialNumber": "5521", "installedParts": [], "modifications": ["mod 162344"] }, "expected": "NOT_APPLICABLE", "why": "A320ceo model A320-214 not listed; only neo (N) models" },
+    { "asset": { "kind": "aircraft", "model": "A321-272NY", "serialNumber": "11002", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "(c)(3) lists -253NY and -271NY only; -272NY is not named" }
+  ],
+  "notes": "(g) retained: 7 days after June 11, 2025 (effective date of superseded AD 2025-11-02), only for airplanes with mod 162344 or 168460 and without production mod 165670 - action-level condition, not applicability. (i) applies only to A321-271NY Group 1 airplanes per EASA AD 2025-0118R1. (j) is by reference to EASA AD 2025-0118R1 (compliance byReference true). Overall (c) is all airplanes of listed models."
+}

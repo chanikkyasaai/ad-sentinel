@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-20120",
+  "adNumber": "2026-20-04",
+  "effectiveDate": "2026-11-05",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["757-300"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "757-300", "serialNumber": "29016", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "all 757-300 airplanes" },
+    { "asset": { "kind": "aircraft", "model": "757-200", "serialNumber": "24868", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "only 757-300 series listed" },
+    { "asset": { "kind": "aircraft", "model": "757-300", "serialNumber": "32811", "installedParts": [], "modifications": ["STC ST01518SE"] }, "expected": "APPLIES", "why": "(c)(2) says STC ST01518SE installation does not affect the AD; it only removes need for a change-in-product AMOC, not an exclusion" }
+  ],
+  "notes": "(c)(2) STC ST01518SE clause is not an applicability exclusion. Compliance times per Boeing Alert RB 757-53A0122 RB (byReference)."
+}

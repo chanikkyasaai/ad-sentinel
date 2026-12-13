@@ -1,0 +1,69 @@
+{
+  "frDoc": "2026-21861",
+  "adNumber": "2026-22-02",
+  "effectiveDate": "2026-12-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "A330-941"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "EASA_AD",
+        "id": "EASA AD 2025-0208"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A330-941",
+        "serialNumber": "1900",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EASA AD 2025-0208": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and confirmed in EASA AD 2025-0208"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A330-841",
+        "serialNumber": "1950",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A330-941",
+        "serialNumber": "1960",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed but effectivity is 'as identified in' EASA AD 2025-0208"
+    }
+  ],
+  "notes": "All actions/compliance times per EASA AD 2025-0208 (FCPC standard update)."
+}

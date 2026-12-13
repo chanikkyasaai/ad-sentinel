@@ -1,0 +1,89 @@
+{
+  "frDoc": "2021-03656",
+  "adNumber": "2021-04-12",
+  "effectiveDate": "2021-04-12",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R66"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "D224-3"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "T/R drive shaft assembly P/N D224-3 without B900-11 modification installed",
+      "Note 1: S/N 0631 and subsequent had P/N D224-4 installed in production (not affected)"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(e)(1)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R66",
+        "serialNumber": "0400",
+        "installedParts": [
+          {
+            "partNumber": "D224-3"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "P/N D224-3 installed; B900-11 modification status not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44",
+        "serialNumber": "2000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "R44 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R66",
+        "serialNumber": "0700",
+        "installedParts": [
+          {
+            "partNumber": "D224-4"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded; D224-4 installed, not D224-3"
+    }
+  ],
+  "notes": "'Within 100 hours TIS' with no stated basis; EFFECTIVE_DATE assumed. No serial restriction in (a); Note 1 is informational. No Affected ADs paragraph."
+}

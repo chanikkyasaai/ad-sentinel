@@ -1,0 +1,84 @@
+{
+  "frDoc": "2026-15239",
+  "adNumber": "2026-15-02",
+  "effectiveDate": "2026-09-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "777-200",
+      "777-200LR",
+      "777-300",
+      "777-300ER",
+      "777F"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2024-19-14"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(i)",
+        "initial": [
+          {
+            "amount": 60,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "777F",
+        "serialNumber": "37700",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All 777F airplanes"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "767-300F",
+        "serialNumber": "33500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "767 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "777-200LR",
+        "serialNumber": "35000",
+        "installedParts": [],
+        "modifications": [
+          "SB 777-28A0097"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "Applicability is all 777-200LR; a recorded SB embodiment does not remove the airplane from scope (only affects 'unless already done')"
+    }
+  ],
+  "notes": "(g)(1)/(g)(2) times by reference to Boeing RBs 777-28A0097 RB and 777-28A0098 RB; (h)(1) uses Oct 17, 2024 (effective date of replaced AD 2024-19-14) for Tables 1-2. FAA-stated time: (i) CDCCL program revision within 60 days after effective date."
+}

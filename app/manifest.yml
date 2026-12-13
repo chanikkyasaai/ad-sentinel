@@ -1,0 +1,272 @@
+app:
+  id: ari:cloud:ecosystem::app/8b4f1530-ffa4-4a80-b7cb-da50a445271f
+  runtime:
+    name: nodejs22.x
+  licensing:
+    enabled: false
+  rovo:
+    tag: adsent
+    description: FAA airworthiness directive applicability and compliance for your fleet
+    keywords: [aviation, airworthiness, compliance]
+
+modules:
+  jira:globalPage:
+    - key: ad-sentinel-home
+      title: AD Sentinel
+      icon: resource:static;icon.svg
+      resource: main
+      render: native
+      resolver:
+        function: resolver
+
+  jira:issueContext:
+    - key: ad-sentinel-issue
+      title: Airworthiness directive
+      label: AD Sentinel
+      icon: resource:static;icon.svg
+      resource: panel
+      render: native
+      resolver:
+        function: resolver
+      displayConditions:
+        entityPropertyExists:
+          entity: issue
+          propertyKey: ad-sentinel
+
+  macro:
+    - key: fleet-ad-status-macro
+      title: Fleet AD status (AD Sentinel)
+      description: Live airworthiness-directive work items for an aircraft or the whole fleet, from Jira.
+      resource: confluence
+      render: native
+      resolver:
+        function: confluence-resolver
+      config: true
+
+  confluence:contentBylineItem:
+    - key: ad-sentinel-byline
+      title: AD status (live)
+      tooltip: Live AD work items for this aircraft from Jira
+      icon: resource:static;icon.svg
+      resource: confluence
+      render: native
+      resolver:
+        function: confluence-resolver
+      displayConditions:
+        entityPropertyExists:
+          entity: content
+          propertyKey: ad-sentinel-record
+
+  trigger:
+    - key: ad-sentinel-installed
+      function: onInstall
+      events:
+        - avi:forge:installed:app
+        - avi:forge:upgraded:app
+
+  scheduledTrigger:
+    - key: ad-sentinel-ingest
+      function: scheduledIngest
+      interval: hour
+
+  consumer:
+    - key: ad-sentinel-job-consumer
+      queue: ad-sentinel-jobs
+      function: jobConsumer
+
+  sql:
+    - key: main
+      engine: mysql
+
+  action:
+    - key: fleet-ad-status
+      name: Fleet AD status
+      function: actionFleetStatus
+      actionVerb: GET
+      description: >
+        Returns the airworthiness-directive compliance status of the fleet (or
+        one aircraft by registration/tail), with open items: overdue, due soon,
+        needs review, open not yet due. Deterministic, from the AD Sentinel
+        engine.
+      inputs:
+        tail:
+          title: Tail number
+          type: string
+          required: false
+          description: Aircraft registration, e.g. N481SA. Leave empty for the whole fleet.
+    - key: due-soon
+      name: ADs due soon
+      function: actionDueSoon
+      actionVerb: GET
+      description: >
+        Lists airworthiness-directive actions that are overdue or due within the
+        next N days (default 30), for the fleet or one aircraft, with projected
+        due dates from hours/cycles/calendar.
+      inputs:
+        days:
+          title: Days ahead
+          type: integer
+          required: false
+          description: Look-ahead window in days (1-365). Default 30.
+        tail:
+          title: Tail number
+          type: string
+          required: false
+          description: Aircraft registration, e.g. N22SA. Leave empty for the whole fleet.
+    - key: check-ad-applicability
+      name: Check AD applicability
+      function: actionCheckAd
+      actionVerb: GET
+      description: >
+        Checks whether an FAA AD (e.g. 2026-25-07) applies to the fleet's
+        aircraft and engines. Returns Applies, Not applicable or Needs review
+        per item with the evaluation trace. Reads the Federal Register if
+        needed.
+      inputs:
+        adNumber:
+          title: AD number
+          type: string
+          required: true
+          description: FAA AD number in the form YYYY-NN-NN, e.g. 2026-25-07.
+        tail:
+          title: Tail number
+          type: string
+          required: false
+          description: Optional aircraft registration to limit the check.
+    - key: explain-ad
+      name: Explain AD
+      function: actionExplainAd
+      actionVerb: GET
+      description: >
+        Explains an FAA airworthiness directive in structured form: design
+        approval holder, affected models and serials, conditions, referenced
+        documents (EASA/TCCA/service bulletins), compliance times and
+        supersedure.
+      inputs:
+        adNumber:
+          title: AD number
+          type: string
+          required: true
+          description: FAA AD number in the form YYYY-NN-NN.
+    - key: create-compliance-work-item
+      name: Create AD compliance work item
+      function: actionCreateWorkItem
+      actionVerb: CREATE
+      description: >
+        Creates a Jira compliance work item in the AD Sentinel project for an
+        applicable AD on one aircraft (and its components), with the projected
+        due date. Requires create permission in the project.
+      inputs:
+        adNumber:
+          title: AD number
+          type: string
+          required: true
+          description: FAA AD number in the form YYYY-NN-NN.
+        tail:
+          title: Tail number
+          type: string
+          required: true
+          description: Aircraft registration, e.g. N320SA.
+
+  rovo:agent:
+    - key: airworthiness-planner
+      name: Airworthiness Planner
+      description: Plans airworthiness-directive compliance for your fleet from AD
+        Sentinel's deterministic engine.
+      icon: resource:static;icon.svg
+      prompt: resource:prompts;agent.md
+      conversationStarters:
+        - What ADs are due in the next 30 days?
+        - Does AD 2026-25-07 affect any of our aircraft?
+        - What is open on N22SA?
+        - Explain AD 2024-24-11
+      actions:
+        - fleet-ad-status
+        - due-soon
+        - check-ad-applicability
+        - explain-ad
+        - create-compliance-work-item
+
+  rovo:mcp:
+    - key: ad-sentinel-mcp
+      name: AD Sentinel
+      tools:
+        - fleet-ad-status
+        - due-soon
+        - check-ad-applicability
+        - explain-ad
+        - create-compliance-work-item
+
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: confluence-resolver
+      handler: index.confluenceHandler
+    - key: onInstall
+      handler: index.onInstall
+    - key: scheduledIngest
+      handler: index.scheduledIngest
+    - key: jobConsumer
+      handler: index.jobConsumer
+      timeoutSeconds: 900
+    - key: actionFleetStatus
+      handler: index.actionFleetStatus
+    - key: actionDueSoon
+      handler: index.actionDueSoon
+    - key: actionCheckAd
+      handler: index.actionCheckApplicability
+    - key: actionExplainAd
+      handler: index.actionExplainAd
+    - key: actionCreateWorkItem
+      handler: index.actionCreateWorkItem
+
+resources:
+  - key: main
+    path: src/frontend/global.tsx
+  - key: panel
+    path: src/frontend/panel.tsx
+  - key: confluence
+    path: src/frontend/confluence.tsx
+  - key: static
+    path: static
+  - key: prompts
+    path: prompts
+
+permissions:
+  scopes:
+    # Jira: compliance work items, comments, transitions, issue properties, permission checks
+    - read:jira-work
+    - write:jira-work
+    # Jira: one-click creation of the ADS compliance project (admin-initiated only)
+    - manage:jira-configuration
+    # App storage (settings, job status)
+    - storage:app
+    # Assets: workspace discovery + AD Sentinel fleet schema / objects
+    - read:servicedesk-request
+    - read:cmdb-schema:jira
+    - write:cmdb-schema:jira
+    - read:cmdb-type:jira
+    - write:cmdb-type:jira
+    - read:cmdb-attribute:jira
+    - write:cmdb-attribute:jira
+    - read:cmdb-object:jira
+    - write:cmdb-object:jira
+    - delete:cmdb-object:jira
+    - read:cmdb-icon:jira
+    # Confluence: AD status record pages in the ADS space
+    - read:space:confluence
+    - write:space:confluence
+    # Confluence REST v1 space creation (POST /wiki/rest/api/space) requires the classic scope
+    - write:confluence-space
+    - read:page:confluence
+    - write:page:confluence
+    - delete:page:confluence
+  external:
+    fetch:
+      backend:
+        - address: www.federalregister.gov
+          inScopeEUD: false
+        - address: ad.easa.europa.eu
+          inScopeEUD: false
+        - address: www.govinfo.gov
+          inScopeEUD: false

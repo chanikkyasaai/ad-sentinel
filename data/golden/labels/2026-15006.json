@@ -1,0 +1,144 @@
+{
+  "frDoc": "2026-15006",
+  "adNumber": "2026-15-05",
+  "effectiveDate": "2026-08-10",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "B300",
+      "B300C"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "Textron Mandatory Service Letter MTL-57-04, Revision 1"
+      }
+    ],
+    "otherConditions": [
+      "Includes (c)(1) B300 (heavy weight) with Kit 130-4402 installed (effective S/Ns FL-91, FL-381, FL-383, FL-387, FL-391 and on)",
+      "Includes (c)(2) B300 (heavy weight) and B300C (non-extended range) with Kit 130-4030 installed (effective S/Ns FL-381, FL-383 and on, FM-12 and on)",
+      "Includes (c)(3) B300 (increased gross weight with extended-range fuel tank) with Kit 130-4014 (effective S/Ns FL-1 and on, FM-1 and on)",
+      "Excludes any airplane that has had a wing evaluation performed by Textron Aviation Special Missions and been issued S/N-specific aircraft limitations manual and SIRM supplements",
+      "Compliance times in (g) apply to airplanes certified to or operating at 16,500 lb MTOW"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 3800,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 25,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 6,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 25,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "B300",
+        "serialNumber": "FL-500",
+        "installedParts": [],
+        "modifications": [
+          "Kit 130-4402"
+        ],
+        "effectivityConfirmations": {
+          "Textron Mandatory Service Letter MTL-57-04, Revision 1": "in"
+        }
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "listed model confirmed in MTL-57-04 R1, but the Textron Special Missions wing-evaluation exclusion status is not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "C90GTx",
+        "serialNumber": "LJ-2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Textron model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "B300C",
+        "serialNumber": "FM-20",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Textron Mandatory Service Letter MTL-57-04, Revision 1": "out"
+        }
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "not in MTL, but (c) 'including' kit airplanes (c)(1)-(3) may add airplanes; kit 130-4030 status (effective FM-12 and on) not recorded"
+    }
+  ],
+  "notes": "Applicability is by reference to MTL-57-04 R1 'including' kit-equipped airplanes in (c)(1)-(3); unclear whether (c)(1)-(3) are a subset of the MTL list or additions. The kit S/N effectivities are parenthetical, so serials.all=true with kit/S/N detail in otherConditions. No recorded field can capture the wing-evaluation exclusion, so no test case is definitively APPLIES. (g)(1) wording 'Before accumulating 3,800 hours TTIS or within 25 hours TIS or 30 days after the effective date, whichever occurs later' is ambiguous as to how the 25 h/30 day terms combine with each other (recorded as one LATER group). TTIS bands have a gap between 7,400 and 7,401 hours. Task replacement intervals in Table 1 (2,500 / 29,200 / 6,500 hours) are life limits incorporated into the ALS, not recorded as repeats."
+}

@@ -1,0 +1,70 @@
+{
+  "frDoc": "2026-21902",
+  "adNumber": "2026-21-13",
+  "effectiveDate": "2026-12-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["SA226-T","SA226-AT","SA226-T(B)","SA226-TC","SA227-AC","SA227-AT","SA227-BC","SA227-PC","SA227-TT","SA227-CC","SA227-DC"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["DL5040M5","DL5040M6","DL5040M8"],
+    "byReference": [],
+    "otherConditions": ["Simmonds-Precision pitch trim actuator P/N DL5040M5, DL5040M6, or DL5040M8 installed (Group 1: SA226/SA227 models except CC/DC; Group 2: SA227-CC and SA227-DC)"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          { "amount": 1000, "unit": "hours", "basis": "SINCE_NEW" },
+          { "amount": 6, "unit": "months", "basis": "SINCE_NEW" },
+          { "amount": 30, "unit": "days", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          { "amount": 1000, "unit": "hours", "basis": "LAST_DONE" },
+          { "amount": 12, "unit": "months", "basis": "LAST_DONE" }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(5)",
+        "initial": [
+          { "amount": 1000, "unit": "hours", "basis": "SINCE_NEW" },
+          { "amount": 6, "unit": "months", "basis": "SINCE_NEW" },
+          { "amount": 30, "unit": "days", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          { "amount": 250, "unit": "hours", "basis": "LAST_DONE" },
+          { "amount": 6, "unit": "months", "basis": "LAST_DONE" }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(i)(1)",
+        "initial": [
+          { "amount": 1000, "unit": "hours", "basis": "SINCE_NEW" },
+          { "amount": 6, "unit": "months", "basis": "SINCE_NEW" },
+          { "amount": 30, "unit": "days", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          { "amount": 1000, "unit": "hours", "basis": "LAST_DONE" },
+          { "amount": 12, "unit": "months", "basis": "LAST_DONE" }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "SA227-DC", "serialNumber": "DC-845B", "installedParts": [{ "partNumber": "DL5040M8", "serialNumber": "S1102", "manufactureDate": "2015-06-01" }], "modifications": [] }, "expected": "APPLIES", "why": "Group 2 model with listed pitch trim actuator P/N DL5040M8 installed; all serials" },
+    { "asset": { "kind": "aircraft", "model": "SA227-AC", "serialNumber": "AC-602", "installedParts": [{ "partNumber": "DL5040M4", "serialNumber": "S0877", "manufactureDate": "1990-01-01" }], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "installed parts recorded and none match DL5040M5/M6/M8" },
+    { "asset": { "kind": "aircraft", "model": "SA226-T(B)", "serialNumber": "T-291", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Group 1 model listed but no parts data recorded; applicability requires listed actuator P/N installed" }
+  ],
+  "notes": "Parentheticals (C-26A), (C-26B), (300) dropped; 'T(B)' kept as part of SA226-T(B) model. Initial time is nested: (1,000 FH or 6 months since actuator put into service, whichever first) or 30 days after effective date, whichever later - flattened to LATER over three terms; 'since new' here means since actuator into service. (h)(5) repeat interval is 250 FH/6 mo or 300 FH/6 mo depending on actuator P/N and nut tube replacement (table 1); 250 recorded. 'DL5040M4' in test 2 is fictitious non-matching P/N."
+}

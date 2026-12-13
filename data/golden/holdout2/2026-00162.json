@@ -1,0 +1,109 @@
+{
+  "frDoc": "2026-00162",
+  "adNumber": "2025-26-02",
+  "effectiveDate": "2026-02-12",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "TBM 700"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "001",
+          "to": "308"
+        }
+      ],
+      "list": [
+        "310"
+      ],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2007-06-11"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 600,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 1200,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 24,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "310",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "MSN 310 individually listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "311",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "MSN 311 above range and not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "309",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "MSN 309 is a gap: range ends at 308 and only 310 is added"
+    }
+  ],
+  "notes": "Replaces AD 2007-06-11. (h)(1) retained: 600 h TIS or 12 months whichever first after April 20, 2007 (effective date of AD 2007-06-11, not this AD) - encoded EFFECTIVE_DATE; repair/replace before further flight if damaged. (h)(2) repeat 1,200 h TIS or 24 months whichever first. Affected-part P/Ns are in (f) definitions, not (c). (i) optional terminating action (SB 70-255)."
+}

@@ -1,0 +1,81 @@
+{
+  "frDoc": "2025-02409",
+  "adNumber": "2025-02-08",
+  "effectiveDate": "2025-03-19",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "TBM 700"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "687",
+          "to": "1491"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1200",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "MSN 1200 within 687-1491"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "686",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "MSN one below lower bound 687"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1491",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "MSN at inclusive upper bound"
+    }
+  ],
+  "notes": "POH revision (TR 30 to TBM 960 POH) may be done by owner/pilot. Range likely corresponds to TBM 960-marketed airplanes but (c) uses serials only."
+}

@@ -1,0 +1,81 @@
+{
+  "frDoc": "2026-02415",
+  "adNumber": "2026-03-06",
+  "effectiveDate": "2026-03-13",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "525B"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 150,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "525B",
+        "serialNumber": "525B-0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all Model 525B airplanes"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "525A",
+        "serialNumber": "525A-0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model 525A not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "525C",
+        "serialNumber": "525C-0001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model 525C not listed; only 525B"
+    }
+  ],
+  "notes": "ALS revision within 150 hours TIS or 12 months after effective date, whichever first. Table 1 task thresholds/intervals are ALS tasks (not AD repeat times)."
+}

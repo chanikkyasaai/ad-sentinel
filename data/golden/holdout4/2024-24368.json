@@ -1,0 +1,173 @@
+{
+  "frDoc": "2024-24368",
+  "adNumber": "2024-19-09",
+  "effectiveDate": "2024-11-26",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "MS 880B",
+      "MS 885",
+      "MS 892A-150",
+      "MS 892E-150",
+      "MS 893A",
+      "MS 893E",
+      "MS 894A",
+      "MS 894E",
+      "Rallye 100S",
+      "Rallye 150ST",
+      "Rallye 150T",
+      "Rallye 235C",
+      "Rallye 235E"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2016-08-08"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(4)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(i)(1)(i)",
+        "initial": [
+          {
+            "amount": 2000,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 2000,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(i)(1)(ii)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 2000,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(i)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "Rallye 235E",
+        "serialNumber": "13100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "listed model, all serials"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TB 10",
+        "serialNumber": "1500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "TB 10 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "MS 893A",
+        "serialNumber": "10800",
+        "installedParts": [
+          {
+            "partNumber": "AV-RAL-001-01"
+          },
+          {
+            "partNumber": "AV-RAL-002-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Group 2 (serviceable parts installed) is still in applicability; (i) screw replacement applies to Group 1 and 2"
+    }
+  ],
+  "notes": "(h) applies to Group 1 (affected NLG axle P/N 8954200270 / spacer 8954200260 installed); (i) applies to both groups. (i)(1)(i) whichever occurs later of 2,000 h total, 2,000 h since last screw replacement, or 50 h after effective date (wording ambiguous between total and since-replacement terms). (i)(1)(ii) repeat only. Applicability itself has no P/N restriction."
+}

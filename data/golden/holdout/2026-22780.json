@@ -1,0 +1,33 @@
+{
+  "frDoc": "2026-22780",
+  "adNumber": "2026-22-08",
+  "effectiveDate": "2026-12-14",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["EC130B4"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(2)",
+        "initial": [{ "amount": 460, "unit": "hours", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "EC130B4", "serialNumber": "7712", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "all EC130B4 helicopters affected" },
+    { "asset": { "kind": "aircraft", "model": "EC130T2", "serialNumber": "8123", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "EC130T2 not listed; only EC130B4" },
+    { "asset": { "kind": "aircraft", "model": "EC130B4", "serialNumber": "3001", "installedParts": [{ "partNumber": "350A72-1234-00", "serialNumber": "X1", "manufactureDate": "2010-01-01" }], "modifications": ["SB EC130-52A001"] }, "expected": "APPLIES", "why": "applicability is all EC130B4 with no part/mod narrowing in (c); recorded mods/parts do not remove it from scope" }
+  ],
+  "notes": "Compliance by reference to EASA AD 2024-0232; FAA text overrides one EASA time (24 months -> 460 hours TIS after effective date), recorded as (h)(2). EASA AD defines actions only, not applicability. Edge test SB/P/N are fictitious."
+}

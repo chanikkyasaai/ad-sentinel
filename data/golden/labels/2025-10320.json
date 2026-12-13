@@ -1,0 +1,125 @@
+{
+  "frDoc": "2025-10320",
+  "adNumber": "2025-11-09",
+  "effectiveDate": "2025-07-11",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "560",
+      "560XL"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "560-0001",
+          "to": "560-0707"
+        },
+        {
+          "from": "560-0751",
+          "to": "560-0815"
+        },
+        {
+          "from": "560-5001",
+          "to": "560-5372"
+        },
+        {
+          "from": "560-5501",
+          "to": "560-5677"
+        },
+        {
+          "from": "560-5679",
+          "to": "560-5830"
+        },
+        {
+          "from": "560-6001",
+          "to": "560-6294"
+        },
+        {
+          "from": "560-6296",
+          "to": "560-6360"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 60,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(i)",
+        "initial": [
+          {
+            "amount": 24,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "560",
+        "serialNumber": "560-0707",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Model 560 S/N at upper boundary of 560-0001 through 560-0707"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "560",
+        "serialNumber": "560-0708",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N in gap 560-0708 to 560-0750, not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "560XL",
+        "serialNumber": "560-5678",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "560XL S/N 560-5678 falls in gap between listed ranges"
+    }
+  ],
+  "notes": "Ranges: 560-0001..0707 and 0751..0815 are Model 560; 560-5001..5372, 5501..5677, 5679..5830, 6001..6294, 6296..6360 are Model 560XL (model-specific ranges merged in union). (g) excludes S/Ns 560-6307 through 560-6360 from the fire bottle test/inspection, though they remain in (c); (i) (inspection program revision) is tied to 24 months after accomplishing (g), unclear for those excluded S/Ns. (i) initial time is later of [100 flight hours or 60 days after effective date, whichever first] and 24 months after accomplishing (g); encoded as 24 months after (g) (basis LAST_DONE approximates 'after accomplishing (g)'). Task intervals of 24 months are inspection-program tasks, not AD repeat times."
+}

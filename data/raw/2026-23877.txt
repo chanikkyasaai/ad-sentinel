@@ -1,0 +1,416 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 225 (Tuesday, November 24, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 225 (Tuesday, November 24, 2026)]
+[Rules and Regulations]
+[Pages 75761-75763]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-23877]
+
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-13825; Project Identifier MCAI-2026-01123-R; 
+Amendment 39-23528; AD 2026-24-04]
+RIN 2120-AA64
+
+
+Airworthiness Directives; Bell Textron Canada Limited Helicopters
+
+AGENCY: Federal Aviation Administration (FAA), DOT.
+
+ACTION: Final rule; request for comments.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The FAA is adopting a new airworthiness directive (AD) for 
+certain Bell Textron Canada Limited (Bell) Model 429 helicopters. This 
+AD was prompted by reports of premature wear-out of certain spherical 
+bearings due to a quality escape of the spherical bearing monoballs not 
+receiving the required hard coating. This AD requires repetitively 
+inspecting the tail rotor (TR) pitch link assemblies and their bearings 
+for cracks, wear, and mechanical or corrosion damage and, depending on 
+the results, replacing any affected TR pitch link assembly. This AD 
+also allows an affected part to be installed in a helicopter if certain 
+requirements are met. The FAA is issuing this AD to address the unsafe 
+condition on these products.
+
+DATES: This AD is effective December 9, 2026.
+    The Director of the Federal Register approved the incorporation by 
+reference of a certain publication listed in this AD as of December 9, 
+2026.
+    The FAA must receive comments on this AD by January 8, 2027.
+
+ADDRESSES: You may send comments, using the procedures found in 14 CFR 
+11.43 and 11.45, by any of the following methods:
+    <bullet> Federal eRulemaking Portal: Go to <a href="http://regulations.gov">regulations.gov</a>. Follow 
+the instructions for submitting comments.
+    <bullet> Fax: (202) 493-2251.
+    <bullet> Mail: U.S. Department of Transportation, Docket 
+Operations, M-30, West Building Ground Floor, Room W12-140, 1200 New 
+Jersey Avenue SE, Washington, DC 20590.
+    <bullet> Hand Delivery: Deliver to Mail address above between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays.
+    AD Docket: You may examine the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-13825; or in person at Docket Operations between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays. The AD 
+docket contains this final rule, the mandatory continuing airworthiness 
+information (MCAI), any comments received, and other information. The 
+street address for Docket Operations is listed above.
+    Material Incorporated by Reference:
+    <bullet> For Transport Canada material identified in this AD, 
+contact Transport Canada, Transport Canada National Aircraft 
+Certification, 159 Cleopatra Drive, Nepean, Ontario, K1A 0N5, Canada; 
+phone: (888) 663-3639; email: <a href="/cdn-cgi/l/email-protection#1a6e79347b73686d75686e7273747f69697e73687f796e736c7f693779757469737d747f697e7f747b6c737d7b787376736e7f346e795a6e79347d7934797b"><span class="__cf_email__" data-cfemail="5a2e39743b33282d35282e3233343f29293e33283f392e332c3f297739353429333d343f293e3f343b2c333d3b383336332e3f742e391a2e39743d3974393b">[email&#160;protected]</span></a>; website: tc.canada.ca/en/aviation.
+    <bullet> You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 10101 Hillwood Parkway, 
+Fort Worth, TX 76177. For information on the availability of this 
+material at the FAA, call (817) 222-5110. It is also available at 
+<a href="http://regulations.gov">regulations.gov</a> under Docket No. FAA-2026-13825.
+
+FOR FURTHER INFORMATION CONTACT: Steven Warwick, Aviation Safety 
+Engineer, FAA, 1600 Stewart Avenue, Suite 410, Westbury, NY 11590; 
+phone: (817) 222-5225; email: <a href="/cdn-cgi/l/email-protection#6e1d1a0b180b00401c40190f1c19070d052e080f0f40090118"><span class="__cf_email__" data-cfemail="fc8f88998a9992d28ed28b9d8e8b959f97bc9a9d9dd29b938a">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION:
+
+Comments Invited
+
+    The FAA invites you to send any written data, views, or arguments 
+about this final rule. Send your comments using a method listed under 
+ADDRESSES. Include ``Docket No. FAA-2026-13825; Project Identifier 
+MCAI-2026-01123-R'' at the beginning of your comments. The most helpful 
+comments reference a specific portion of the final rule, explain the 
+reason for any recommended change, and include supporting data. The FAA 
+will consider all comments received by the closing date and may amend 
+this final rule because of those comments.
+    Except for Confidential Business Information (CBI) as described in 
+the following paragraph, and other information as described in 14 CFR 
+11.35, the FAA will post all comments received, without change, to 
+<a href="http://regulations.gov">regulations.gov</a>, including any personal information you provide. The 
+agency will also post a report summarizing each substantive verbal 
+contact received about this final rule.
+
+Confidential Business Information
+
+    CBI is commercial or financial information that is both customarily 
+and actually treated as private by its owner. Under the Freedom of 
+Information Act (FOIA) (5 U.S.C. 552), CBI is exempt from public 
+disclosure. If your comments responsive to this AD contain commercial 
+or financial information that is customarily treated as private, that 
+you actually treat as private, and that is relevant or responsive to 
+this AD, it is important that you clearly designate the submitted 
+comments as CBI. Please mark each page of your submission containing 
+CBI as ``PROPIN.'' The FAA will treat such marked submissions as 
+confidential under the FOIA, and they will not be placed in the public 
+docket of this AD. Submissions containing CBI should be sent to Steven 
+Warwick, Aviation Safety Engineer, FAA, 1600 Stewart Avenue, Suite 410, 
+Westbury, NY 11590. Any commentary that the FAA receives which is not 
+specifically
+
+[[Page 75762]]
+
+designated as CBI will be placed in the public docket for this 
+rulemaking.
+
+Background
+
+    Transport Canada, which is the aviation authority for Canada, has 
+issued Transport Canada AD CF-2026-50, dated October 9, 2026 (Transport 
+Canada AD CF-2026-50) (also referred to as the MCAI), to correct an 
+unsafe condition for certain Bell Textron Canada Limited Model 429 
+helicopters. The MCAI states Bell has received reports of premature 
+wear-out of the spherical bearings, (P/N) 429-312-117-103, due to a 
+quality escape at the sub-supplier wherein the spherical bearing 
+monoballs did not receive the required hard coating. The MCAI further 
+states this lack of hard coating reduces the wear resistance of the 
+ball and causes it to fret upon contact with the inner bearing race.
+    The FAA is issuing this AD to detect a worn-out bearing, which 
+could result in the failure of the TR pitch link assembly and loss of 
+control of the helicopter.
+    You may examine the MCAI in the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-13825.
+
+Material Incorporated by Reference Under 1 CFR Part 51
+
+    The FAA reviewed Transport Canada AD CF-2026-50, which specifies 
+procedures for repetitively inspecting TR pitch link assembly P/N 429-
+012-212-105 or P/N 429-012-212-107 having a serial number identified in 
+the manufacturer's material and its associated bearings for cracks, 
+wear, and mechanical or corrosion damage, and depending on the results, 
+replacing an affected TR pitch link assembly and the associated 
+hardware. In addition, Transport Canada AD CF-2026-50 specifies an 
+affected part is allowed to be installed on a helicopter if the 
+required inspections have been accomplished.
+    This material is reasonably available because the interested 
+parties have access to it through their normal course of business or by 
+the means identified in the ADDRESSES section.
+
+FAA's Determination
+
+    These products have been approved by the civil aviation authority 
+(CAA) of another country and are approved for operation in the United 
+States. Pursuant to the FAA's bilateral agreement with this State of 
+Design Authority, that authority has notified the FAA of the unsafe 
+condition described in the MCAI referenced above. The FAA is issuing 
+this AD after determining that the unsafe condition described 
+previously is likely to exist or develop on other products of the same 
+type design.
+
+AD Requirements
+
+    This AD requires accomplishing the actions specified in Transport 
+Canada AD CF-2026-50, described previously, as incorporated by 
+reference, except for any differences identified as exceptions in the 
+regulatory text of this AD.
+
+Explanation of Required Compliance Information
+
+    In the FAA's ongoing efforts to improve the efficiency of the AD 
+process, the FAA developed a process to use some CAA ADs as the primary 
+source of information for compliance with requirements for 
+corresponding FAA ADs. The FAA has been coordinating this process with 
+manufacturers and CAAs. As a result, Transport Canada AD CF-2026-50 is 
+incorporated by reference in this AD. This AD requires compliance with 
+Transport Canada AD CF-2026-50 in its entirety through that 
+incorporation, except for any differences identified as exceptions in 
+the regulatory text of this AD. Material required by Transport Canada 
+AD CF-2026-50 for compliance will be available at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-13825 after this AD is published.
+
+Justification for Immediate Adoption and Determination of the Effective 
+Date
+
+    Section 553(b) of the Administrative Procedure Act (APA) (5 U.S.C. 
+551 et seq.) authorizes agencies to dispense with notice and comment 
+procedures for rules when the agency, for ``good cause,'' finds that 
+those procedures are ``impracticable, unnecessary, or contrary to the 
+public interest.'' Under this section, an agency, upon finding good 
+cause, may issue a final rule without providing notice and seeking 
+comment prior to issuance. Further, section 553(d) of the APA 
+authorizes agencies to make rules effective in less than thirty days, 
+upon a finding of good cause.
+    An unsafe condition exists that requires the immediate adoption of 
+this AD without providing an opportunity for public comments prior to 
+adoption. The FAA has found that the risk to the flying public 
+justifies forgoing notice and comment prior to adoption of this rule 
+because the affected components are part of an assembly that is 
+critical to the control of a helicopter. Further, the compliance time 
+for the initial inspection required by this AD for TR pitch link 
+assemblies with 120 hours time-in-service (TIS) or more is within 30 
+hours TIS, a time period of less than two months based on the average 
+monthly utilization rates of these helicopters. Therefore, the initial 
+compliance time of this AD for TR pitch link assemblies with 120 hours 
+TIS or more is shorter than the time necessary for the public comment 
+and for publication of the final rule. Accordingly, notice and 
+opportunity for prior public comment are impracticable and contrary to 
+the public interest pursuant to 5 U.S.C. 553(b).
+    In addition, the FAA finds that good cause exists pursuant to 5 
+U.S.C. 553(d) for making this amendment effective in less than 30 days, 
+for the same reasons the FAA found good cause to forgo notice and 
+comment.
+
+Regulatory Flexibility Act
+
+    The requirements of the Regulatory Flexibility Act (RFA) do not 
+apply when an agency finds good cause pursuant to 5 U.S.C. 553 to adopt 
+a rule without prior notice and comment. Because the FAA has determined 
+that it has good cause to adopt this rule without prior notice and 
+comment, RFA analysis is not required.
+
+Costs of Compliance
+
+    The FAA estimates that this AD affects 152 helicopters of U.S. 
+registry.
+    The FAA estimates the following costs to comply with this AD:
+
+                                                 Estimated Costs
+----------------------------------------------------------------------------------------------------------------
+                                                                  Cost per
+            Action                Labor cost      Parts cost      product            Cost on U.S. operators
+----------------------------------------------------------------------------------------------------------------
+Inspect TR pitch link          2 work-hours x             $0  $170 per         $25,840 per inspection.
+ assemblies (four per           $85 per hour =                 inspection.
+ helicopter).                   $170.
+----------------------------------------------------------------------------------------------------------------
+
+    The FAA estimates the following costs to do any replacement that 
+would be required based on the results of the inspection. The agency 
+has no way of determining the number of helicopters that might need 
+this replacement:
+
+[[Page 75763]]
+
+
+
+                                               On-Condition Costs
+----------------------------------------------------------------------------------------------------------------
+               Action                         Labor cost                Parts cost           Cost per product
+----------------------------------------------------------------------------------------------------------------
+Replace a TR pitch link assembly     2 work-hours x $85 per hour  Up to $1,883 (per       Up to $2,053 (per
+ including hardware.                  = $170 (per assembly).       assembly).              assembly).
+----------------------------------------------------------------------------------------------------------------
+
+Authority for This Rulemaking
+
+    Title 49 of the United States Code specifies the FAA's authority to 
+issue rules on aviation safety. Subtitle I, section 106, describes the 
+authority of the FAA Administrator. Subtitle VII: Aviation Programs 
+describes in more detail the scope of the Agency's authority.
+    The FAA is issuing this rulemaking under the authority described in 
+Subtitle VII, Part A, Subpart III, Section 44701: General requirements. 
+Under that section, Congress charges the FAA with promoting safe flight 
+of civil aircraft in air commerce by prescribing regulations for 
+practices, methods, and procedures the Administrator finds necessary 
+for safety in air commerce. This regulation is within the scope of that 
+authority because it addresses an unsafe condition that is likely to 
+exist or develop on products identified in this rulemaking action.
+
+Regulatory Findings
+
+    This AD will not have federalism implications under Executive Order 
+13132. This AD will not have a substantial direct effect on the States, 
+on the relationship between the national government and the States, or 
+on the distribution of power and responsibilities among the various 
+levels of government.
+    For the reasons discussed above, I certify that this AD:
+    (1) Is not a ``significant regulatory action'' under Executive 
+Order 12866, and
+    (2) Will not affect intrastate aviation in Alaska.
+
+List of Subjects in 14 CFR Part 39
+
+    Air transportation, Aircraft, Aviation safety, Incorporation by 
+reference, Safety.
+
+The Amendment
+
+    Accordingly, under the authority delegated to me by the 
+Administrator, the FAA amends 14 CFR part 39 as follows:
+
+PART 39--AIRWORTHINESS DIRECTIVES
+
+0
+1. The authority citation for part 39 continues to read as follows:
+
+    Authority:  49 U.S.C. 106(g), 40113, 44701.
+
+
+Sec.  39.13  [Amended]
+
+0
+2. The FAA amends Sec.  39.13 by adding the following new airworthiness 
+directive:
+
+2026-24-04 Bell Textron Canada Limited: Amendment 39-23528; Docket 
+No. FAA-2026-13825; Project Identifier MCAI-2026-01123-R.
+
+(a) Effective Date
+
+    This airworthiness directive (AD) is effective December 9, 2026.
+
+(b) Affected ADs
+
+    None.
+
+(c) Applicability
+
+    This AD applies to Bell Textron Canada Limited Model 429 
+helicopters, certificated in any category, as identified in 
+Transport Canada AD CF-2026-50, dated October 9, 2026 (Transport 
+Canada AD CF-2026-50).
+
+(d) Subject
+
+    Joint Aircraft System Component (JASC) Code 6400, Tail Rotor 
+System.
+
+(e) Unsafe Condition
+
+    This AD was prompted by reports of premature wear-out of the 
+spherical bearings due to a quality escape of the spherical bearing 
+monoballs not receiving the required hard coating. The FAA is 
+issuing this AD to detect a worn-out bearing. The unsafe condition, 
+if not addressed, could result in the failure of the tail rotor 
+pitch link assembly and loss of control of the helicopter.
+
+(f) Compliance
+
+    Comply with this AD within the compliance times specified, 
+unless already done.
+
+(g) Required Actions
+
+    Except as specified in paragraph (h) of this AD: Comply with all 
+required actions and compliance times specified in, and in 
+accordance with, Transport Canada AD CF-2026-50.
+
+(h) Exceptions to Transport Canada AD CF-2026-50
+
+    (1) Where Transport Canada AD CF-2026-50 refers to its effective 
+date, this AD requires using the effective date of this AD.
+    (2) Where Transport Canada AD CF-2026-50 requires compliance in 
+terms of air time, this AD requires using hours time-in-service.
+
+(i) Alternative Methods of Compliance (AMOCs)
+
+    (1) The Manager, International Validation Branch, FAA, has the 
+authority to approve AMOCs for this AD, if requested using the 
+procedures found in 14 CFR 39.19. In accordance with 14 CFR 39.19, 
+send your request to your principal inspector or local Flight 
+Standards District Office, as appropriate. If sending information 
+directly to the manager of the International Validation Branch, send 
+it to the attention of the person identified in paragraph (j) of 
+this AD and email to: <a href="/cdn-cgi/l/email-protection#f0b1bdbfb3b0969191de979f86"><span class="__cf_email__" data-cfemail="66272b29252600070748010910">[email&#160;protected]</span></a>.
+    (2) Before using any approved AMOC, notify your appropriate 
+principal inspector, or lacking a principal inspector, the manager 
+of the local flight standards district office/certificate holding 
+district office.
+
+(j) Additional Information
+
+    For more information about this AD, contact Steven Warwick, 
+Aviation Safety Engineer, FAA, 1600 Stewart Avenue, Suite 410, 
+Westbury, NY 11590; phone: (817) 222-5225; email: 
+<a href="/cdn-cgi/l/email-protection#dfacabbaa9bab1f1adf1a8beada8b6bcb49fb9bebef1b8b0a9"><span class="__cf_email__" data-cfemail="ed9e99889b8883c39fc39a8c9f9a848e86ad8b8c8cc38a829b">[email&#160;protected]</span></a>.
+
+(k) Material Incorporated by Reference
+
+    (1) The Director of the Federal Register approved the 
+incorporation by reference of the material listed in this paragraph 
+under 5 U.S.C. 552(a) and 1 CFR part 51.
+    (2) You must use this material as applicable to do the actions 
+required by this AD, unless the AD specifies otherwise.
+    (i) Transport Canada AD CF-2026-50, dated October 9, 2026.
+    (ii) [Reserved]
+    (3) For Transport Canada material identified in this AD, contact 
+Transport Canada National Aircraft Certification, 159 Cleopatra 
+Drive, Nepean, Ontario K1A 0N5, Canada phone: (888) 663-3639; email: 
+<a href="/cdn-cgi/l/email-protection#0377602d626a71746c71776b6a6d667070676a716660776a7566702e606c6d706a646d667067666d62756a6462616a6f6a77662d77604377602d64602d6062"><span class="__cf_email__" data-cfemail="6a1e09440b03181d05181e0203040f19190e03180f091e031c0f194709050419030d040f190e0f040b1c030d0b080306031e0f441e092a1e09440d0944090b">[email&#160;protected]</span></a>; 
+website: tc.canada.ca/en/aviation.
+    (4) You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 10101 Hillwood Parkway, 
+Fort Worth, TX 76177. For information on the availability of this 
+material at the FAA, call (817) 222-5110.
+    (5) You may view this material at the National Archives and 
+Records Administration (NARA). For information on the availability 
+of this material at NARA, visit <a href="http://www.archives.gov/federal-register/cfr/ibr-locations">www.archives.gov/federal-register/cfr/ibr-locations</a> or email <a href="/cdn-cgi/l/email-protection#771105591e1904071214031e1819371916051659101801"><span class="__cf_email__" data-cfemail="167064387f7865667375627f7978567877647738717960">[email&#160;protected]</span></a>.
+
+    Issued on November 18, 2026.
+Steven W. Thompson,
+Acting Deputy Director, Compliance & Airworthiness Division, Aircraft 
+Certification Service.
+[FR Doc. 2026-23877 Filed 11-23-26; 8:45 am]
+BILLING CODE 4910-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

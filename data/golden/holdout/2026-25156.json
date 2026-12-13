@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-25156",
+  "adNumber": "2026-25-05",
+  "effectiveDate": "2027-01-14",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["429"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "TCCA_AD", "id": "Transport Canada AD CF-2025-64" }],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "429", "serialNumber": "57301", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Bell 429 listed but affected helicopters are 'as identified in' Transport Canada AD CF-2025-64; no confirmation recorded" },
+    { "asset": { "kind": "aircraft", "model": "407", "serialNumber": "54120", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Bell 407 not listed" },
+    { "asset": { "kind": "aircraft", "model": "429", "serialNumber": "57012", "installedParts": [], "modifications": [], "effectivityConfirmations": { "Transport Canada AD CF-2025-64": "out" } }, "expected": "NOT_APPLICABLE", "why": "effectivity per TCCA AD CF-2025-64 confirmed out" }
+  ],
+  "notes": "Applicability and compliance both by reference to TCCA AD CF-2025-64. No 'all' in (c), so not every 429 is affected."
+}

@@ -1,0 +1,139 @@
+{
+  "frDoc": "2026-20666",
+  "adNumber": "2026-20-12",
+  "effectiveDate": "2026-10-23",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "GP7270",
+      "GP7272",
+      "GP7277"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "EA Alert Service Bulletin EAGP7-A72-479"
+      }
+    ],
+    "otherConditions": [
+      "Having an HPT interstage seal S/N specified in Appendix-A of EA ASB EAGP7-A72-479 (affected part defined in (g)(1) as P/N 2047M99P02 with S/N listed in Appendix-A)"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 60,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(3)",
+        "initial": [
+          {
+            "amount": 150,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "GP7270",
+        "serialNumber": "ZGA00100",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EA Alert Service Bulletin EAGP7-A72-479": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and seal S/N confirmed in ASB Appendix-A"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "GP7270",
+        "serialNumber": "ZGA00101",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EA Alert Service Bulletin EAGP7-A72-479": "out"
+        }
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "installed seal S/N confirmed not in ASB Appendix-A"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "GP7277",
+        "serialNumber": "ZGA00200",
+        "installedParts": [
+          {
+            "partNumber": "2047M99P02",
+            "serialNumber": "SEAL123"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "seal P/N matches, but whether its S/N is in Appendix-A is not recorded"
+    }
+  ],
+  "notes": "Out-of-scope case uses effectivity 'out' because Engine Alliance has no other GP7200-family model to contrast. Seal P/N 2047M99P02 appears only in definition (g)(1), not (c), so partNumbers is left empty. Which of (h)(1)-(3) applies depends on the ASB Appendix-A table (1/2/3) listing the seal."
+}

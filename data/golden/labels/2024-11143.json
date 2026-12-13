@@ -1,0 +1,81 @@
+{
+  "frDoc": "2024-11143",
+  "adNumber": "2024-10-04",
+  "effectiveDate": "2024-06-06",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PA-28-181",
+      "PA-28R-201",
+      "PA-34-220T",
+      "PA-44-180"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "Piper Service Bulletin No. 1413"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-28-181",
+        "serialNumber": "2843001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed but affected serials defined only in Piper SB 1413"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-28-181",
+        "serialNumber": "2843001",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Piper Service Bulletin No. 1413": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and S/N confirmed in SB 1413 effectivity"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-32R-301",
+        "serialNumber": "3246001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Piper PA-32R-301 not listed"
+    }
+  ],
+  "notes": "Serials defined by reference to Piper SB 1413 (dated April 9, 2024); no ranges in FAA text, so serials.all=false with empty ranges. (g)(1) before further flight after effective date; (g)(2) conditional before-further-flight inspection/replacement; (g)(3) report within 10 days after action (or 10 days after effective date if done before)."
+}

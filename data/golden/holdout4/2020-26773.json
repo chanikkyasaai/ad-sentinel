@@ -1,0 +1,110 @@
+{
+  "frDoc": "2020-26773",
+  "adNumber": "2020-25-01",
+  "effectiveDate": "2021-01-11",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "F90",
+      "65-90",
+      "65-A90",
+      "B90",
+      "C90",
+      "H90",
+      "E90",
+      "65-A90-1",
+      "65-A90-2",
+      "65-A90-3",
+      "65-A90-4",
+      "99",
+      "99A",
+      "A99",
+      "A99A",
+      "B99",
+      "C99",
+      "100",
+      "A100",
+      "B100"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "Models and serial numbers as identified in table 1 to paragraph (c) - table is an omitted graphic in the FR text"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "C90",
+        "serialNumber": "LJ-500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "C90 is listed but serial effectivity is in table 1, which is not available in the text"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "C90A",
+        "serialNumber": "LJ-1450",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model C90A not listed (preamble confirms AD does not apply to C90A)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A100A",
+        "serialNumber": "B-100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "A100A is not a listed model (only A100); preamble notes A100A/A100C lack FAA type certificate"
+    }
+  ],
+  "notes": "Paragraph (c) table 1 is a [GRAPHIC][TIFF OMITTED]; model list taken from the SUMMARY (military names dropped, 99A (FACH) -> 99A). Serial restrictions in the table are unknown, so serials.all=false with no ranges - every in-model asset is NEEDS_REVIEW. Preamble says F90 S/N LA-1 is not covered. (g)(1) is 'whichever occurs later'. (g)(1)(i) fitting replacement before further flight only if crack found. (g)(2) installation prohibition has no time interval."
+}

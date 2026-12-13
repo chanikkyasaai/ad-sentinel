@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-24634",
+  "adNumber": "2026-24-09",
+  "effectiveDate": "2027-01-08",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["777-200","777-200LR","777-300","777-300ER"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "777-300ER", "serialNumber": "62701", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "(c) applies to all 777-300ER airplanes; no RB effectivity narrowing in (c)" },
+    { "asset": { "kind": "aircraft", "model": "787-9", "serialNumber": "64012", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "787 not listed" },
+    { "asset": { "kind": "aircraft", "model": "777F", "serialNumber": "66123", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "777F freighter is a separate model not named in (c) (only -200, -200LR, -300, -300ER)" }
+  ],
+  "notes": "Unusually, (c) says 'all' 777-200/-200LR/-300/-300ER rather than 'as identified in' the RB; actions are 'all applicable actions' at times in Boeing Alert RB 777-23A0454 RB, so compliance byReference true. The RB likely limits actions to SATCOM-equipped airplanes, but that is action scope, not stated in (c)."
+}

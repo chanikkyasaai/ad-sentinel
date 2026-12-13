@@ -1,0 +1,94 @@
+{
+  "frDoc": "2023-27523",
+  "adNumber": "2023-22-18",
+  "effectiveDate": "2024-01-19",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DA 62"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(1)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 62",
+        "serialNumber": "62.150",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all DA 62 serials affected"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 42",
+        "serialNumber": "42.300",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DA 42 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 62",
+        "serialNumber": "62.C010",
+        "installedParts": [
+          {
+            "partNumber": "D67-2550-90-00_02",
+            "manufactureDate": "2016-07-15"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "AD applies to all DA 62; baggage net DMF only determines whether removal is needed (July 2016 is not an affected net)"
+    }
+  ],
+  "notes": "AD 2022-13-06 is 'related', not superseded. Affected baggage net (P/N D67-2550-90-00_02, DMF June 2016) defined in (g) as action scope, not applicability. (h)(1)(ii) 'before the next flight carrying baggage or cargo' not encoded."
+}

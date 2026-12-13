@@ -1,0 +1,91 @@
+{
+  "frDoc": "2025-04441",
+  "adNumber": "2025-05-13",
+  "effectiveDate": "2025-04-23",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "PW535E",
+      "PW535E1"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "TCCA_AD",
+        "id": "Transport Canada AD CF-2023-60"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 400,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 400,
+            "unit": "cycles",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW535E",
+        "serialNumber": "PCE-DH0100",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Transport Canada AD CF-2023-60": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and confirmed in TCCA AD CF-2023-60"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW535A",
+        "serialNumber": "PCE-DH0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW535E1",
+        "serialNumber": "PCE-DH0200",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed but effectivity is 'as identified in' TCCA AD CF-2023-60, not confirmed"
+    }
+  ],
+  "notes": "Compliance times are per TCCA AD CF-2023-60; the 400-engine-cycle initial (from effective date) and 400-cycle repetitive inspection values come from the FAA's exception text (h)(3)/(h)(4) quoting the TC AD, recorded under (g). Bolt P/Ns MS9696-08/MS9489-06 define actions, not applicability."
+}

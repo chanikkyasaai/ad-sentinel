@@ -1,0 +1,149 @@
+{
+  "frDoc": "2026-13205",
+  "adNumber": "2026-13-15",
+  "effectiveDate": "2026-07-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "707-100 Long Body",
+      "707-200",
+      "707-100B Long Body",
+      "707-100B Short Body",
+      "707-300",
+      "707-300B",
+      "707-300C",
+      "707-400",
+      "717-200",
+      "727",
+      "727C",
+      "727-100",
+      "727-100C",
+      "727-200",
+      "727-200F",
+      "DC-8-11",
+      "DC-8-12",
+      "DC-8-21",
+      "DC-8-31",
+      "DC-8-32",
+      "DC-8-33",
+      "DC-8-41",
+      "DC-8-42",
+      "DC-8-43",
+      "DC-8-51",
+      "DC-8-52",
+      "DC-8-53",
+      "DC-8-55",
+      "DC-8F-54",
+      "DC-8F-55",
+      "DC-8-61",
+      "DC-8-62",
+      "DC-8-63",
+      "DC-8-61F",
+      "DC-8-62F",
+      "DC-8-63F",
+      "DC-8-71",
+      "DC-8-72",
+      "DC-8-73",
+      "DC-8-71F",
+      "DC-8-72F",
+      "DC-8-73F",
+      "DC-9-11",
+      "DC-9-12",
+      "DC-9-13",
+      "DC-9-14",
+      "DC-9-15",
+      "DC-9-15F",
+      "DC-9-21",
+      "DC-9-31",
+      "DC-9-32",
+      "DC-9-32F",
+      "DC-9-33F",
+      "DC-9-34",
+      "DC-9-34F",
+      "DC-9-41",
+      "DC-9-51",
+      "DC-10-10",
+      "DC-10-10F",
+      "DC-10-15",
+      "DC-10-30",
+      "DC-10-30F",
+      "DC-10-40",
+      "DC-10-40F",
+      "MD-10-10F",
+      "MD-10-30F",
+      "MD-11",
+      "MD-11F",
+      "DC-9-81",
+      "DC-9-82",
+      "DC-9-83",
+      "DC-9-87",
+      "MD-88",
+      "MD-90-30"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "MD-11F",
+        "serialNumber": "48500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "MD-11F listed in (c)(8); applies to all"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "737-800",
+        "serialNumber": "30500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "737 not in (c)(1)-(9)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DC-9-32",
+        "serialNumber": "47000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "DC-9-32 listed (VC-9C military name dropped); all serials"
+    }
+  ],
+  "notes": "Model list drops parenthetical military/marketing names (VC-9C, C-9A/B, KC-10A/KDC-10, MD-81/82/83/87). (h) AFM revisions are required only for 'non-radio altimeter tolerant airplanes' and only before further flight in Canadian airspace; (g)(1) says no actions required for radio-altimeter-tolerant airplanes. Treated as an action condition, not applicability (c says 'all'). (h)(1)-(8) carry no separate times. (i) modification to tolerant airplane terminates AFM limitations."
+}

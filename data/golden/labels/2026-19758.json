@@ -1,0 +1,65 @@
+{
+  "frDoc": "2026-19758",
+  "adNumber": "2026-19-02",
+  "effectiveDate": "2026-11-02",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "EC 130 T2"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "delivered before September 23, 2024"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EC 130 T2",
+        "serialNumber": "8100",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2020-01-01"
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; delivery date before 2024-09-23 not a recorded field"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EC 130 B4",
+        "serialNumber": "4500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "EC 130 B4 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EC 130 T2",
+        "serialNumber": "8900",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2025-01-15"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "manufactured after 2024-09-23, so cannot have been delivered before that date"
+    }
+  ],
+  "notes": "Compliance per EASA AD 2025-0062 (MRB; flight hours read as hours TIS). Applicability narrowed only by delivery date; EASA AD defines affected MRB parts/actions, not affected helicopters per FAA (c)."
+}

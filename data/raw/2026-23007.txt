@@ -1,0 +1,423 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 217 (Thursday, November 12, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 217 (Thursday, November 12, 2026)]
+[Rules and Regulations]
+[Pages 72770-72773]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-23007]
+
+
+=======================================================================
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-7227; Project Identifier MCAI-2025-01754-R; 
+Amendment 39-23514; AD 2026-22-12]
+RIN 2120-AA64
+
+
+Airworthiness Directives; Bell Textron Canada Limited Helicopters
+
+AGENCY: Federal Aviation Administration (FAA), DOT.
+
+ACTION: Final rule.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The FAA is superseding Airworthiness Directive (AD) 2022-20-
+11, which applied to certain Bell Textron Canada Limited Model 429 
+helicopters. AD 2022-20-11 required visually inspecting the external 
+surface of the tail rotor (TR) gearbox support assembly, borescope 
+inspecting or visually inspecting the inside of the tail boom, and 
+performing a tactile inspection. Depending on the results of the 
+inspections, AD 2022-20-11 required removing certain rivets from 
+service or repairing gaps in accordance with an approved method. Since 
+the FAA issued AD 2022-20-11, the manufacturer determined the 
+repetitive inspection interval needs to be reduced. This AD requires 
+the same actions as AD 2022-20-11 and reduces the inspection interval. 
+The FAA is issuing this AD to address the unsafe condition on these 
+products.
+
+DATES: This AD is effective December 17, 2026.
+    The Director of the Federal Register approved the incorporation by 
+reference of a certain publication listed in this AD as of December 17, 
+2026.
+
+ADDRESSES: 
+    AD Docket: You may examine the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-7227; or in person at Docket Operations between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays. The AD 
+docket contains this final rule, the mandatory continuing airworthiness 
+information (MCAI), any comments received, and other information. The 
+address for Docket Operations is U.S. Department of Transportation, 
+Docket Operations, M-30, West Building Ground Floor, Room W12-140, 1200 
+New Jersey Avenue SE, Washington, DC 20590.
+    Material Incorporated by Reference:
+    <bullet> For Transport Canada material identified in this AD, 
+contact Transport Canada, Transport Canada National Aircraft 
+Certification, 159 Cleopatra Drive, Nepean, Ontario, K1A 0N5, Canada; 
+phone: (888) 663-3639; email: <a href="/cdn-cgi/l/email-protection#81d5c2afc0e8f3f6eef3f5e9e8efe4f2f2c5e8f3e4e2f5e8f7e4f2acc2eeeff2e8e6efe4f2e5e4efe0f7e8e6e0e3e8ede8f5e4afd5c2c1f5e2afe6e2afe2e0"><span class="__cf_email__" data-cfemail="6236214c230b10150d10160a0b0c071111260b100701160b1407114f210d0c110b050c071106070c03140b0503000b0e0b16074c36212216014c05014c0103">[email&#160;protected]</span></a>; website: tc.canada.ca/en/aviation.
+    <bullet> You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 10101 Hillwood Parkway, 
+Fort Worth, TX 76177. For information on the availability of this 
+material at the FAA, call (817) 222-5110. It is also available at 
+<a href="http://regulations.gov">regulations.gov</a> under Docket No. FAA-2026-7227.
+
+FOR FURTHER INFORMATION CONTACT: Soban Saeed, Aviation Safety Engineer, 
+FAA, 1600 Stewart Avenue, Suite 410, Westbury, NY 11590; phone: (316) 
+946-4123; email: <a href="/cdn-cgi/l/email-protection#05766a67646b2b7664606061456364642b626a73"><span class="__cf_email__" data-cfemail="b2c1ddd0d3dc9cc1d3d7d7d6f2d4d3d39cd5ddc4">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION:
+
+Background
+
+    The FAA issued a notice of proposed rulemaking (NPRM) to amend 14 
+CFR part 39 to supersede AD 2022-20-11, Amendment 39-22195 (87 FR 
+64152, October 24, 2022), (AD 2022-20-11). AD 2022-20-11 applied to 
+certain Bell Textron Canada Limited Model 429 helicopters. AD 2022-20-
+11 required certain serial-numbered helicopters, an initial and 
+repetitive visual inspection of the rivets at the TR gearbox support 
+assembly for signs of any missing or separated rivet tails, any rivet 
+tails resting at the bottom of the tail boom, and any rivet tails not 
+resting against the tail boom skin. AD 2022-20-11 also required 
+measuring any gaps between the TR gearbox support assembly and the tail 
+boom skin. The FAA issued AD 2022-20-11 to detect failed rivets and 
+rivets with inadequate grip length. The unsafe condition, if not 
+addressed, could result in deterioration of the joint structural 
+integrity, detachment of the TR gearbox support assembly, and loss of 
+helicopter control.
+    The NPRM was published in the Federal Register on July 23, 2026 (91 
+FR 46322). The NPRM was prompted by Transport Canada AD CF-2025-60R1, 
+dated January 28, 2026, (Transport Canada AD CF-2025-60R1) (also 
+referred to as the MCAI), issued by Transport Canada, which is the 
+aviation authority for Canada. The MCAI states that, following reports 
+of numerous failed rivets that were found within the repetitive 
+inspection interval, the manufacturer determined the frequency of 
+repetitive inspections needs to be increased until a terminating action 
+is introduced.
+    In the NPRM, the FAA proposed to require the same actions as AD 
+2022-20-11 and reduce the inspection interval.
+    The FAA is issuing this AD to address the unsafe condition on these 
+products.
+
+[[Page 72771]]
+
+    You may examine the MCAI in the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-7227.
+
+Discussion of Final Airworthiness Directive
+
+Comments
+
+    The FAA received one comment from an anonymous commenter. The 
+following presents the comment received on the NPRM and the FAA's 
+response to the comment.
+
+Request To Revise the Regulatory Text of the Proposed AD To Include 
+Reporting Results
+
+    The anonymous commenter requested that the FAA revise the 
+regulatory text of the proposed AD by removing paragraph (i) of the 
+proposed AD. The commenter stated to maintain robust safety monitoring 
+and ensure foreign type design authorities receive complete fleet usage 
+data, the FAA should remove the no reporting requirement and require 
+operators to submit all required inspection data directly to the 
+manufacturer as specified in the referenced material. The commenter 
+further stated that the proposed AD is designated as an ``interim 
+action,'' and as such, establishing a centralized data feedback loop 
+directly through the manufacturer is essential for determining whether 
+future design changes or permanent terminating actions are necessary. 
+Additionally, the commenter stated, without structured, mandatory 
+reporting, neither the manufacturer nor foreign civil aviation 
+authorities will have complete visibility into the failure rates 
+occurring across the U.S. fleet. Finally, the commenter stated by 
+suppressing this reporting mechanism it limits the manufacturer's 
+ability to perform comprehensive fleet-wide root-cause analyses, which 
+could hinder the development of long-term terminating modifications.
+    The FAA disagrees. The FAA is following the actions of the state of 
+design, which did not mandate reporting in Transport Canada AD CF-2025-
+60R1. Paragraph (i) of this AD is highlighting the fact for operators 
+that they may submit reports, if requested, when accomplishing the 
+service bulletin, but reporting is not being mandated for AD compliance 
+or to address the unsafe condition. The FAA did not change this AD as a 
+result of this comment.
+
+Conclusion
+
+    These products have been approved by the civil aviation authority 
+of another country and are approved for operation in the United States. 
+Pursuant to the FAA's bilateral agreement with this State of Design 
+Authority, that authority has notified the FAA of the unsafe condition 
+described in the MCAI referenced above. The FAA reviewed the relevant 
+data, considered any comments received, and determined that air safety 
+requires adopting this AD as proposed. Accordingly, the FAA is issuing 
+this AD to address the unsafe condition on these products. Except for 
+minor editorial changes, this AD is adopted as proposed in the NPRM. 
+None of the changes will increase the economic burden on any operator.
+
+Material Incorporated by Reference Under 1 CFR Part 51
+
+    The FAA reviewed Transport Canada AD CF-2025-60R1, which specifies 
+procedures for initial and repetitive general visual inspections and 
+detailed inspections of the affected rivets at the joint between the 
+tail boom skin and the TR gearbox support assembly.
+    This material is reasonably available because the interested 
+parties have access to it through their normal course of business or by 
+the means identified in the ADDRESSES section.
+
+Differences Between This AD, the MCAI, and the Referenced Material
+
+    Where the material referenced in Transport Canada AD CF-2025-60R1, 
+specifies to obtain an approved Bell structural repair scheme to repair 
+any gaps, this AD requires repairing those gaps in accordance with a 
+method approved by the Manager, International Validation Branch, FAA; 
+or Transport Canada; or Bell Textron Canada Limited's Transport Canada 
+Design Approval Organization (DAO).
+
+Interim Action
+
+    The FAA considers that this AD is an interim action. If final 
+action is later identified, the FAA might consider further rulemaking.
+
+Costs of Compliance
+
+    The FAA estimates that this AD affects 147 helicopters of U.S. 
+registry.
+    The FAA estimates the following costs to comply with this AD:
+
+                                                 Estimated Costs
+----------------------------------------------------------------------------------------------------------------
+                                                            Parts                               Cost on U.S.
+              Action                      Labor cost         cost      Cost per product          operators
+----------------------------------------------------------------------------------------------------------------
+Visual inspection.................  1 work-hour x $85 per       $0  $85 per inspection...  $12,495 per
+                                     hour = $85.                                            inspection.
+Borescope inspection..............  1 work-hour x $85 per        0  85 per inspection....  12,495 per
+                                     hour = $85.                                            inspection.
+Tactile inspection................  1 work-hour x $85 per        0  85 per inspection....  12,495 per
+                                     hour= $85.                                             inspection.
+----------------------------------------------------------------------------------------------------------------
+
+    The FAA estimates the following costs to do any repairs that will 
+be required based on the results of the inspection. The agency has no 
+way of determining the number of helicopters that might need this 
+repair:
+
+                                               On-Condition Costs
+----------------------------------------------------------------------------------------------------------------
+                Action                        Labor cost               Parts cost            Cost per product
+----------------------------------------------------------------------------------------------------------------
+Measure gap..........................  1 work-hour x $85 per    $0.....................  $85 per inspection.
+                                        hour = $85.
+Replace rivet........................  1 work-hour x $85 per    Up to $22 (per rivet)..  Up to $9,416 (per
+                                        hour = $85 (per rivet).                           helicopter).
+----------------------------------------------------------------------------------------------------------------
+
+    The FAA has no way to determine the cost estimate of repairing a 
+gap using a method approved by the Manager, International Validation 
+Branch, FAA; Transport Canada; or Bell Textron Canada Limited's 
+Transport Canada DAO.
+
+Authority for This Rulemaking
+
+    Title 49 of the United States Code specifies the FAA's authority to 
+issue rules on aviation safety. Subtitle I,
+
+[[Page 72772]]
+
+section 106, describes the authority of the FAA Administrator. Subtitle 
+VII: Aviation Programs, describes in more detail the scope of the 
+Agency's authority.
+    The FAA is issuing this rulemaking under the authority described in 
+Subtitle VII, Part A, Subpart III, Section 44701: General requirements. 
+Under that section, Congress charges the FAA with promoting safe flight 
+of civil aircraft in air commerce by prescribing regulations for 
+practices, methods, and procedures the Administrator finds necessary 
+for safety in air commerce. This regulation is within the scope of that 
+authority because it addresses an unsafe condition that is likely to 
+exist or develop on products identified in this rulemaking action.
+
+Regulatory Findings
+
+    The FAA has determined that this AD will not have federalism 
+implications under Executive Order 13132. This AD will not have a 
+substantial direct effect on the States, on the relationship between 
+the national government and the States, or on the distribution of power 
+and responsibilities among the various levels of government.
+    For the reasons discussed above, I certify that this AD:
+    (1) Is not a ``significant regulatory action'' under Executive 
+Order 12866,
+    (2) Will not affect intrastate aviation in Alaska, and
+    (3) Will not have a significant economic impact, positive or 
+negative, on a substantial number of small entities under the criteria 
+of the Regulatory Flexibility Act.
+
+List of Subjects in 14 CFR Part 39
+
+    Air transportation, Aircraft, Aviation safety, Incorporation by 
+reference, Safety.
+
+The Amendment
+
+    Accordingly, under the authority delegated to me by the 
+Administrator, the FAA amends 14 CFR part 39 as follows:
+
+PART 39--AIRWORTHINESS DIRECTIVES
+
+0
+1. The authority citation for part 39 continues to read as follows:
+
+    Authority:  49 U.S.C. 106(g), 40113, 44701.
+
+
+Sec.  39.13   [Amended]
+
+0
+2. The FAA amends Sec.  39.13 by:
+0
+a. Removing Airworthiness Directive 2022-20-11, Amendment 39-22195 (87 
+FR 64152, October 24, 2022); and
+0
+b. Adding the following new airworthiness directive:
+
+2026-22-12 Bell Textron Canada Limited: Amendment 39-23514; Docket 
+No. FAA-2026-7227; Project Identifier MCAI-2025-01754-R.
+
+(a) Effective Date
+
+    This airworthiness directive (AD) is effective December 17, 
+2026.
+
+(b) Affected ADs
+
+    This AD replaces AD 2022-20-11, Amendment 39-22195 (87 FR 64152, 
+October 24, 2022).
+
+(c) Applicability
+
+    This AD applies to Bell Textron Canada Limited Model 429 
+helicopters, certificated in any category, as identified in 
+Transport Canada AD CF-2025-60R1, dated January 28, 2026 (Transport 
+Canada AD CF-2025-60R1).
+
+(d) Subject
+
+    Joint Aircraft System Component (JASC) Code 5302, Rotorcraft 
+tail boom.
+
+(e) Unsafe Condition
+
+    This AD was prompted by reports of failed rivets between the 
+tail boom skin and the tail rotor (TR) gearbox support assembly. The 
+FAA is issuing this AD to detect and correct failed rivets and 
+rivets with inadequate grip length. The unsafe condition, if not 
+addressed, could result in deterioration of the joint structural 
+integrity, detachment of the TR gearbox support assembly, and loss 
+of control of the helicopter.
+
+(f) Compliance
+
+    Comply with this AD within the compliance times specified, 
+unless already done.
+
+(g) Required Actions
+
+    Except as specified in paragraphs (h) and (i) of this AD: Comply 
+with all required actions and compliance times specified in, and in 
+accordance with, Transport Canada AD CF-2025-60R1.
+
+(h) Exceptions to Transport Canada AD CF-2025-60R1
+
+    (1) Where Transport Canada AD CF-2025-60R1 refers to its 
+effective date, this AD requires using the effective date of this 
+AD.
+    (2) Where Transport Canada AD CF-2025-60R1 requires compliance 
+in terms of air time, this AD requires using hours time-in-service.
+    (3) Where paragraphs (1), (2), and (3) of Part II of Transport 
+Canada AD CF-2025-60R1 specify ``since the last inspection in 
+accordance with Part I or Part II of AD CF-2021-15 or Part I of this 
+AD'', for this AD replace that text with ``since the last inspection 
+in accordance with Part I of this AD''.
+    (4) Where the material referenced in Transport Canada AD CF-
+2025-60R1 specifies ``tactile check'', this AD requires replacing 
+that text with ``tactile inspection''.
+    (5) Where the material referenced in Transport Canada AD CF-
+2025-60R1 specifies to submit a structural repair request, this AD 
+requires repairing any gaps and replacing rivets in accordance with 
+a method approved by the Manager, International Validation Branch, 
+FAA; or Transport Canada; or Bell Textron Canada Limited's Transport 
+Canada Design Approval Organization (DAO). If approved by the DAO, 
+the approval must include the DAO-authorized signature.
+
+(i) No Reporting Requirement
+
+    Although the material referenced in Transport Canada AD CF-2025-
+60R1 specifies to submit certain information to the manufacturer, 
+this AD does not include that requirement.
+
+(j) Alternative Methods of Compliance (AMOCs)
+
+    (1) The Manager, International Validation Branch, FAA, has the 
+authority to approve AMOCs for this AD, if requested using the 
+procedures found in 14 CFR 39.19. In accordance with 14 CFR 39.19, 
+send your request to your principal inspector or local Flight 
+Standards District Office, as appropriate. If sending information 
+directly to the manager of the International Validation Branch, send 
+it to the attention of the person identified in paragraph (k) of 
+this AD and email to: <a href="/cdn-cgi/l/email-protection#195854565a597f7878377e766f"><span class="__cf_email__" data-cfemail="a9e8e4e6eae9cfc8c887cec6df">[email&#160;protected]</span></a>.
+    (2) Before using any approved AMOC, notify your appropriate 
+principal inspector, or lacking a principal inspector, the manager 
+of the local flight standards district office/certificate holding 
+district office.
+
+(k) Additional Information
+
+    For more information about this AD, contact Soban Saeed, 
+Aviation Safety Engineer, FAA, 1600 Stewart Avenue, Suite 410, 
+Westbury, NY 11590; phone: (316) 946-4123; email: 
+<a href="/cdn-cgi/l/email-protection#c7b4a8a5a6a9e9b4a6a2a2a387a1a6a6e9a0a8b1"><span class="__cf_email__" data-cfemail="9ceff3fefdf2b2effdf9f9f8dcfafdfdb2fbf3ea">[email&#160;protected]</span></a>.
+
+(l) Material Incorporated by Reference
+
+    (1) The Director of the Federal Register approved the 
+incorporation by reference of the material listed in this paragraph 
+under 5 U.S.C. 552(a) and 1 CFR part 51.
+    (2) You must use this material as applicable to do the actions 
+required by this AD, unless the AD specifies otherwise.
+    (i) Transport Canada AD CF-2025-60R1, dated January 28, 2026.
+    (ii) [Reserved]
+    (3) For Transport Canada material identified in this AD, contact 
+Transport Canada, Transport Canada National Aircraft Certification, 
+159 Cleopatra Drive, Nepean, Ontario, K1A 0N5, Canada; phone: (888) 
+663-3639; email: <a href="/cdn-cgi/l/email-protection#c29681ec83abb0b5adb0b6aaabaca7b1b186abb0a7a1b6abb4a7b1ef81adacb1aba5aca7b1a6a7aca3b4aba5a3a0abaeabb6a7ec968182b6a1eca5a1eca1a3"><span class="__cf_email__" data-cfemail="bce8ff92fdd5cecbd3cec8d4d5d2d9cfcff8d5ced9dfc8d5cad9cf91ffd3d2cfd5dbd2d9cfd8d9d2ddcad5dbddded5d0d5c8d992e8fffcc8df92dbdf92dfdd">[email&#160;protected]</span></a>. You may view this material on 
+the Transport Canada website at tc.canada.ca/en/aviation.
+    (4) You may view this material at FAA, Airworthiness Products 
+Section, Operational Safety Branch, 10101 Hillwood Parkway, Fort 
+Worth, TX 76177. For information on the availability of this 
+material at the FAA, call (817) 222-5110.
+    (5) You may view this material at the National Archives and 
+Records Administration (NARA). For information on the availability 
+of this material at NARA, visit <a href="http://www.archives.gov/federal-register/cfr/ibr-locations">www.archives.gov/federal-register/cfr/ibr-locations</a> or email <a href="/cdn-cgi/l/email-protection#2345510d4a4d50534640574a4c4d634d4251420d444c55"><span class="__cf_email__" data-cfemail="6204104c0b0c11120701160b0d0c220c0310034c050d14">[email&#160;protected]</span></a>.
+
+
+[[Page 72773]]
+
+
+    Issued on November 6, 2026.
+Steven W. Thompson,
+Acting Deputy Director, Compliance & Airworthiness Division, Aircraft 
+Certification Service.
+[FR Doc. 2026-23007 Filed 11-10-26; 8:45 am]
+BILLING CODE 4910-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

@@ -1,0 +1,83 @@
+{
+  "frDoc": "2026-13476",
+  "adNumber": "2026-13-51",
+  "effectiveDate": "2026-07-17",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "GVIII-G700",
+      "GVIII-G800"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "87002",
+          "to": "87049"
+        },
+        {
+          "from": "88002",
+          "to": "88014"
+        }
+      ],
+      "list": [
+        "87053",
+        "87076"
+      ],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "GVIII-G700",
+        "serialNumber": "87049",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "G700 S/N at upper boundary 87049"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "GVIII-G700",
+        "serialNumber": "87050",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N 87050 not in 87002-87049 and not individually listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "GVIII-G800",
+        "serialNumber": "88015",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "G800 S/N above 88014"
+    }
+  ],
+  "notes": "Emergency AD issued June 18, 2026 (effective on receipt for those with actual notice); 2026-07-17 for others. G700 S/Ns 87002-87049, 87053, 87076; G800 S/Ns 88002-88014 (model-specific; union recorded). Required actions before further flight per Gulfstream Alert Customer Bulletin No. 001 (G700/G800). Special flight permits not allowed."
+}

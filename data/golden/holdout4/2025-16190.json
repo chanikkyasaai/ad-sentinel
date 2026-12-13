@@ -1,0 +1,86 @@
+{
+  "frDoc": "2025-16190",
+  "adNumber": "2025-17-08",
+  "effectiveDate": "2025-09-29",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DHC-3"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "TCCA_AD",
+        "id": "Transport Canada AD CF-2024-46"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2022-23-08"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(3)",
+        "initial": [
+          {
+            "amount": 330,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-3",
+        "serialNumber": "150",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; effectivity defined by Transport Canada AD CF-2024-46"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-2 Mk. I",
+        "serialNumber": "1000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DHC-2 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-3",
+        "serialNumber": "200",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Transport Canada AD CF-2024-46": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and TCCA AD effectivity confirmed in"
+    }
+  ],
+  "notes": "Applicability and most compliance times by reference to TCCA AD CF-2024-46. (h)(3) directly requires a secondary retention feature (FAA-approved method) within 330 h TIS after the effective date in place of the TCCA optional terminating action."
+}

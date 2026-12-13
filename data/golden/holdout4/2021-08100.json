@@ -1,0 +1,115 @@
+{
+  "frDoc": "2021-08100",
+  "adNumber": "2021-08-06",
+  "effectiveDate": "2021-05-25",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "76"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "ME-1",
+          "to": "ME-437"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "except airplanes with MLG 'A' frame assemblies P/N 105-810023-0083 (left) and P/N 105-810023-0084 (right) installed"
+    ]
+  },
+  "supersedes": [
+    "97-06-10"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "76",
+        "serialNumber": "ME-200",
+        "installedParts": [
+          {
+            "partNumber": "105-810023-3"
+          },
+          {
+            "partNumber": "105-810023-4"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "serial in range and excepted A-frame P/Ns recorded as not installed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "76",
+        "serialNumber": "ME-438",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "serial above ME-437"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "76",
+        "serialNumber": "ME-437",
+        "installedParts": [
+          {
+            "partNumber": "105-810023-0083"
+          },
+          {
+            "partNumber": "105-810023-0084"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "boundary serial but both excepted A-frame P/Ns installed"
+    }
+  ],
+  "notes": "Initial 100 hours is after the last dye penetrant inspection required by AD 97-06-10 (encoded LAST_DONE). Carve-out applies when both -0083 left and -0084 right are installed; a single replaced side is ambiguous. Corrective actions before further flight."
+}

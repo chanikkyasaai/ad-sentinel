@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-19171",
+  "adNumber": "2026-18-52",
+  "effectiveDate": "2026-09-21",
+  "productType": "engine",
+  "applicability": {
+    "models": ["RB211-Trent 875-17","RB211-Trent 877-17","RB211-Trent 884-17","RB211-Trent 884B-17","RB211-Trent 892-17","RB211-Trent 892B-17","RB211-Trent 895-17"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "RB211-Trent 892B-17", "serialNumber": "51234", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "model listed; all engines" },
+    { "asset": { "kind": "engine", "model": "RB211-Trent 768-60", "serialNumber": "41567", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Trent 700 not listed; only Trent 800 variants" },
+    { "asset": { "kind": "engine", "model": "RB211-Trent 890-17", "serialNumber": "51099", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Trent 890-17 is a Trent 800 variant but not among those named in (c)" }
+  ],
+  "notes": "Final rule of emergency AD 2026-18-52 (issued Sept 5, 2026; effective on receipt for notified operators, otherwise Sept 21, 2026). Unsafe condition concerns 'low life oil pumps' but (c) covers all listed engines; affected pumps defined in EASA Emergency AD 2026-0173-E (action scope). Compliance by reference."
+}

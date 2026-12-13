@@ -1,0 +1,36 @@
+{
+  "frDoc": "2026-14109",
+  "adNumber": "2026-14-10",
+  "effectiveDate": "2026-08-18",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["408"],
+    "serials": { "all": false, "ranges": [{ "from": "408-0012", "to": "408-0051" }], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          { "amount": 150, "unit": "hours", "basis": "EFFECTIVE_DATE" },
+          { "amount": 12, "unit": "months", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "408", "serialNumber": "408-0030", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "Model 408 S/N within -0012 through -0051" },
+    { "asset": { "kind": "aircraft", "model": "408", "serialNumber": "408-0052", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "S/N above -0051" },
+    { "asset": { "kind": "aircraft", "model": "408", "serialNumber": "408-0051", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "Upper boundary of inclusive range" }
+  ],
+  "notes": "AD text writes serials as '-0012 through -0051' (prefix omitted); recorded as 408-0012..408-0051 assuming standard Textron 408-XXXX format. Requirement is an ALS revision within 150 h TIS or 12 months after effective date, whichever first; the incorporated ALS tasks have 1600 flight-hour inspection intervals (horizontal stabilizer task only for S/Ns -0012 to -0040), not encoded as AD repeat since the AD action is the ALS revision."
+}

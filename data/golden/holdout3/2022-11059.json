@@ -1,0 +1,136 @@
+{
+  "frDoc": "2022-11059",
+  "adNumber": "2022-10-02",
+  "effectiveDate": "2022-06-28",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "T5311A",
+      "T5311B",
+      "T5313B",
+      "T5317A",
+      "T5317A-1",
+      "T5317B",
+      "T5317BCV",
+      "T53-L-11",
+      "T53-L-11A",
+      "T53-L-11B",
+      "T53-L-11C",
+      "T53-L-11D",
+      "T53-L-11A S/SA",
+      "T53-L-13B",
+      "T53-L-13B S/SA",
+      "T53-L-13B S/SB",
+      "T53-L-703"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2002-03-01"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 500,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)(ii)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 1000,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "T53-L-13B",
+        "serialNumber": "LE-12345",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "listed model, no serial restriction"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "T55-L-712",
+        "serialNumber": "LE-98765",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "T55 not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "T53-L-701",
+        "serialNumber": "LE-55555",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "T53-L-701 not listed (only T53-L-703)"
+    }
+  ],
+  "notes": "(g)(1): within 100 FH after effective date, or before further flight for a newly installed engine or reduction gearbox (conditional; beforeFurtherFlight left false). (g)(2) repeats depend on installed tachometer drive spur gear P/N: 1-070-062-04 every 500 FH, 1-070-062-06 every 1,000 FH since last test. (g)(3) conditional on exceeding 0.2 IPS. 'Former military' T53 models included. Table 1 (service info) is a graphic."
+}

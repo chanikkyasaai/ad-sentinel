@@ -1,0 +1,75 @@
+{
+  "frDoc": "2026-16047",
+  "adNumber": "2026-16-01",
+  "effectiveDate": "2026-09-10",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "AS350B",
+      "AS350BA",
+      "AS350B1",
+      "AS350B2",
+      "AS350B3",
+      "AS350D",
+      "EC130B4",
+      "EC130T2"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "AS350B, AS350BA, AS350B1, AS350B2, AS350B3, AS350D: helicopter manufacture date before May 15, 2023",
+      "AS350D: excluding helicopters equipped with a Lycoming engine",
+      "EC130B4, EC130T2: helicopter manufacture date before February 13, 2023"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AS350B3",
+        "serialNumber": "7000",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2015-01-01"
+      },
+      "expected": "APPLIES",
+      "why": "model listed, manufactured before 2023-05-15"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AS355N",
+        "serialNumber": "5600",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2005-01-01"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Airbus Helicopters model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AS350B3",
+        "serialNumber": "9100",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2023-05-15"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "manufactured on (not before) May 15, 2023"
+    }
+  ],
+  "notes": "AS350B3e designation is Model AS350B3 (Note 1). AS350D in scope only if not Lycoming-engined (engine fit not typically recorded -> NEEDS_REVIEW for AS350D). Compliance per EASA AD 2023-0127 (flight hours read as hours TIS)."
+}

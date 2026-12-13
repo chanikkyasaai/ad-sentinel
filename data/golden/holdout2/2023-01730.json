@@ -1,0 +1,124 @@
+{
+  "frDoc": "2023-01730",
+  "adNumber": "2023-02-04",
+  "effectiveDate": "2023-02-13",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "M20C",
+      "M20D",
+      "M20E",
+      "M20F",
+      "M20G"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": null,
+          "to": "680170"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "M20E",
+        "serialNumber": "680170",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "M20E, serial exactly at inclusive upper bound 680170"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "M20J",
+        "serialNumber": "24-0500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "M20J not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "M20F",
+        "serialNumber": "680171",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Serial one above the inclusive limit 680170"
+    }
+  ],
+  "notes": "Serial range 'all serial numbers up to 680170 inclusive' has open lower bound (from: null). Hybrid balance weight P/N 430018-1 appears only in (g) actions (inspect to determine if installed), not (c), so not an applicability P/N. (g)(2)/(g)(3) conditional on P/N 430018-1 installed / findings. (g)(4) installation prohibition, no time."
+}

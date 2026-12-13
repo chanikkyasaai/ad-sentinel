@@ -1,0 +1,89 @@
+{
+  "frDoc": "2022-02398",
+  "adNumber": "2022-03-23",
+  "effectiveDate": "2022-02-22",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "300",
+      "300LW",
+      "B300",
+      "B300C"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "Equipped with Garmin G1000 integrated avionics system installed per STC SA01535WI-D",
+      "GSA 9000 yaw servo software version 2.13 or earlier"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(f)(1)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "B300",
+        "serialNumber": "FL-1001",
+        "installedParts": [],
+        "modifications": [
+          "STC SA01535WI-D"
+        ]
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed and STC recorded, but yaw servo software version not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "C90GTx",
+        "serialNumber": "LJ-2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Textron King Air C90GTx not a listed model"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "300LW",
+        "serialNumber": "FA-230",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; G1000 STC installation and software version not recorded"
+    }
+  ],
+  "notes": "(f)(2) is an installation prohibition effective as of the effective date (no compliance time), not labelled."
+}

@@ -1,0 +1,65 @@
+{
+  "frDoc": "2026-19751",
+  "adNumber": "2026-19-04",
+  "effectiveDate": "2026-11-02",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "777-200",
+      "777-200LR",
+      "777-300",
+      "777-300ER",
+      "777F"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "777-300ER",
+        "serialNumber": "62500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "(c) covers all 777-300ER airplanes; RB defines actions only"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "787-9",
+        "serialNumber": "64000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "787 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "777-9",
+        "serialNumber": "66001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "777-9 (777X) not in the listed series"
+    }
+  ],
+  "notes": "Compliance times in Boeing Alert RB 777-29A0047 RB. (i) prohibits installing ACMP P/N 731966 as of the effective date (no time). Applicability is all airplanes ('all ... Model 777'), the RB is not cited as defining applicability."
+}

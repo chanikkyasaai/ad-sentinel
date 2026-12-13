@@ -1,0 +1,72 @@
+{
+  "frDoc": "2026-10803",
+  "adNumber": "2026-10-14",
+  "effectiveDate": "2026-07-06",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "747-100",
+      "747-100B",
+      "747-100B SUD",
+      "747-200B",
+      "747-200C",
+      "747-200F",
+      "747-300",
+      "747-400",
+      "747-400D",
+      "747-400F",
+      "747SP",
+      "747SR"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "747-400F",
+        "serialNumber": "29250",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All 747-400F airplanes"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "767-300ER",
+        "serialNumber": "28000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "767 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "747-8F",
+        "serialNumber": "37564",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "747-8/-8F not in the listed 747 series"
+    }
+  ],
+  "notes": "Compliance times in Boeing Alert RB 747-23A2628 RB; RB 'applicable actions' likely depend on SATCOM antenna installation, but (c) covers all listed 747s."
+}

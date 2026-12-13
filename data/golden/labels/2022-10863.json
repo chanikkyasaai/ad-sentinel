@@ -1,0 +1,88 @@
+{
+  "frDoc": "2022-10863",
+  "adNumber": "2022-11-10",
+  "effectiveDate": "2022-06-27",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PA-46-600TP"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "4698004",
+          "to": "4698146"
+        },
+        {
+          "from": "4698150",
+          "to": "4698157"
+        }
+      ],
+      "list": [
+        "4698001",
+        "4698148"
+      ],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-46-600TP",
+        "serialNumber": "4698100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "model listed, S/N within 4698004-4698146"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-46-500TP",
+        "serialNumber": "4698100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed in (c)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-46-600TP",
+        "serialNumber": "4698147",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N 4698147 falls in the gap between 4698146 and 4698148; not listed"
+    }
+  ],
+  "notes": "Action is an ALS revision reducing life limit of wing splice assembly P/N 46W57A100-001 to 3,767 hours TIS; that P/N is in the action, not in (c), so not used for applicability."
+}

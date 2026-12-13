@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-10491",
+  "adNumber": "2026-10-12",
+  "effectiveDate": "2026-07-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["BD-500-1A10","BD-500-1A11"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "TCCA_AD", "id": "Transport Canada AD CF-2025-24" }],
+    "otherConditions": []
+  },
+  "supersedes": ["2024-04-06"],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "BD-500-1A11", "serialNumber": "55102", "installedParts": [], "modifications": [], "effectivityConfirmations": { "Transport Canada AD CF-2025-24": "in" } }, "expected": "APPLIES", "why": "model listed and TCCA AD CF-2025-24 effectivity confirmed in" },
+    { "asset": { "kind": "aircraft", "model": "BD-100-1A10", "serialNumber": "20512", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "BD-100 (Challenger 300/350) not listed; only BD-500 models" },
+    { "asset": { "kind": "aircraft", "model": "BD-500-1A10", "serialNumber": "50015", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "listed model but affected airplanes are 'as identified in' TCCA AD CF-2025-24; no confirmation recorded" }
+  ],
+  "notes": "Applicability and compliance by reference to TCCA AD CF-2025-24; FAA substitutes April 22, 2024 for CF-2022-70 effective date."
+}

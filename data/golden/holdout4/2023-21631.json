@@ -1,0 +1,94 @@
+{
+  "frDoc": "2023-21631",
+  "adNumber": "2023-19-06",
+  "effectiveDate": "2023-11-06",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DHC-2 Mk. I",
+      "DHC-2 Mk. II",
+      "DHC-2 Mk. III"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "64-09-03"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-2 Mk. I",
+        "serialNumber": "1234",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "DHC-2 Mk. I all serial numbers"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-3",
+        "serialNumber": "400",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DHC-3 Otter not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-2 Mk. III",
+        "serialNumber": "1650/TB50",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Mk. III (Turbo Beaver) is listed; no serial restriction"
+    }
+  ],
+  "notes": "(g)(1): 90 days to incorporate PSM 1-2-5 Rev 1 Parts 2/3 tasks into maintenance records; each initial task within 6 months after effective date or at the PSM Part 3 threshold, whichever LATER; thresholds/intervals/life limits come from the PSM, hence compliance.byReference=true. Only the 90-day records action is recorded as (g)(1) initial; the 6-month-or-threshold(LATER) term is part of the same paragraph. (h)(1) reporting times by reference to PSM; (h)(2) 30-day report for pre-effective-date inspections. Transport Canada AD CF-2019-25 is related info only."
+}

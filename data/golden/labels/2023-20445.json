@@ -1,0 +1,80 @@
+{
+  "frDoc": "2023-20445",
+  "adNumber": "2023-17-04",
+  "effectiveDate": "2023-10-26",
+  "productType": "engine",
+  "applicability": {
+    "models": [],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "Continental model engines equipped with an F&M Enterprises or Stratus Tool Technologies oil filter adapter installed per STC SE8409SW, SE09356SC, or SE10348SC"
+    ]
+  },
+  "supersedes": [
+    "2022-04-04"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-520-BB",
+        "serialNumber": "555001",
+        "installedParts": [],
+        "modifications": [
+          "STC SE09356SC"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "Continental engine with STC SE09356SC oil filter adapter installed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-520-BB",
+        "serialNumber": "555002",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Continental engine but STC/adapter installation not recorded"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "O-360-A1A",
+        "serialNumber": "L-12345-36A",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Lycoming engine, not a Continental model engine"
+    }
+  ],
+  "notes": "(c) names no closed model list: applies to any Continental model engine with the STC-installed F&M/Stratus adapter; Note 1 lists series (C-125, C-145, GO-300, IO-360, IO-470, IO-520, IO-550, O-300, O-470, TSIO-360, TSIO-520) only as known installations, so models left empty. (g) time is 50 flight hours after effective date OR next scheduled oil change after effective date, whichever first; the oil-change term cannot be expressed. A modifications list without the STC is still not definitive since the asset record may be incomplete."
+}

@@ -1,0 +1,27 @@
+{
+  "frDoc": "2020-25689",
+  "adNumber": "2020-24-06",
+  "effectiveDate": "2020-12-28",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["525","525A","525B"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": ["Tamarack active load alleviation system (ATLAS) winglets installed in accordance with STC SA03842NY"]
+  },
+  "supersedes": ["2019-08-13"],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)", "initial": [{"amount":0,"unit":"days","basis":"IMMEDIATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(h)(1)", "initial": [{"amount":0,"unit":"days","basis":"IMMEDIATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"525A","serialNumber":"525A-0300","installedParts":[],"modifications":["STC SA03842NY"]}, "expected": "APPLIES", "why": "listed model with the Tamarack ATLAS STC SA03842NY recorded" },
+    { "asset": {"kind":"aircraft","model":"525C","serialNumber":"525C-0100","installedParts":[],"modifications":["STC SA03842NY"]}, "expected": "NOT_APPLICABLE", "why": "Model 525C not listed" },
+    { "asset": {"kind":"aircraft","model":"525B","serialNumber":"525B-0450","installedParts":[],"modifications":[]}, "expected": "NEEDS_REVIEW", "why": "listed model but STC SA03842NY installation status not recorded" }
+  ],
+  "notes": "Both (g) and (h)(1) are unconditional 'before further flight after the effective date'. TCU serial check in (g)(1) references Cranfield CAS/SB1480 table 7.8 for action, not applicability."
+}

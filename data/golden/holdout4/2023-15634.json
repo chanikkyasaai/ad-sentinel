@@ -1,0 +1,81 @@
+{
+  "frDoc": "2023-15634",
+  "adNumber": "2023-15-01",
+  "effectiveDate": "2023-08-29",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "PW307D"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW307D",
+        "serialNumber": "PCE-DA0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all PW307D engines are in the applicability"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW307A",
+        "serialNumber": "PCE-RU0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PW307A not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW307D",
+        "serialNumber": "PCE-DA0200",
+        "installedParts": [
+          {
+            "partNumber": "30P3182-01",
+            "serialNumber": "A004D8X2"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "applicability is model-wide; the disk P/N/S/N condition (A004D8X1, A004E9K3) only gates the removal action in (g), so this engine is in scope but needs no removal"
+    }
+  ],
+  "notes": "Applicability (c) is all PW307D engines; the HPT 2nd-stage disk P/N 30P3182-01 S/N A004D8X1/A004E9K3 condition is in (g)/(h), so not recorded as applicability P/N. 'engine cycles' = cycles."
+}

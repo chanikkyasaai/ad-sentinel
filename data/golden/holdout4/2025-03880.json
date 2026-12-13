@@ -1,0 +1,106 @@
+{
+  "frDoc": "2025-03880",
+  "adNumber": "2025-05-06",
+  "effectiveDate": "3036-04-18",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DHC-8-401",
+      "DHC-8-402"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "TCCA_AD",
+        "id": "Transport Canada AD CF-2020-51R2"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2022-01-02"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(2)(i)",
+        "initial": [
+          {
+            "amount": 14,
+            "unit": "years",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 30000,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)(ii)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-8-402",
+        "serialNumber": "4150",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; effectivity defined by Transport Canada AD CF-2020-51R2"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-8-315",
+        "serialNumber": "600",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DHC-8-315 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DHC-8-401",
+        "serialNumber": "4020",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Transport Canada AD CF-2020-51R2": "out"
+        }
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model listed but TCCA AD effectivity confirmed out"
+    }
+  ],
+  "notes": "Effective date printed as 'April 18, 3036' in both DATES and (a): evident typo (likely 2025); recorded literally. (h)(2): for para A. of Parts I-III and Parts IV-V of the TCCA AD, compliance is the LATER of (h)(2)(i) [14 years from pin entry-into-service or 30,000 total flight cycles of the pins, whichever first; encoded SINCE_NEW at part level] and (h)(2)(ii) [30 days after effective date]. Other times by reference; (h)(1) substitutes March 3, 2022."
+}

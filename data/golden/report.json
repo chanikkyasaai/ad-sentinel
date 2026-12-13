@@ -1,0 +1,2263 @@
+{
+ "ads": 62,
+ "modelsExact": 57,
+ "modelPrecision": 0.9944444444444445,
+ "modelRecall": 0.5973303670745272,
+ "refsLabelled": 19,
+ "refsFound": 16,
+ "supersedesExact": 62,
+ "complianceLabelled": 24,
+ "complianceInitialExact": 21,
+ "repeatLabelled": 4,
+ "repeatExact": 4,
+ "cases": 186,
+ "verdictCorrect": 159,
+ "unsafeMisses": 0,
+ "overCautious": 27,
+ "confusion": {
+  "APPLIES->APPLIES": 42,
+  "NOT_APPLICABLE->NOT_APPLICABLE": 79,
+  "NEEDS_REVIEW->NEEDS_REVIEW": 38,
+  "APPLIES->NEEDS_REVIEW": 19,
+  "NOT_APPLICABLE->NEEDS_REVIEW": 8
+ },
+ "perAd": [
+  {
+   "frDoc": "2022-10863",
+   "adNumber": "2022-11-10",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed, S/N within 4698004-4698146",
+     "reason": "PA-46-600TP S/N 4698100 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed in (c)",
+     "reason": "Model PA-46-500TP is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N 4698147 falls in the gap between 4698146 and 4698148; not listed",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-03796",
+   "adNumber": "2023-04-08",
+   "modelsOk": false,
+   "missingModels": [
+    "GTSIO520C",
+    "GTSIO520D",
+    "GTSIO520H",
+    "GTSIO520K",
+    "GTSIO520L",
+    "GTSIO520M",
+    "GTSIO520N",
+    "GTSIO520S",
+    "IO360A",
+    "IO360AB",
+    "IO360AF",
+    "IO360C",
+    "IO360CB",
+    "IO360D",
+    "IO360DB",
+    "IO360E",
+    "IO360ES",
+    "IO360G",
+    "IO360GB",
+    "IO360H",
+    "IO360HB",
+    "IO360J",
+    "IO360JB",
+    "IO360K",
+    "IO360KB",
+    "IO470D",
+    "IO470E",
+    "IO470G",
+    "IO470H",
+    "IO470J",
+    "IO470K",
+    "IO470L",
+    "IO470M",
+    "IO470N",
+    "IO470P",
+    "IO470R",
+    "IO470S",
+    "IO470T",
+    "IO470U",
+    "IO470V",
+    "IO470VO",
+    "IO520A",
+    "IO520B",
+    "IO520BA",
+    "IO520BB",
+    "IO520C",
+    "IO520CB",
+    "IO520D",
+    "IO520E",
+    "IO520F",
+    "IO520J",
+    "IO520K",
+    "IO520L",
+    "IO520M",
+    "IO520MB",
+    "IO550A",
+    "IO550B",
+    "IO550C",
+    "IO550D",
+    "IO550E",
+    "IO550F",
+    "IO550G",
+    "IO550L",
+    "IO550N",
+    "IO550P",
+    "IO550R",
+    "LTSIO360E",
+    "LTSIO360EB",
+    "LTSIO360KB",
+    "LTSIO360RB",
+    "LTSIO520AE",
+    "O470A",
+    "O470B",
+    "O470E",
+    "O470G",
+    "O470H",
+    "O470J",
+    "O470K",
+    "O470L",
+    "O470M",
+    "O470N",
+    "O470R",
+    "O470S",
+    "O470T",
+    "O470U",
+    "TSIO360A",
+    "TSIO360AB",
+    "TSIO360B",
+    "TSIO360BB",
+    "TSIO360C",
+    "TSIO360CB",
+    "TSIO360D",
+    "TSIO360DB",
+    "TSIO360E",
+    "TSIO360EB",
+    "TSIO360G",
+    "TSIO360GB",
+    "TSIO360H",
+    "TSIO360HB",
+    "TSIO360JB",
+    "TSIO360KB",
+    "TSIO360LB",
+    "TSIO360MB",
+    "TSIO360RB",
+    "TSIO360SB",
+    "TSIO520A",
+    "TSIO520AE",
+    "TSIO520AF",
+    "TSIO520B",
+    "TSIO520BB",
+    "TSIO520BE",
+    "TSIO520C",
+    "TSIO520CE",
+    "TSIO520D",
+    "TSIO520DB",
+    "TSIO520E",
+    "TSIO520EB",
+    "TSIO520G",
+    "TSIO520H",
+    "TSIO520J",
+    "TSIO520JB",
+    "TSIO520K",
+    "TSIO520KB",
+    "TSIO520L",
+    "TSIO520LB",
+    "TSIO520M",
+    "TSIO520NB",
+    "TSIO520P",
+    "TSIO520R",
+    "TSIO520T",
+    "TSIO520UB",
+    "TSIO520VB",
+    "TSIO520WB",
+    "TSIO550A",
+    "TSIO550B",
+    "TSIO550C",
+    "TSIO550E",
+    "TSIO550G",
+    "TSIO550K",
+    "TSIO550N",
+    "TSIOF550K",
+    "TSIOL550A",
+    "TSIOL550B",
+    "TSIOL550C"
+   ],
+   "extraModels": [],
+   "refsMissing": [
+    "Continental Mandatory Service Bulletin MSB23-01, Revision A (MSB23-01A)"
+   ],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed in (c); actions required only if installed crankshaft S/N is in MSB23-01A appendices, crankshaft not recorded",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and crankshaft confirmed in MSB23-01A appendix effectivity",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "Continental IO-346-A not listed in (c)",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-04631",
+   "adNumber": "2023-04-20",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Model SF50, all serial numbers affected",
+     "reason": "SF50 S/N 0200 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "SR22 is not listed; only Model SF50",
+     "reason": "Model SR22 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "S/N 0410 is outside the 0005-0409 group for (g)(1)/(g)(2)/(g)(6) but the AD applies to all S/Ns and (g)(3) ALS revision applies to all serial numbers",
+     "reason": "SF50 S/N 0410 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-05339",
+   "adNumber": "2023-05-16",
+   "modelsOk": false,
+   "missingModels": [
+    "GTSIO520C",
+    "GTSIO520D",
+    "GTSIO520H",
+    "GTSIO520K",
+    "GTSIO520L",
+    "GTSIO520M",
+    "GTSIO520N",
+    "GTSIO520S",
+    "IO360A",
+    "IO360AB",
+    "IO360AF",
+    "IO360C",
+    "IO360CB",
+    "IO360D",
+    "IO360DB",
+    "IO360E",
+    "IO360ES",
+    "IO360G",
+    "IO360GB",
+    "IO360H",
+    "IO360HB",
+    "IO360J",
+    "IO360JB",
+    "IO360K",
+    "IO360KB",
+    "IO470A",
+    "IO470C",
+    "IO470D",
+    "IO470E",
+    "IO470F",
+    "IO470G",
+    "IO470H",
+    "IO470J",
+    "IO470K",
+    "IO470L",
+    "IO470LO",
+    "IO470M",
+    "IO470N",
+    "IO470P",
+    "IO470R",
+    "IO470S",
+    "IO470T",
+    "IO470U",
+    "IO470V",
+    "IO470VO",
+    "IO520A",
+    "IO520B",
+    "IO520BA",
+    "IO520BB",
+    "IO520C",
+    "IO520CB",
+    "IO520D",
+    "IO520E",
+    "IO520F",
+    "IO520J",
+    "IO520K",
+    "IO520L",
+    "IO520M",
+    "IO520MB",
+    "IO550A",
+    "IO550B",
+    "IO550C",
+    "IO550D",
+    "IO550E",
+    "IO550F",
+    "IO550G",
+    "IO550L",
+    "IO550N",
+    "IO550P",
+    "IO550R",
+    "LTSIO360E",
+    "LTSIO360EB",
+    "LTSIO360KB",
+    "LTSIO360RB",
+    "LTSIO520AE",
+    "O470A",
+    "O470B",
+    "O470E",
+    "O470G",
+    "O470H",
+    "O470J",
+    "O470K",
+    "O470L",
+    "O470M",
+    "O470N",
+    "O470R",
+    "O470S",
+    "O470T",
+    "O470U",
+    "TSIO360A",
+    "TSIO360AB",
+    "TSIO360B",
+    "TSIO360BB",
+    "TSIO360C",
+    "TSIO360CB",
+    "TSIO360D",
+    "TSIO360DB",
+    "TSIO360E",
+    "TSIO360EB",
+    "TSIO360F",
+    "TSIO360FB",
+    "TSIO360G",
+    "TSIO360GB",
+    "TSIO360H",
+    "TSIO360HB",
+    "TSIO360JB",
+    "TSIO360KB",
+    "TSIO360LB",
+    "TSIO360MB",
+    "TSIO360RB",
+    "TSIO360SB",
+    "TSIO520A",
+    "TSIO520AE",
+    "TSIO520AF",
+    "TSIO520B",
+    "TSIO520BB",
+    "TSIO520BE",
+    "TSIO520C",
+    "TSIO520CE",
+    "TSIO520D",
+    "TSIO520DB",
+    "TSIO520E",
+    "TSIO520EB",
+    "TSIO520G",
+    "TSIO520H",
+    "TSIO520J",
+    "TSIO520JB",
+    "TSIO520K",
+    "TSIO520KB",
+    "TSIO520L",
+    "TSIO520LB",
+    "TSIO520M",
+    "TSIO520NB",
+    "TSIO520P",
+    "TSIO520R",
+    "TSIO520T",
+    "TSIO520UB",
+    "TSIO520VB",
+    "TSIO520WB",
+    "TSIO550A",
+    "TSIO550B",
+    "TSIO550C",
+    "TSIO550E",
+    "TSIO550G",
+    "TSIO550K",
+    "TSIO550N",
+    "TSIOF550K",
+    "TSIOL550A",
+    "TSIOL550B",
+    "TSIOL550C"
+   ],
+   "extraModels": [],
+   "refsMissing": [
+    "Continental Mandatory Service Bulletin MSB23-01, Revision A"
+   ],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and crankshaft confirmed in MSB23-01A appendices",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "Continental model not listed in (c)",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but action depends on crankshaft S/N in MSB23-01A appendices, not recorded",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-20445",
+   "adNumber": "2023-17-04",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "Continental engine with STC SE09356SC oil filter adapter installed",
+     "reason": "configuration \"an F&M Enterprises\" not recorded"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Continental engine but STC/adapter installation not recorded",
+     "reason": "configuration \"an F&M Enterprises\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "Lycoming engine, not a Continental model engine",
+     "reason": "configuration \"an F&M Enterprises\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-27494",
+   "adNumber": "2023-25-02",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "PA-46-350P S/N within 4636811-4636814",
+     "reason": "PA-46-350P S/N 4636812 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "PA-46-310P not listed",
+     "reason": "Model PA-46-310P is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N 4636815 is the gap between the two PA-46-350P ranges",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2024-05238",
+   "adNumber": "2024-04-51",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed in (c); no further narrowing in (c)",
+     "reason": "PT6A-67D S/N PCE-RX0001 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "P&WC model not listed",
+     "reason": "Model PT6A-60A is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "PT6E-66XT is explicitly listed (PT6E family, not PT6A)",
+     "reason": "PT6E-66XT S/N PCE-RX0001 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2024-11143",
+   "adNumber": "2024-10-04",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but affected serials defined only in Piper SB 1413",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and S/N confirmed in SB 1413 effectivity",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Piper PA-32R-301 not listed",
+     "reason": "Model PA-32R-301 is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2024-21112",
+   "adNumber": "2024-15-09",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "Model 525 with STC SA03842NY (Tamarack ATLAS winglets) recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Model 525C is not listed",
+     "reason": "Model 525C is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Listed model but STC SA03842NY installation status not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2024-25365",
+   "adNumber": "2024-21-02",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "affected P/N LW-13923 installed and engine assembled within 01/30/2009-11/17/2015",
+     "reason": "configuration \"affected part and part number (P/N)\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "parts recorded, none is an affected P/N",
+     "reason": "configuration \"affected part and part number (P/N)\" not recorded"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "LW-13865 range ends 02/14/2017 inclusive",
+     "reason": "configuration \"affected part and part number (P/N)\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2024-28552",
+   "adNumber": "2024-24-11",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "SR22 with upper power lever P/N 19181-002 installed",
+     "reason": "SR22 S/N 4001 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Cirrus SF50 not listed",
+     "reason": "Model SF50 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "parts recorded and no listed upper power lever P/N installed",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2025-02528",
+   "adNumber": "2025-02-11",
+   "modelsOk": false,
+   "missingModels": [
+    "J5A",
+    "J5A80",
+    "J5B",
+    "J5C",
+    "AE1",
+    "HE1",
+    "PA14",
+    "PA12",
+    "PA12S",
+    "J3C40",
+    "J3C50",
+    "J3C50S",
+    "J3C65",
+    "J3C65S",
+    "PA11",
+    "PA11S",
+    "J3F50",
+    "J3F50S",
+    "J3F60",
+    "J3F60S",
+    "J3F65",
+    "J3F65S",
+    "J3L",
+    "J3LS",
+    "J3L65",
+    "J3L65S",
+    "J4",
+    "J4A",
+    "J4AS",
+    "J4E",
+    "J4F",
+    "PA15",
+    "PA16",
+    "PA16S",
+    "PA17",
+    "PA18",
+    "PA18S",
+    "PA18\"105\"(SPECIAL)",
+    "PA18S\"105\"(SPECIAL)",
+    "PA18A",
+    "PA18\"125\"",
+    "PA18S\"125\"",
+    "PA18AS\"125\"",
+    "PA18\"135\"",
+    "PA18A\"135\"",
+    "PA18S\"135\"",
+    "PA18AS\"135\"",
+    "PA18\"150\"",
+    "PA18A\"150\"",
+    "PA18S\"150\"",
+    "PA18AS\"150\"",
+    "PA19",
+    "PA19S",
+    "PA20",
+    "PA20S",
+    "PA20\"115\"",
+    "PA20S\"115\"",
+    "PA20\"135\"",
+    "PA20S\"135\"",
+    "PA22",
+    "PA22108",
+    "PA22135",
+    "PA22S135",
+    "PA22150",
+    "PA22S150",
+    "PA22160",
+    "PA22S160"
+   ],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Listed model, but applicability excludes airplanes with a 4130N low-alloy steel rudder post; rudder post material not recorded",
+     "reason": "configuration \"a rudder having a rudder post made from 4130N low-alloy steel\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "PA-28-181 not in table 1",
+     "reason": "configuration \"a rudder having a rudder post made from 4130N low-alloy steel\" not recorded"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Common alternate spelling of PA-18 \"150\"; still dependent on unrecorded rudder post material",
+     "reason": "configuration \"a rudder having a rudder post made from 4130N low-alloy steel\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2025-04441",
+   "adNumber": "2025-05-13",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and confirmed in TCCA AD CF-2023-60",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed",
+     "reason": "Model PW535A is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but effectivity is 'as identified in' TCCA AD CF-2023-60, not confirmed",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2025-10320",
+   "adNumber": "2025-11-09",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "Model 560 S/N at upper boundary of 560-0001 through 560-0707",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N in gap 560-0708 to 560-0750, not listed",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "560XL S/N 560-5678 falls in gap between listed ranges",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2025-19555",
+   "adNumber": "2025-20-18",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Model TAE 125-02-125, no serial restriction",
+     "reason": "TAE 125-02-125 S/N 02-01-12345 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Only TAE 125-02-125 is listed",
+     "reason": "Model TAE 125-02-99 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Sibling TAE 125-02 variant not listed",
+     "reason": "Model TAE 125-02-114 is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2025-19900",
+   "adNumber": "2025-23-08",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed, affected hose P/N installed, STC SA03302AT recorded",
+     "reason": "configuration \"an affected part as defined in paragraph (g)(1) of this AD installed in accordance with Supplemental Type Certificate SA03302AT\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed",
+     "reason": "Model 182P is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "affected P/N installed but STC SA03302AT installation not recorded",
+     "reason": "configuration \"an affected part as defined in paragraph (g)(1) of this AD installed in accordance with Supplemental Type Certificate SA03302AT\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-02415",
+   "adNumber": "2026-03-06",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all Model 525B airplanes",
+     "reason": "525B S/N 525B-0100 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Model 525A not listed",
+     "reason": "Model 525A is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Model 525C not listed; only 525B",
+     "reason": "Model 525C is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-03609",
+   "adNumber": "2026-03-05",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "EMB-505 S/N within 50500016-50500665",
+     "reason": "EMB-505 S/N 50500300 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "EMB-500 not listed",
+     "reason": "Model EMB-500 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N 50500666 falls in the gap between listed ranges (also 50500013, 50500015 not covered)",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-04281",
+   "adNumber": "2026-04-11",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "affected P/N installed, assembled within 01/30/2009-09/09/2021",
+     "reason": "configuration \"affected part and part number (P/N)\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "parts recorded; SL11750 is a part eligible for installation, not an affected P/N",
+     "reason": "configuration \"affected part and part number (P/N)\" not recorded"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "ship date range end 09/09/2021 is inclusive",
+     "reason": "configuration \"affected part and part number (P/N)\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-09172",
+   "adNumber": "2026-08-52",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all EMB-550 airplanes",
+     "reason": "EMB-550 S/N 55000123 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "EMB-505 not listed",
+     "reason": "Model EMB-505 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all EMB-545 airplanes, no serial restriction",
+     "reason": "EMB-545 S/N 55000050 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-10270",
+   "adNumber": "2026-10-01",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Listed model and effectivity confirmed in ANAC AD 2024-07-01",
+     "reason": "ERJ 190-100 ECJ S/N 19000123 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Only ERJ 190-100 ECJ listed",
+     "reason": "Model ERJ 190-100 STD is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Listed model but affected airplanes are as identified in ANAC AD 2024-07-01; no effectivity confirmation recorded",
+     "reason": "Model matches; applicability is defined by ANAC AD 2024-07-01 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-10487",
+   "adNumber": "2026-10-08",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; original CofA issue date not recorded (manufactureDate alone does not establish it)",
+     "reason": "certificate date not recorded (manufactured 2010-03-01); confirm against before 2024-11-22"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed",
+     "reason": "Model ATR72-212A is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "manufactured after 2024-11-22, so original CofA cannot have been issued on or before that date",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-10488",
+   "adNumber": "2026-10-09",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; applicability depends on original airworthiness certificate issue date (on or before 2024-11-22), which is not a recorded field (manufacture date is only a proxy)",
+     "reason": "certificate date not recorded (manufactured 2015-03-01); confirm against before 2024-11-22"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "ATR42 models not listed",
+     "reason": "Model ATR42-500 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "manufactured after 2024-11-22, so its original airworthiness certificate cannot have been issued on or before 2024-11-22",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-10606",
+   "adNumber": "2026-10-02",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "HA-420 S/N within 42000012-42000230",
+     "reason": "HA-420 S/N 42000100 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N above 42000230",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Lower boundary of inclusive range",
+     "reason": "HA-420 S/N 42000012 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-10854",
+   "adNumber": "2026-10-18",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Listed model with effectivity confirmed in ANAC AD 2025-04-01",
+     "reason": "EMB-505 S/N 50500400 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "EMB-500 not listed",
+     "reason": "Model EMB-500 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Effectivity recorded as out of ANAC AD 2025-04-01",
+     "reason": "Operator confirmed not in effectivity of ANAC AD 2025-04-01"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-11528",
+   "adNumber": "2026-12-01",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "S/N within 2001-2476",
+     "reason": "PC-12/47E S/N 2100 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model PC-12/47 not listed",
+     "reason": "Model PC-12/47 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N just above range end 2476",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13058",
+   "adNumber": "2026-13-09",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all PW210A engines",
+     "reason": "PW210A S/N PCE-PW0123 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "PW206B not listed",
+     "reason": "Model PW206B is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all PW210S engines; no serial restriction",
+     "reason": "PW210S S/N PCE-PW9999 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13476",
+   "adNumber": "2026-13-51",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "G700 S/N at upper boundary 87049",
+     "reason": "GVIII-G700 S/N 87049 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N 87050 not in 87002-87049 and not individually listed",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "G800 S/N above 88014",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13538",
+   "adNumber": "2026-13-04",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "STC recorded but original airworthiness certificate date not a recorded field",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "STC SR00223IB installation not recorded",
+     "reason": "STC SR00223IB not recorded on the asset (absence of a record is not proof)"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "H175 (EC175B) not listed",
+     "reason": "Model H175 is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13685",
+   "adNumber": "2026-13-12",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "S/N within 49001-49129",
+     "reason": "430 S/N 49050 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Bell model 429 not listed",
+     "reason": "Model 429 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N just above range end 49129",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13979",
+   "adNumber": "2026-14-06",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model and blade P/N match, but South Asia takeoffs and blade PCSN are not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "LEAP-1B model not listed",
+     "reason": "Model LEAP-1B28 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "parts recorded; installed HPT blade P/N is not a listed P/N",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-14109",
+   "adNumber": "2026-14-10",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Model 408 S/N within -0012 through -0051",
+     "reason": "408 S/N 408-0030 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N above -0051",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Upper boundary of inclusive range",
+     "reason": "408 S/N 408-0051 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-14110",
+   "adNumber": "2026-14-09",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "CL-600-2B16 S/N 5500 is within 5301-5665 (604 variant) and any 601-3A/3R variant is all-S/N, so in scope either way",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Bombardier model not listed",
+     "reason": "Model BD-700-1A10 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "outside 604-variant ranges (ends 6192); only in scope if a 601-3A/3R variant, and variant is not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-14478",
+   "adNumber": "2026-14-03",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "listed model with Table 1 P/N 2426M08P01 installed",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "listed model but no parts data recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "parts recorded and none match Table 1 P/Ns",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-15006",
+   "adNumber": "2026-15-05",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "listed model confirmed in MTL-57-04 R1, but the Textron Special Missions wing-evaluation exclusion status is not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Textron model not listed",
+     "reason": "Model C90GTx is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "not in MTL, but (c) 'including' kit airplanes (c)(1)-(3) may add airplanes; kit 130-4030 status (effective FM-12 and on) not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-15455",
+   "adNumber": "2026-15-01",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed and STC ST04038NY recorded",
+     "reason": "A330-243 S/N 0800 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Airbus model not listed",
+     "reason": "Model A350-941 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but STC ST04038NY status not recorded",
+     "reason": "STC ST04038NY not recorded on the asset (absence of a record is not proof)"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-15467",
+   "adNumber": "2026-15-07",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "S/N at lower boundary of 2001 through 2999",
+     "reason": "PC-12/47E S/N 2001 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N 1721 neither 1720 nor in 2001-2999",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "S/N 1720 individually listed",
+     "reason": "PC-12/47E S/N 1720 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-15978",
+   "adNumber": "2026-15-17",
+   "modelsOk": false,
+   "missingModels": [
+    "CH3C"
+   ],
+   "extraModels": [
+    "USAFCH3C"
+   ],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "S-61N with listed MRS P/N installed",
+     "reason": "S-61N S/N 61800 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Sikorsky S-76C not listed",
+     "reason": "Model S-76C is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S-61NM applicable only for S/N 61454",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16047",
+   "adNumber": "2026-16-01",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed, manufactured before 2023-05-15",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Airbus Helicopters model not listed",
+     "reason": "Model AS355N is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "manufactured on (not before) May 15, 2023",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16504",
+   "adNumber": "2026-16-06",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "767-300 modified per STC ST01920SE (with or without winglets installed)",
+     "reason": "767-300 S/N 24875 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "767-200 not listed",
+     "reason": "Model 767-200 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Listed model but STC ST01920SE provisioning not recorded",
+     "reason": "STC ST01920SE not recorded on the asset (absence of a record is not proof)"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16512",
+   "adNumber": "2026-16-11",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "Listed model with gearbox S/N confirmed in ASB-2026-001R00 Appendix",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "915 iS series not listed",
+     "reason": "Model 915 iSc3 A is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "912 A2 affected only if installed on a Table 1 aircraft as part of its type certification basis; installation aircraft not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16655",
+   "adNumber": "2026-16-13",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "All PW210A engines affected",
+     "reason": "PW210A S/N PCE-DK0123 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "PW207D not listed",
+     "reason": "Model PW207D is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Bare PW210 not listed; only PW210A, PW210A1, PW210S",
+     "reason": "Model PW210 is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16657",
+   "adNumber": "2026-16-07",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and confirmed in ATR SB ATR72-55-1013 R03",
+     "reason": "Model matches; applicability is defined by ATR Service Bulletin ATR72-55-1018 — confirm effectivity"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed",
+     "reason": "Model ATR72-202 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but effectivity is 'as identified in' ATR SBs, not confirmed",
+     "reason": "Model matches; applicability is defined by ATR Service Bulletin ATR72-55-1018 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16954",
+   "adNumber": "2026-17-03",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Listed model with 3rd stage HPC blade P/N 6A8353 installed",
+     "reason": "V2527-A5 S/N V12345 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "V2500-A1 not listed",
+     "reason": "Model V2500-A1 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Recorded blade P/N 6A8688-001 is the modified (eligible) P/N, not 6A8688; recorded parts do not match",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-17552",
+   "adNumber": "2026-17-01",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; narrowed by EASA AD 2025-0193 and ESG status",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "A320-251N not listed",
+     "reason": "Model A320-251N is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "in EASA AD effectivity but ESG-in-ALS condition not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-17584",
+   "adNumber": "2026-17-10",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [
+    "Lycoming Mandatory Service Bulletin No. 667A (Table 2 or Table 3)"
+   ],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and P/N LW-13445 installed, but engine S/N must be in MSB 667A Table 2/3 and 8130-3 date checked",
+     "reason": "P/N LW-13445 installed; manufacture date unknown"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Lycoming O-320-E2D not listed",
+     "reason": "Model O-320-E2D is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N confirmed in MSB 667A but parts recorded and no LW-13445 piston pin installed",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-17639",
+   "adNumber": "2026-15-12",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "PC-12/47E MSN within 2001-2999",
+     "reason": "PC-12/47E S/N 2450 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "MSN below 2001",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Upper boundary of inclusive range",
+     "reason": "PC-12/47E S/N 2999 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-18053",
+   "adNumber": "2026-18-01",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed and confirmed in EASA AD 2025-0135",
+     "reason": "ATR42-500 S/N 0800 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed",
+     "reason": "Model ATR72-212A is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but effectivity is 'as identified in' EASA AD 2025-0135",
+     "reason": "Model matches; applicability is defined by EASA AD 2025-0135 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-18601",
+   "adNumber": "2026-18-05",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; original CofA issue date not recorded",
+     "reason": "certificate date not recorded (manufactured 2012-04-01); confirm against before 2026-01-15"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Dassault model not listed",
+     "reason": "Model FALCON 900EX is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "manufactured after 2026-01-15, so original CofA cannot predate the cutoff",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-18848",
+   "adNumber": "2026-17-11",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed, applicability narrowed by EASA AD 2026-0008",
+     "reason": "Model matches; applicability is defined by EASA AD 2026-0008 — confirm effectivity"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "PC-12/47E not listed",
+     "reason": "Model PC-12/47E is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "PC-24 confirmed outside EASA AD 2026-0008 effectivity",
+     "reason": "Operator confirmed not in effectivity of EASA AD 2026-0008"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-19758",
+   "adNumber": "2026-19-02",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; delivery date before 2024-09-23 not a recorded field",
+     "reason": "delivery date not recorded (manufactured 2020-01-01); confirm against before 2024-09-23"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "EC 130 B4 not listed",
+     "reason": "Model EC 130 B4 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "manufactured after 2024-09-23, so cannot have been delivered before that date",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-19760",
+   "adNumber": "2026-19-06",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "P2006T S/N within 001-434",
+     "reason": "P2006T S/N 250 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N 440 is outside 001-434 and not 442",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "S/N 442 individually listed",
+     "reason": "P2006T S/N 442 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-19761",
+   "adNumber": "2026-19-05",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "S/N at upper boundary of 1003 to 1389, not excluded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N below range 1003-1389",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "S/N 1383 expressly excepted",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-20666",
+   "adNumber": "2026-20-12",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and seal S/N confirmed in ASB Appendix-A",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "installed seal S/N confirmed not in ASB Appendix-A",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "seal P/N matches, but whether its S/N is in Appendix-A is not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-21326",
+   "adNumber": "2026-20-16",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Listed model, but applicability requires Trent 1000-AE3/CE3/D3/G3/H3/J3/K3 engines; engine type not recorded",
+     "reason": "configuration \"Rolls Royce Deutschland Ltd & Co KG Model Trent 1000-AE3\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "777-300ER not listed",
+     "reason": "Model 777-300ER is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Fan cowl P/N 725Z2300-307 relates only to the parts installation prohibition, not applicability; engine type still unrecorded",
+     "reason": "configuration \"Rolls Royce Deutschland Ltd & Co KG Model Trent 1000-AE3\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-21333",
+   "adNumber": "2026-20-14",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed, applicability narrowed by Boeing ARB 737-55A1104 RB",
+     "reason": "Model matches; applicability is defined by Boeing Alert Requirements Bulletin 737-55A1104 RB — confirm effectivity"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "737-8 (MAX) not listed",
+     "reason": "Model 737-8 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "listed model confirmed in RB effectivity",
+     "reason": "737-900ER S/N 35001 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-21855",
+   "adNumber": "2026-21-09",
+   "modelsOk": false,
+   "missingModels": [],
+   "extraModels": [
+    "EC135P3H",
+    "EC135T3H"
+   ],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "MBB-BK 117 D-2 all S/Ns affected (serial range restriction applies only to EC135/EC635 models)",
+     "reason": "MBB-BK 117 D-2 S/N 20150 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "EC135 models affected only up to S/N 1999",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Note 1 to (c): EC135P3H is Model EC135P3; S/N 1999 is the inclusive upper limit",
+     "reason": "EC135P3H S/N 1999 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-21861",
+   "adNumber": "2026-22-02",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed and confirmed in EASA AD 2025-0208",
+     "reason": "A330-941 S/N 1900 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed",
+     "reason": "Model A330-841 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but effectivity is 'as identified in' EASA AD 2025-0208",
+     "reason": "Model matches; applicability is defined by EASA AD 2025-0208 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-22785",
+   "adNumber": "2026-22-13",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Listed model with LW-13445 piston pin manufactured within Jan 7, 2021 - Dec 15, 2025",
+     "reason": "O-320-E2D S/N L-12345-27A is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "O-360-A1A not in table 1",
+     "reason": "Model O-360-A1A is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Listed model but recorded LW-13445 pin manufactured before Jan 7, 2021",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-23873",
+   "adNumber": "2026-23-07",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; delivery date (before 2025-10-21) not a recorded field",
+     "reason": "delivery date not recorded (manufactured 2022-05-01); confirm against before 2025-10-21"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Airbus Helicopters EC175B not listed",
+     "reason": "Model EC175B is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "manufactured after 2025-10-21, so cannot have been delivered before that date",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-23963",
+   "adNumber": "2026-24-02",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed, all S/Ns",
+     "reason": "PC-6/B2-H4 S/N 900 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Pilatus model not listed",
+     "reason": "Model PC-12/47E is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "PC-6/350-H2 explicitly listed (less common variant)",
+     "reason": "PC-6/350-H2 S/N 350 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-24950",
+   "adNumber": "2026-24-10",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Listed model ('certain' engines), but exclusions depend on HPC spool/disk replacement history, not recorded",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Not an Engine Alliance GP7270/GP7272/GP7277 model",
+     "reason": "Model GE90-115B is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Free-text mod suggests exclusion (c)(2) but whether the replacement was a 'serviceable part' per (g) is not verifiable from the record",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  }
+ ]
+}

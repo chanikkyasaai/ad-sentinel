@@ -1,0 +1,36 @@
+{
+  "frDoc": "2026-24950",
+  "adNumber": "2026-24-10",
+  "effectiveDate": "2026-12-24",
+  "productType": "engine",
+  "applicability": {
+    "models": ["GP7270", "GP7272", "GP7277"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "does not apply if the HPC rotor assembly has a stages 2-5 HPC spool installed that was replaced with a new or used serviceable part since entry into service",
+      "does not apply if the HPC rotor assembly has a stage 6 HPC disk installed that was replaced with a new or used serviceable part since entry into service"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [{ "amount": 7000, "unit": "cycles", "basis": "SINCE_NEW" }],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "GP7270", "serialNumber": "ZM0123", "installedParts": [], "modifications": [] }, "expected": "NEEDS_REVIEW", "why": "Listed model ('certain' engines), but exclusions depend on HPC spool/disk replacement history, not recorded" },
+    { "asset": { "kind": "engine", "model": "GE90-115B", "serialNumber": "906123", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Not an Engine Alliance GP7270/GP7272/GP7277 model" },
+    { "asset": { "kind": "engine", "model": "GP7277", "serialNumber": "ZM0456", "installedParts": [], "modifications": ["stages 2-5 HPC spool replaced since entry into service"] }, "expected": "NEEDS_REVIEW", "why": "Free-text mod suggests exclusion (c)(2) but whether the replacement was a 'serviceable part' per (g) is not verifiable from the record" }
+  ],
+  "notes": "(c)(1) says 'certain' GP7270/GP7272/GP7277 engines; the only narrowing given is the exclusions in (c)(2)/(c)(3). (h)(1): before HPC rotor assembly reaches 7,000 CSN (rotor assembly cycles, not engine) or before further flight after any maintenance involving HPC module removal after effective date, whichever first; the second term is event-based so beforeFurtherFlight left false and only the 7,000 CSN term encoded. One-time; no repeat. (h)(2)-(h)(5) conditional before-further-flight corrective actions."
+}

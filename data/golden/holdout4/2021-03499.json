@@ -1,0 +1,87 @@
+{
+  "frDoc": "2021-03499",
+  "adNumber": "2021-04-07",
+  "effectiveDate": "2021-03-30",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PA-46-350P",
+      "PA-46R-350T",
+      "PA-46-500TP"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "(c)(1) PA-46-350P S/Ns 4622041, 4636041, 4636142, 4636143, 4636313, 4636341, 4636379",
+      "(c)(2) PA-46-500TP S/Ns 4697141, 4697161, 4697086, 4697020",
+      "(c)(3) PA-46-350P, PA-46R-350T, PA-46-500TP all S/Ns if the left wing has been replaced with a serviceable (more than zero hours TIS) wing"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-46-350P",
+        "serialNumber": "4636313",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N explicitly listed in (c)(1)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-46-310P",
+        "serialNumber": "46-8408001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PA-46-310P not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PA-46R-350T",
+        "serialNumber": "4692001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "PA-46R-350T affected only if left wing replaced with serviceable wing; wing history not recorded"
+    }
+  ],
+  "notes": "serials.all=true because (c)(3) covers all S/Ns of all three models conditioned on left-wing replacement; explicit S/N lists for (c)(1)/(c)(2) are in otherConditions. (g)(1) kit installation 'before further flight' is conditional on the inspection finding (if required), so beforeFurtherFlight left false. (g)(2) wing installation prohibition has no time interval."
+}

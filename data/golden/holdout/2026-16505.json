@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-16505",
+  "adNumber": "2026-16-03",
+  "effectiveDate": "2026-09-17",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["AS355E","AS355F","AS355F1","AS355F2","AS355N"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "AS355F1", "serialNumber": "5240", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "AS355F1 listed; all serials" },
+    { "asset": { "kind": "aircraft", "model": "AS350B3", "serialNumber": "7801", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "single-engine AS350 not listed" },
+    { "asset": { "kind": "aircraft", "model": "AS355NP", "serialNumber": "5801", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "AS355NP is a distinct model not named in (c) (only AS355N)" }
+  ],
+  "notes": "Compliance entirely by reference to EASA AD 2025-0052 (flight hours read as hours TIS). Special flight permits not allowed."
+}

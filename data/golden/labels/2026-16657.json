@@ -1,0 +1,84 @@
+{
+  "frDoc": "2026-16657",
+  "adNumber": "2026-16-07",
+  "effectiveDate": "2026-09-18",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "ATR42-500",
+      "ATR72-212A"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "ATR Service Bulletin ATR42-55-0020, Revision 03"
+      },
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "ATR Service Bulletin ATR72-55-1013, Revision 03"
+      },
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "ATR Service Bulletin ATR42-55-0025"
+      },
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "ATR Service Bulletin ATR72-55-1018"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2023-21-10"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR72-212A",
+        "serialNumber": "1200",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "ATR Service Bulletin ATR72-55-1013, Revision 03": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and confirmed in ATR SB ATR72-55-1013 R03"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR72-202",
+        "serialNumber": "0400",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR42-500",
+        "serialNumber": "0700",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed but effectivity is 'as identified in' ATR SBs, not confirmed"
+    }
+  ],
+  "notes": "Applicability: airplanes identified in any of four ATR SBs (ATR42-55-0020 R03, ATR72-55-1013 R03, ATR42-55-0025, ATR72-55-1018), 'as applicable'. All compliance per EASA AD 2025-0110; references to 06 July 2023 replaced by January 5, 2024."
+}

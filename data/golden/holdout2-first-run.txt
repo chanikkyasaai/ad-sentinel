@@ -1,0 +1,33 @@
+ADs: 24
+Model set exact: 24/24 (100.0%)  precision 100.0% recall 100.0%
+By-reference sources found: 6/6 (100.0%)
+Supersedure exact: 24/24 (100.0%)
+Compliance initial terms exact: 8/11 (72.7%)
+Verdicts: 67/72 (93.1%)  unsafe misses: 3  over-cautious (review): 2
+Confusion: {
+  'APPLIES->APPLIES': 24,
+  'NOT_APPLICABLE->NOT_APPLICABLE': 35,
+  'NEEDS_REVIEW->NEEDS_REVIEW': 8,
+  'NEEDS_REVIEW->APPLIES': 1,
+  'APPLIES->NOT_APPLICABLE': 2,
+  'APPLIES->NEEDS_REVIEW': 2
+}
+
+# 2024-28178 2024-23-01
+   NEEDS_REVIEW -> APPLIES | label: R44 at inclusive serial limit 2480 with listed P/N installed, but whether bracket is riveted (vs screwed, Note | engine: R44 S/N 2480 is in scope
+
+# 2025-02188 2025-01-04 COMPLIANCE
+
+# 2026-00162 2025-26-02 COMPLIANCE
+
+# 2026-15369 2026-15-03
+   APPLIES -> NOT_APPLICABLE | label: All Arriel 2E engines | engine: AD covers helicopters, not engines
+   APPLIES -> NOT_APPLICABLE | label: EASA AD 2025-0079 only defines actions/times, not applicability; (c) covers all Arriel 2E engines | engine: AD covers helicopters, not engines
+
+# 2026-17615 2026-17-51
+   APPLIES -> NEEDS_REVIEW | label: Model 222 listed and TC Emergency AD CF-2026-39 effectivity confirmed in | engine: Model matches; applicability is defined by Transport Canada AD CF-2026-39 — confirm effectivity
+
+# 2026-20680 2026-20-10
+   APPLIES -> NEEDS_REVIEW | label: 787-9 listed and RB effectivity confirmed | engine: Model matches; applicability is defined by Boeing Alert Requirements Bulletin B787-81205-SB270055-00 RB, Issue
+
+# 2026-20722 2026-21-02 COMPLIANCE

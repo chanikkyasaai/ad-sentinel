@@ -1,0 +1,151 @@
+{
+  "frDoc": "2026-12048",
+  "adNumber": "2026-09-15",
+  "effectiveDate": "2026-07-21",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "AS350B",
+      "AS350BA",
+      "AS350B1",
+      "AS350B2",
+      "AS350B3",
+      "AS350D",
+      "AS355E",
+      "AS355F",
+      "AS355F1",
+      "AS355F2",
+      "AS355N",
+      "AS355NP"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2023-01-04"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(iii)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 10,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AS350B3",
+        "serialNumber": "7801",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All AS350B3 helicopters"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EC130B4",
+        "serialNumber": "4500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "EC130B4 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AS350B3",
+        "serialNumber": "8002",
+        "installedParts": [
+          {
+            "partNumber": "350A33-2030-01",
+            "serialNumber": "X9",
+            "manufactureDate": "2020-01-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Applicability is all AS350B3 (incl. AS350B3e per Note 1); TRH P/Ns only condition actions in (g)(1), not (c)"
+    }
+  ],
+  "notes": "Replaces AD 2023-01-04. (g)(1) 50 h TIS applies only to helicopters with TRH pitch change unit P/N 350A33-2030-00/-2167-00/-2167-01; if nut missing/loose, before further flight do (g)(1)(i)-(iv); (i)-(iii) corrective replacement before further flight on findings. (g)(2) is within 10 h TIS after initial marking (encoded LAST_DONE); (h) requires (g)(2) again after installing a part. Note 1: AS350B3e is Model AS350B3."
+}

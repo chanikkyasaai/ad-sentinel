@@ -1,0 +1,74 @@
+{
+  "frDoc": "2023-08624",
+  "adNumber": "2023-06-14",
+  "effectiveDate": "2023-05-30",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "PW308A",
+      "PW308C"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "PCE-CE0001",
+          "to": "PCE-CE0180"
+        },
+        {
+          "from": "PCE-CF0001",
+          "to": "PCE-CF0967"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "PW308A with build specification BS935 or BS1249, S/N PCE-CE0180 and prior",
+      "PW308C with build specification BS1047 or BS1238, S/N PCE-CF0967 and prior"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW308A",
+        "serialNumber": "PCE-CE0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "serial in range but build specification not recorded"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW308C",
+        "serialNumber": "PCE-CF0968",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "serial after PCE-CF0967"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW308A",
+        "serialNumber": "PCE-CF0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PW308A limit is PCE-CE0180 and prior; a CF-prefix serial is outside the PW308A group"
+    }
+  ],
+  "notes": "'and prior' has no stated lower bound; PCE-CE0001/PCE-CF0001 assumed. Serial range differs per model (CE prefix PW308A, CF prefix PW308C). Compliance by reference to TCCA AD CF-2022-22 (effective date replaced by this AD's). TCCA AD defines actions, not applicability."
+}

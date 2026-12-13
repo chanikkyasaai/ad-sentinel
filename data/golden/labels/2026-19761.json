@@ -1,0 +1,84 @@
+{
+  "frDoc": "2026-19761",
+  "adNumber": "2026-19-05",
+  "effectiveDate": "2026-11-02",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "Cabri G2"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "1003",
+          "to": "1389"
+        }
+      ],
+      "list": [],
+      "excluded": [
+        "1383",
+        "1388"
+      ]
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "Cabri G2",
+        "serialNumber": "1389",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N at upper boundary of 1003 to 1389, not excluded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "Cabri G2",
+        "serialNumber": "1002",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N below range 1003-1389"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "Cabri G2",
+        "serialNumber": "1383",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N 1383 expressly excepted"
+    }
+  ],
+  "notes": "RFM limitation within 30 days after effective date (owner/pilot may do). The RFM limitation text applies operationally only to helicopters not equipped with external ELT antenna; (h) optional terminating action (Guimbal SB 25-006 B) for internal ELT antenna helicopters. '1003 to 1389' read as inclusive."
+}

@@ -1,0 +1,24 @@
+{
+  "frDoc": "2023-28852",
+  "adNumber": "2023-25-06",
+  "effectiveDate": "2024-02-07",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["SAAB 2000"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"SAAB 2000","serialNumber":"2000-021","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all SAAB 2000 airplanes" },
+    { "asset": {"kind":"aircraft","model":"SAAB 340B","serialNumber":"340B-400","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "SAAB 340B not listed" },
+    { "asset": {"kind":"aircraft","model":"SAAB 2000","serialNumber":"2000-063","installedParts":[],"modifications":["SB 2000-32-001"]}, "expected": "APPLIES", "why": "applicability is all SAAB 2000; recorded mod does not create a carve-out in (c)" }
+  ],
+  "notes": "All actions and compliance times per EASA AD 2023-0135 (g), with this AD's effective date substituted. SB number in test case 3 is illustrative."
+}

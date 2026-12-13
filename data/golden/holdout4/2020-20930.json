@@ -1,0 +1,129 @@
+{
+  "frDoc": "2020-20930",
+  "adNumber": "2020-18-20",
+  "effectiveDate": "2020-10-28",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "369A",
+      "369D",
+      "369E",
+      "369FF",
+      "369H",
+      "369HE",
+      "369HM",
+      "369HS",
+      "500N",
+      "600N"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "500P2100-105",
+      "500P2100-305",
+      "500P2300-505",
+      "369D21120-505",
+      "369D21121-505",
+      "369D21123-505"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "MR blade with a 1.25 inch chord nickel abrasion strip manufactured or installed by Helicopter Technology Company (HTC), or abrasion strip manufacturer unknown",
+      "does not apply if the abrasion strip has accumulated 700 or more hours TIS"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(e)",
+        "initial": [
+          {
+            "amount": 10,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 1,
+            "unit": "days",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(e)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(e)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "369D",
+        "serialNumber": "1234D",
+        "installedParts": [
+          {
+            "partNumber": "500P2100-305"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "listed model and P/N, but abrasion strip maker and strip hours (<700) not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "369F",
+        "serialNumber": "0100F",
+        "installedParts": [
+          {
+            "partNumber": "500P2100-305"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "369F not listed (369FF is)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "500N",
+        "serialNumber": "LN001",
+        "installedParts": [
+          {
+            "partNumber": "369D21120-501"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded, none of the listed MR blade P/Ns installed"
+    }
+  ],
+  "notes": "'Within 10 hours TIS' has no explicit basis; EFFECTIVE_DATE assumed. Repeat is 'before the first flight of each day', encoded as 1 day LAST_DONE. No Affected ADs paragraph; supersedes empty. Paragraph lettering is old helicopter style ((a) applicability)."
+}

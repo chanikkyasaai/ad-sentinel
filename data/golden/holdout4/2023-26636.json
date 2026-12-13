@@ -1,0 +1,101 @@
+{
+  "frDoc": "2023-26636",
+  "adNumber": "2023-24-04",
+  "effectiveDate": "2024-01-10",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "AS907-1-1A",
+      "AS907-2-1G"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 2,
+            "unit": "years",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 800,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "AS907-1-1A",
+        "serialNumber": "P110500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all AS907-1-1A engines are listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "TFE731-60",
+        "serialNumber": "P200100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "AS907-2-1G",
+        "serialNumber": "P130400",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "applicability is model-wide; the S/N groups P130101-P130336 only select compliance tiers in (g)(2)"
+    }
+  ],
+  "notes": "(g)(1) Table 1 is tiered by engine TSN: >5,000 TSN 12 months/400 FH; 3,000-5,000 TSN 18 months/600 FH; <3,000 TSN 24 months/800 FH (all after effective date, whichever first). (g)(2) Table 2: standard flow (S/N P130101-P130240 without SB AS907-72-9063) 2 years/800 FH; high flow (P130241-P130336 or SB incorporated) 7 years/2,800 FH. Only the most restrictive tier is encoded per paragraph. Actions apply only with ECU P/N 2119576-1011 + SW AS907_1001 / ECU P/N 2119576-3001/-3002 installed."
+}

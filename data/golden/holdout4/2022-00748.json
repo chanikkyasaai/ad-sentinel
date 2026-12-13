@@ -1,0 +1,103 @@
+{
+  "frDoc": "2022-00748",
+  "adNumber": "2022-02-01",
+  "effectiveDate": "2022-02-18",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "S-92A"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "92104-15011-042",
+      "92104-15011-043"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "swashplate assembly has accumulated 1,600 or more total hours TIS"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-92A",
+        "serialNumber": "920100",
+        "installedParts": [
+          {
+            "partNumber": "92104-15011-042"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "listed P/N installed but swashplate total hours (>=1,600) not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-76D",
+        "serialNumber": "761000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S-76D not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-92A",
+        "serialNumber": "920200",
+        "installedParts": [
+          {
+            "partNumber": "92104-15011-041"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded, no listed swashplate P/N installed"
+    }
+  ],
+  "notes": "Applicability gated on part accumulated hours (1,600 total hours TIS), which asset records do not carry."
+}

@@ -1,0 +1,135 @@
+{
+  "frDoc": "2022-12883",
+  "adNumber": "2022-12-08",
+  "effectiveDate": "2022-06-29",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R22 BETA",
+      "R44",
+      "R44 II"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "4825",
+          "to": "4857"
+        },
+        {
+          "from": "2625",
+          "to": "2669"
+        },
+        {
+          "from": "30071",
+          "to": "30080"
+        },
+        {
+          "from": "14412",
+          "to": "14512"
+        },
+        {
+          "from": "14514",
+          "to": "14517"
+        },
+        {
+          "from": "14519",
+          "to": "14521"
+        }
+      ],
+      "list": [
+        "4860",
+        "4861",
+        "30061",
+        "30083",
+        "30084",
+        "14364",
+        "14525"
+      ],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 15,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 15,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 15,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 15,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "14450",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "R44 II serial inside 14412-14512"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R66",
+        "serialNumber": "0900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "R66 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "14513",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "14513 is a gap between listed R44 II ranges 14412-14512 and 14514-14517"
+    }
+  ],
+  "notes": "Serials differ per model: R22 BETA 4825-4857, 4860, 4861; R44 2625-2669, 30061, 30071-30080, 30083, 30084; R44 II 14364, 14412-14512, 14514-14517, 14519-14521, 14525. Union recorded. R44 Cadet is a Model R44. Compliance time (15 hr TIS/15 days, whichever first) stated in (g) lead-in and applies to (g)(1) (R22 BETA) and (g)(2) (R44/R44 II)."
+}

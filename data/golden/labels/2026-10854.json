@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-10854",
+  "adNumber": "2026-10-18",
+  "effectiveDate": "2026-07-06",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["EMB-505"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "ANAC_AD", "id": "ANAC AD 2025-04-01" }],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "EMB-505", "serialNumber": "50500400", "installedParts": [], "modifications": [], "effectivityConfirmations": { "ANAC AD 2025-04-01": "in" } }, "expected": "APPLIES", "why": "Listed model with effectivity confirmed in ANAC AD 2025-04-01" },
+    { "asset": { "kind": "aircraft", "model": "EMB-500", "serialNumber": "50000400", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "EMB-500 not listed" },
+    { "asset": { "kind": "aircraft", "model": "EMB-505", "serialNumber": "50500401", "installedParts": [], "modifications": [], "effectivityConfirmations": { "ANAC AD 2025-04-01": "out" } }, "expected": "NOT_APPLICABLE", "why": "Effectivity recorded as out of ANAC AD 2025-04-01" }
+  ],
+  "notes": "Affected EMB-505 airplanes are as identified in ANAC AD 2025-04-01 (Groups 1 and 2); FAA text has no serial restriction itself. Compliance by reference to ANAC AD."
+}

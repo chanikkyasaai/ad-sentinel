@@ -1,0 +1,88 @@
+{
+  "frDoc": "2021-26964",
+  "adNumber": "2021-24-16",
+  "effectiveDate": "2022-01-18",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "TB 20",
+      "TB 21"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 16000,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 200,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          {
+            "amount": 3200,
+            "unit": "cycles",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TB 20",
+        "serialNumber": "2150",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "TB 20 all serial numbers"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TB 10",
+        "serialNumber": "1900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "TB 10 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TB 200",
+        "serialNumber": "2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "TB 200 is a different model; only TB 20 and TB 21 listed"
+    }
+  ],
+  "notes": "Times are MLG landings (cycles); 16,000 landings is 'since first installation on an airplane' (recorded SINCE_NEW). If landings unknown, airframe hours x 3.6. Corrective actions before further flight are within (g)(1), conditional on findings. EASA AD 2019-0274 is related information only (not byReference). Heading says 'Daher Aeropsace' (typo in FR)."
+}

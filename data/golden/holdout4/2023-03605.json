@@ -1,0 +1,73 @@
+{
+  "frDoc": "2023-03605",
+  "adNumber": "2023-03-12",
+  "effectiveDate": "2023-03-31",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "JT15D-1",
+      "JT15D-1A",
+      "JT15D-1B"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "TCCA_AD",
+        "id": "Transport Canada AD CF-2022-27"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2004-04-09"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "JT15D-1A",
+        "serialNumber": "72001",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Transport Canada AD CF-2022-27": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "Listed model and effectivity confirmed in TCCA AD CF-2022-27"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "JT15D-5",
+        "serialNumber": "108001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "JT15D-5 not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "JT15D-1B",
+        "serialNumber": "72500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Listed model but applicability narrowed to engines identified in TCCA AD CF-2022-27; no confirmation recorded"
+    }
+  ],
+  "notes": "Applicability and all compliance times are by reference to Transport Canada AD CF-2022-27 (no times stated in FAA text, so no requirements listed). serials.all=true only in the sense that the FAA text states no serial restriction; the TCCA AD may narrow it. (h) removes reporting requirement."
+}

@@ -1,0 +1,526 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 238 (Monday, December 14, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 238 (Monday, December 14, 2026)]
+[Rules and Regulations]
+[Pages 82151-82155]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-25320]
+
+
+=======================================================================
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-15299; Project Identifier MCAI-2026-01185-T; 
+Amendment 39-23542; AD 2026-25-07]
+RIN 2120-AA64
+
+
+Airworthiness Directives; Airbus SAS Airplanes
+
+AGENCY: Federal Aviation Administration (FAA), DOT.
+
+ACTION: Final rule; request for comments.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The FAA is superseding Airworthiness Directive (AD) 2026-18-
+
+[[Page 82152]]
+
+03, which applied to certain Airbus SAS Model A318-112; Model A319-115, 
+-132, and -133; Model A320-214, -216, -232, -233, -251N, and -271N; and 
+Model A321-211, -213, -231, -271N, -251NX, -253NX, and -271NX 
+airplanes. AD 2026-18-03 required repetitive detailed visual 
+inspections (DVIs) of the affected parts and applicable corrective 
+actions, and provided a one-time special detailed inspection (SDI) as 
+an optional terminating action for the repetitive inspections. Since 
+the FAA issued AD 2026-18-03, the FAA has determined that the SDI must 
+be required. This AD continues to require the repetitive DVIs and 
+applicable corrective actions, and requires the SDI as terminating 
+action for the repetitive DVIs. The FAA is issuing this AD to address 
+the unsafe condition on these products.
+
+DATES: This AD is effective December 29, 2026.
+    The Director of the Federal Register approved the incorporation by 
+reference of a certain publication listed in this AD as of September 
+18, 2026 (91 FR 56575, September 3, 2026).
+    The FAA must receive comments on this AD by January 28, 2027.
+
+ADDRESSES: You may send comments, using the procedures found in 14 CFR 
+11.43 and 11.45, by any of the following methods:
+    <bullet> Federal eRulemaking Portal: Go to <a href="http://regulations.gov">regulations.gov</a>. Follow 
+the instructions for submitting comments.
+    <bullet> Fax: 202-493-2251.
+    <bullet> Mail: U.S. Department of Transportation, Docket 
+Operations, M-30, West Building Ground Floor, Room W12-140, 1200 New 
+Jersey Avenue SE, Washington, DC 20590.
+    <bullet> Hand Delivery: Deliver to Mail address above between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays.
+    AD Docket: You may examine the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-15299; or in person at Docket Operations between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays. The AD 
+docket contains this final rule, the mandatory continuing airworthiness 
+information (MCAI), any comments received, and other information. The 
+street address for Docket Operations is listed above.
+    Material Incorporated by Reference:
+    <bullet> For European Union Aviation Safety Agency (EASA) material 
+identified in this AD, contact EASA, Konrad-Adenauer-Ufer 3, 50668 
+Cologne, Germany; telephone +49 221 8999 000; email <a href="/cdn-cgi/l/email-protection#3d7c794e7d585c4e5c1358484f524d5c135848"><span class="__cf_email__" data-cfemail="fbbabf88bb9e9a889ad59e8e89948b9ad59e8e">[email&#160;protected]</span></a>. 
+You may find this material on the EASA website at ad.easa.europa.eu.
+    <bullet> You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 2200 South 216th St., Des 
+Moines, WA. For information on the availability of this material at the 
+FAA, call 206-231-3195. It is also available at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-15299.
+
+FOR FURTHER INFORMATION CONTACT: Andrew Younglove, Aviation Safety 
+Engineer, FAA, 2200 South 216th St., Des Moines, WA 98198; phone: 206-
+231-3644; email: <a href="/cdn-cgi/l/email-protection#02436c667067752c472c5b6d776c656e6d7467426463632c656d74"><span class="__cf_email__" data-cfemail="0b4a656f796e7c254e2552647e656c67647d6e4b6d6a6a256c647d">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION:
+
+Comments Invited
+
+    The FAA invites you to send any written data, views, or arguments 
+about this final rule. Send your comments using a method listed under 
+the ADDRESSES section. Include ``Docket No. FAA-2026-15299; Project 
+Identifier MCAI-2026-01185-T'' at the beginning of your comments. The 
+most helpful comments reference a specific portion of the final rule, 
+explain the reason for any recommended change, and include supporting 
+data. The FAA will consider all comments received by the closing date 
+and may amend this final rule because of those comments.
+    Except for Confidential Business Information (CBI) as described in 
+the following paragraph, and other information as described in 14 CFR 
+11.35, the FAA will post all comments received, without change, to 
+<a href="http://regulations.gov">regulations.gov</a>, including any personal information you provide. The 
+agency will also post a report summarizing each substantive verbal 
+contact received about this final rule.
+
+Confidential Business Information
+
+    CBI is commercial or financial information that is both customarily 
+and actually treated as private by its owner. Under the Freedom of 
+Information Act (FOIA) (5 U.S.C. 552), CBI is exempt from public 
+disclosure. If your comments responsive to this AD contain commercial 
+or financial information that is customarily treated as private, that 
+you actually treat as private, and that is relevant or responsive to 
+this AD, it is important that you clearly designate the submitted 
+comments as CBI. Please mark each page of your submission containing 
+CBI as ``PROPIN.'' The FAA will treat such marked submissions as 
+confidential under the FOIA, and they will not be placed in the public 
+docket of this AD. Submissions containing CBI should be sent to Andrew 
+Younglove, Aviation Safety Engineer, FAA, 2200 South 216th St., Des 
+Moines, WA 98198; phone: 206-231-3644; email: 
+<a href="/cdn-cgi/l/email-protection#2869464c5a4d5f066d0671475d464f44475e4d684e4949064f475e"><span class="__cf_email__" data-cfemail="b2f3dcd6c0d7c59cf79cebddc7dcd5deddc4d7f2d4d3d39cd5ddc4">[email&#160;protected]</span></a>. Any commentary that the FAA receives which 
+is not specifically designated as CBI will be placed in the public 
+docket for this rulemaking.
+
+Background
+
+    The FAA issued AD 2026-18-03, Amendment 39-23458 (91 FR 56575, 
+September 3, 2026) (AD 2026-18-03), for certain Airbus SAS Model A318-
+112; Model A319-115, -132, and -133; Model A320-214, -216, -232, -233, 
+-251N, and -271N; and Model A321-211, -213, -231, -271N, -251NX, -
+253NX, and -271NX airplanes. AD 2026-18-03 was prompted by an MCAI 
+originated by EASA, which is the Technical Agent for the Member States 
+of the European Union. EASA issued EASA AD 2026-0142, dated July 20, 
+2026 (EASA AD 2026-0142), to correct an unsafe condition for certain 
+Model A318-112; Model A319-115, -132, -133; Model A320-214, -216, -232, 
+-233, -251N, -271N; and Model A321-211, -213, -231, -271N, -251NX, -
+253NX, and -271NX airplanes. The MCAI states that a quality escape was 
+identified in the production assembly line on the main landing gear 
+(MLG) support rib 5 lugs. The non-conformity on the affected MLG 
+support ribs is tool mark damage in the bore of the forward and aft 
+lugs due to an improper bush removal technique used by the supplier at 
+the assembly stage. This condition, if not corrected, could lead to 
+fatigue damage of the MLG support rib 5, a safe-life principal 
+structural element (PSE), which could result in structural failure and 
+subsequent collapse of the MLG.
+    AD 2026-18-03 required repetitive DVIs of the affected parts and 
+applicable corrective actions, and provided a one-time SDI as an 
+optional terminating action for the repetitive inspections. The FAA 
+issued AD 2026-18-03 to address the unsafe condition on these products. 
+The preamble to AD 2026-18-03 explained that the planned compliance 
+time for the SDI would have allowed enough time to provide notice and 
+opportunity for prior public comment on the merits of that action. 
+Therefore, AD 2026-18-03 did not require the SDI, and was considered to 
+be interim action pending the FAA's consideration of further rulemaking 
+to mandate the SDI.
+
+Actions Since AD 2026-18-03 Was Issued
+
+    Since the FAA issued AD 2026-18-03, the FAA has re-analyzed the 
+total flight cycle, total flight hour, and utilization data for the 
+airplanes subject to this AD. The updated analysis estimated that 
+certain affected airplanes will reach the SDI compliance time in
+
+[[Page 82153]]
+
+paragraph (2) of EASA AD 2026-0142 sooner than estimated when the FAA 
+issued AD 2026-18-03. The SDI compliance times in Table 3 of EASA AD 
+2026-0142 are measured from airplane first flight and do not include a 
+grace period. Therefore, the FAA has determined that the SDI must be 
+required within the compliance time specified in paragraph (2) of EASA 
+AD 2026-0142 to address the unsafe condition.
+    The FAA is issuing this AD to address the unsafe condition on these 
+products. You may examine the MCAI in the AD docket at <a href="http://regulations.gov">regulations.gov</a> 
+under Docket No. FAA-2026-15299.
+
+Material Incorporated by Reference Under 1 CFR Part 51
+
+    This AD requires EASA AD 2026-0142, which the Director of the 
+Federal Register approved for incorporation by reference as of 
+September 18, 2026 (91 FR 56575, September 3, 2026). EASA AD 2026-0142 
+specifies procedures for repetitive DVIs of the MLG support rib 5 lugs 
+for discrepancies, a one-time SDI of the lug bore holes of each 
+affected part for discrepancies as a terminating action for the 
+repetitive inspections, and applicable corrective actions (i.e., 
+contacting the manufacturer for repair instructions and doing the 
+repair). Discrepancies include cracking, corrosion, any out of 
+tolerance dimension, signs of bush rotation or migration, presence of 
+liner bushes, ovality, nicks (e.g., any scratches, shallow dents, 
+scoring), on the forward lug, aft lug, or between the forward and aft 
+lugs, or identifying a part having a part number or serial number other 
+than the ones listed in Appendix 1 of EASA AD 2026-0142. EASA AD 2026-
+0142 also specifies reporting the SDI results (including no findings) 
+to Airbus.
+    This material is reasonably available because the interested 
+parties have access to it through their normal course of business or by 
+the means identified in the ADDRESSES section.
+
+FAA's Determination
+
+    These products have been approved by the civil aviation authority 
+of another country and are approved for operation in the United States. 
+Pursuant to the FAA's bilateral agreement with this State of Design 
+Authority, that authority has notified the FAA of the unsafe condition 
+described in the MCAI referenced above. The FAA is issuing this AD 
+after determining that the unsafe condition described previously is 
+likely to exist or develop on other products of the same type design.
+
+AD Requirements
+
+    This AD retains all requirements of AD 2026-18-03. This AD requires 
+accomplishing the actions specified in EASA AD 2026-0142 described 
+previously, except for any differences identified as exceptions in the 
+regulatory text of this AD.
+
+Explanation of Required Compliance Information
+
+    In the FAA's ongoing efforts to improve the efficiency of the AD 
+process, the FAA developed a process to use some civil aviation 
+authority (CAA) ADs as the primary source of information for compliance 
+with requirements for corresponding FAA ADs. The FAA has been 
+coordinating this process with manufacturers and CAAs. As a result, the 
+incorporation by reference of EASA AD 2026-0142 is retained, and EASA 
+AD 2026-0142 is incorporated by reference in this AD. This AD requires 
+compliance with EASA AD 2026-0142 in its entirety through that 
+incorporation, except for any differences identified as exceptions in 
+the regulatory text of this AD. Using common terms that are the same as 
+the heading of a particular section in EASA AD 2026-0142 does not mean 
+that operators need comply only with that section. For example, where 
+the AD requirement refers to ``all required actions and compliance 
+times,'' compliance with this AD requirement is not limited to the 
+section titled ``Required Action(s) and Compliance Time(s)'' in EASA AD 
+2026-0142. Material required by EASA AD 2026-0142 for compliance is 
+available at <a href="http://regulations.gov">regulations.gov</a> under Docket No. FAA-2026-15299 after the 
+FAA final rule is published.
+
+Interim Action
+
+    The FAA considers that this AD is an interim action. If final 
+action is later identified, the FAA might consider further rulemaking.
+
+Justification for Immediate Adoption and Determination of the Effective 
+Date
+
+    Section 553(b) of the Administrative Procedure Act (APA) (5 U.S.C. 
+551 et seq.) authorizes agencies to dispense with notice and comment 
+procedures for rules when the agency, for ``good cause,'' finds that 
+those procedures are ``impracticable, unnecessary, or contrary to the 
+public interest.'' Under this section, an agency, upon finding good 
+cause, may issue a final rule without providing notice and seeking 
+comment prior to issuance. Further, section 553(d) of the APA 
+authorizes agencies to make rules effective in less than thirty days, 
+upon a finding of good cause.
+    An unsafe condition exists that requires the immediate adoption of 
+this AD without providing an opportunity for public comments prior to 
+adoption. The FAA has found that the risk to the flying public 
+justifies forgoing notice and comment prior to adoption of this rule 
+because fatigue damage of the MLG support rib 5, a safe-life PSE, could 
+result in structural failure and subsequent collapse of the MLG. 
+Additionally, the compliance time in this AD is shorter than the time 
+necessary for the public to comment and for publication of the final 
+rule. Based on a re-analysis of the total flight cycle, total flight 
+hour, and utilization data for the airplanes subject to this AD, the 
+FAA has determined that the affected airplane that has accrued the most 
+total flight cycles or flight hours will reach the SDI compliance time 
+in paragraph (2) of EASA AD 2026-0142 before the time necessary for the 
+public to comment and for publication of the final rule. Accordingly, 
+notice and opportunity for prior public comment are impracticable and 
+contrary to the public interest pursuant to 5 U.S.C. 553(b).
+    In addition, the FAA finds that good cause exists pursuant to 5 
+U.S.C. 553(d) for making this amendment effective in less than 30 days, 
+for the same reasons the FAA found good cause to forgo notice and 
+comment.
+
+Regulatory Flexibility Act
+
+    The requirements of the Regulatory Flexibility Act (RFA) do not 
+apply when an agency finds good cause pursuant to 5 U.S.C. 553 to adopt 
+a rule without prior notice and comment. Because the FAA has determined 
+that it has good cause to adopt this rule without notice and comment, 
+RFA analysis is not required.
+
+Costs of Compliance
+
+    The FAA estimates that this AD affects 29 airplanes of U.S. 
+registry. The FAA estimates the following costs to comply with this AD:
+
+[[Page 82154]]
+
+
+
+                                      Estimated Costs for Required Actions
+----------------------------------------------------------------------------------------------------------------
+                                                                                                 Cost on U.S.
+             Action                   Labor cost          Parts cost       Cost per product        operators
+----------------------------------------------------------------------------------------------------------------
+Retained actions from AD 2026-18- 3 work-hours x $85  $0................  $255..............  $7,395.
+ 03.                               per hour = $255.
+New actions.....................  345 work-hours x    Up to $30,300.....  Up to $59,625.....  Up to $1,729,125.
+                                   $85 per hour =
+                                   $29,325.
+----------------------------------------------------------------------------------------------------------------
+
+    The FAA has received no definitive data on which to base the cost 
+estimates for the on-condition actions specified in this AD.
+    According to the manufacturer, some or all of the costs of this AD 
+may be covered under warranty, thereby reducing the cost impact on 
+affected operators. The FAA does not control warranty coverage for 
+affected operators. As a result, the FAA has included all known costs 
+in the cost estimate.
+
+Paperwork Reduction Act
+
+    A federal agency may not conduct or sponsor, and a person is not 
+required to respond to, nor shall a person be subject to a penalty for 
+failure to comply with a collection of information subject to the 
+requirements of the Paperwork Reduction Act unless that collection of 
+information displays a currently valid OMB Control Number. The OMB 
+Control Number for this information collection is 2120-0056. Public 
+reporting for this collection of information is estimated to take 
+approximately 1 hour per response, including the time for reviewing 
+instructions, searching existing data sources, gathering and 
+maintaining the data needed, and completing and reviewing the 
+collection of information. All responses to this collection of 
+information are mandatory. Send comments regarding this burden estimate 
+or any other aspect of this collection of information, including 
+suggestions for reducing this burden, to: Information Collection 
+Clearance Officer, Federal Aviation Administration, 10101 Hillwood 
+Parkway, Fort Worth, TX 76177-1524.
+
+Authority for This Rulemaking
+
+    Title 49 of the United States Code specifies the FAA's authority to 
+issue rules on aviation safety. Subtitle I, section 106, describes the 
+authority of the FAA Administrator. Subtitle VII: Aviation Programs, 
+describes in more detail the scope of the Agency's authority.
+    The FAA is issuing this rulemaking under the authority described in 
+Subtitle VII, Part A, Subpart III, Section 44701: General requirements. 
+Under that section, Congress charges the FAA with promoting safe flight 
+of civil aircraft in air commerce by prescribing regulations for 
+practices, methods, and procedures the Administrator finds necessary 
+for safety in air commerce. This regulation is within the scope of that 
+authority because it addresses an unsafe condition that is likely to 
+exist or develop on products identified in this rulemaking action.
+
+Regulatory Findings
+
+    This AD will not have federalism implications under Executive Order 
+13132. This AD will not have a substantial direct effect on the States, 
+on the relationship between the national government and the States, or 
+on the distribution of power and responsibilities among the various 
+levels of government.
+    For the reasons discussed above, I certify that this AD:
+    (1) Is not a ``significant regulatory action'' under Executive 
+Order 12866, and
+    (2) Will not affect intrastate aviation in Alaska.
+
+List of Subjects in 14 CFR Part 39
+
+    Air transportation, Aircraft, Aviation safety, Incorporation by 
+reference, Safety.
+
+The Amendment
+
+    Accordingly, under the authority delegated to me by the 
+Administrator, the FAA amends 14 CFR part 39 as follows:
+
+PART 39--AIRWORTHINESS DIRECTIVES
+
+0
+1. The authority citation for part 39 continues to read as follows:
+
+    Authority:  49 U.S.C. 106(g), 40113, 44701.
+
+
+Sec.  39.13   [Amended]
+
+0
+2. The FAA amends Sec.  39.13 by:
+0
+a. Removing Airworthiness Directive (AD) 2026-18-03, Amendment 39-23458 
+(91 FR 56575, September 3, 2026); and
+0
+b. Adding the following new AD:
+
+2026-25-07 Airbus SAS: Amendment 39-23542; Docket No. FAA-2026-
+15299; Project Identifier MCAI-2026-01185-T.
+
+(a) Effective Date
+
+    This airworthiness directive (AD) is effective December 29, 
+2026.
+
+(b) Affected ADs
+
+    This AD replaces AD 2026-18-03, Amendment 39-23458 (91 FR 56575, 
+September 3, 2026) (AD 2026-18-03).
+
+(c) Applicability
+
+    This AD applies to Airbus SAS airplanes specified in paragraphs 
+(c)(1) through (4), certificated in any category, as identified in 
+European Union Aviation Safety Agency (EASA) AD 2026-0142, dated 
+July 20, 2026 (EASA AD 2026-0142).
+    (1) Model A318-112 airplanes.
+    (2) Model A319-115, -132, and -133 airplanes.
+    (3) Model A320-214, -216, -232, -233, -251N, and -271N 
+airplanes.
+    (4) Model A321-211, -213, -231, -271N, -251NX, -253NX, and -
+271NX airplanes.
+
+(d) Subject
+
+    Air Transport Association (ATA) of America Code 57, Wings.
+
+(e) Unsafe Condition
+
+    This AD was prompted by a quality escape identified in the 
+production assembly line on the main landing gear (MLG) support rib 
+5 lugs, which resulted in tool mark damage in the bore of the 
+forward and aft lugs. The FAA is issuing this AD to address fatigue 
+damage of the MLG support rib 5, which could result in structural 
+failure and subsequent collapse of the MLG.
+
+(f) Compliance
+
+    Comply with this AD within the compliance times specified, 
+unless already done.
+
+(g) Requirements
+
+    Except as specified in paragraph (h) of this AD: Comply with all 
+required actions and compliance times specified in, and in 
+accordance with, EASA AD 2026-0142.
+
+(h) Exceptions to EASA AD 2026-0142
+
+    (1) Where Table 2 of EASA AD 2026-0142 refers to its effective 
+date, this AD requires using September 18, 2026 (the effective date 
+of AD 2026-18-03).
+    (2) Where paragraph (5) of EASA AD 2026-0142 refers to its 
+effective date, this AD requires using the effective date of this 
+AD.
+    (3) Where paragraph (3) of EASA AD 2026-0142 specifies 
+``discrepancies, as defined in the AOT, are detected'', this AD 
+requires replacing that text with ``any discrepancy is detected''.
+    (4) This AD does not adopt the ``Remarks'' section of EASA AD 
+2026-0142.
+
+(i) Additional AD Provisions
+
+    The following provisions also apply to this AD:
+
+[[Page 82155]]
+
+    (1) Alternative Methods of Compliance (AMOCs): The Manager, AIR-
+520, Continued Operational Safety Branch, FAA, has the authority to 
+approve AMOCs for this AD, if requested using the procedures found 
+in 14 CFR 39.19. In accordance with 14 CFR 39.19, send your request 
+to your principal inspector or responsible Flight Standards Office, 
+as appropriate. If sending information directly to the manager of 
+the Continued Operational Safety Branch, send it to the attention of 
+the person identified in paragraph (j) of this AD and email to: 
+<a href="/cdn-cgi/l/email-protection#296864666a694f4848074e465f"><span class="__cf_email__" data-cfemail="90d1dddfd3d0f6f1f1bef7ffe6">[email&#160;protected]</span></a>.
+    (2) Contacting the Manufacturer: For any requirement in this AD 
+to obtain instructions from a manufacturer, the instructions must be 
+accomplished using a method approved by the Manager, AIR-520, 
+Continued Operational Safety Branch, FAA; or EASA; or Airbus SAS's 
+EASA Design Organization Approval (DOA). If approved by the DOA, the 
+approval must include the DOA-authorized signature.
+    (3) Required for Compliance (RC): Except as required by 
+paragraph (i)(2) of this AD, if any material referenced in EASA AD 
+2026-0142 contains paragraphs that are labeled as RC, the 
+instructions in RC paragraphs, including subparagraphs under an RC 
+paragraph, must be done to comply with this AD; any paragraphs, 
+including subparagraphs under those paragraphs, that are not 
+identified as RC are recommended. The instructions in paragraphs, 
+including subparagraphs under those paragraphs, not identified as RC 
+may be deviated from using accepted methods in accordance with the 
+operator's maintenance or inspection program without obtaining 
+approval of an AMOC, provided the instructions identified as RC can 
+be done and the airplane can be put back in an airworthy condition. 
+Any substitutions or changes to instructions identified as RC 
+require approval of an AMOC.
+
+(j) Additional Information
+
+    For more information about this AD, contact Andrew Younglove, 
+Aviation Safety Engineer, FAA, 2200 South 216th St., Des Moines, WA 
+98198; phone: 206-231-3644; email: <a href="/cdn-cgi/l/email-protection#e3a28d87918694cda6cdba8c968d848f8c9586a3858282cd848c95"><span class="__cf_email__" data-cfemail="a5e4cbc1d7c0d28be08bfccad0cbc2c9cad3c0e5c3c4c48bc2cad3">[email&#160;protected]</span></a>.
+
+(k) Material Incorporated by Reference
+
+    (1) The Director of the Federal Register approved the 
+incorporation by reference (IBR) of the material listed in this 
+paragraph under 5 U.S.C. 552(a) and 1 CFR part 51.
+    (2) You must use this material as applicable to do the actions 
+required by this AD, unless this AD specifies otherwise.
+    (3) The following material was approved for IBR on September 18, 
+2026 (91 FR 56575, September 3, 2026).
+    (i) European Union Aviation Safety Agency (EASA) AD 2026-0142, 
+dated July 20, 2026.
+    (ii) [Reserved]
+    (4) For EASA material identified in this AD, contact EASA, 
+Konrad-Adenauer-Ufer 3, 50668 Cologne, Germany; telephone +49 221 
+8999 000; email <a href="/cdn-cgi/l/email-protection#83c2c7f0c3e6e2f0e2ade6f6f1ecf3e2ade6f6"><span class="__cf_email__" data-cfemail="6223261122070311034c0717100d12034c0717">[email&#160;protected]</span></a>. You may find this material on 
+the EASA website at ad.easa.europa.eu.
+    (5) You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 2200 South 216th St., 
+Des Moines, WA. For information on the availability of this material 
+at the FAA, call 206-231-3195.
+    (6) You may view this material at the National Archives and 
+Records Administration (NARA). For information on the availability 
+of this material at NARA, visit <a href="http://www.archives.gov/federal-register/cfr/ibr-locations">www.archives.gov/federal-register/cfr/ibr-locations</a> or email <a href="/cdn-cgi/l/email-protection#1177633f787f6261747265787e7f517f7063703f767e67"><span class="__cf_email__" data-cfemail="a0c6d28ec9ced3d0c5c3d4c9cfcee0cec1d2c18ec7cfd6">[email&#160;protected]</span></a>.
+
+    Issued on December 9, 2026.
+Brian Knaup,
+Acting Deputy Director, Integrated Certificate Management Division, 
+Aircraft Certification Service.
+[FR Doc. 2026-25320 Filed 12-10-26; 11:15 am]
+BILLING CODE 4910-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

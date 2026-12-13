@@ -1,0 +1,566 @@
+{
+ "ads": 18,
+ "modelsExact": 18,
+ "modelPrecision": 1,
+ "modelRecall": 1,
+ "refsLabelled": 6,
+ "refsFound": 6,
+ "supersedesExact": 18,
+ "complianceLabelled": 4,
+ "complianceInitialExact": 2,
+ "repeatLabelled": 4,
+ "repeatExact": 1,
+ "cases": 54,
+ "verdictCorrect": 51,
+ "unsafeMisses": 0,
+ "overCautious": 3,
+ "confusion": {
+  "APPLIES->APPLIES": 21,
+  "NOT_APPLICABLE->NOT_APPLICABLE": 24,
+  "NEEDS_REVIEW->NEEDS_REVIEW": 6,
+  "APPLIES->NEEDS_REVIEW": 1,
+  "NOT_APPLICABLE->NEEDS_REVIEW": 2
+ },
+ "perAd": [
+  {
+   "frDoc": "2026-10491",
+   "adNumber": "2026-10-12",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed and TCCA AD CF-2025-24 effectivity confirmed in",
+     "reason": "BD-500-1A11 S/N 55102 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "BD-100 (Challenger 300/350) not listed; only BD-500 models",
+     "reason": "Model BD-100-1A10 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "listed model but affected airplanes are 'as identified in' TCCA AD CF-2025-24; no confirmation recorded",
+     "reason": "Model matches; applicability is defined by Transport Canada AD CF-2025-24 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-11511",
+   "adNumber": "2026-12-04",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed and EASA AD 2025-0209 effectivity confirmed in",
+     "reason": "A350-941 S/N 0512 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "only A350-941 listed; A350-1041 excluded by omission",
+     "reason": "Model A350-1041 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "affected airplanes defined by EASA AD 2025-0209; no effectivity confirmation; recorded SB embodiment does not by itself settle applicability per FAA text",
+     "reason": "Model matches; applicability is defined by EASA AD 2025-0209 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13218",
+   "adNumber": "2026-13-16",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "767-300F listed in (c)(2); applies to all airplanes of listed series",
+     "reason": "767-300F S/N 33404 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "777 not listed in (c)",
+     "reason": "Model 777-200 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "767-2C explicitly listed in (c)(2)",
+     "reason": "767-2C S/N 34122 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13475",
+   "adNumber": "2026-13-07",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "787-9 in (c)(1) and confirmed within SB250253 RB effectivity",
+     "reason": "Model matches; applicability is defined by Boeing Special Attention Requirements Bulletin B787-81205-SB250253-00 RB, Issue 002 — confirm effectivity"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "787-10 governed by (c)(2) SB250254 RB, confirmed out of its effectivity",
+     "reason": "Model matches; applicability is defined by Boeing Requirements Bulletin B787-81205-SB250254-00 RB, Issue 001 — confirm effectivity"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "confirmation recorded for the wrong RB: 787-10 effectivity is defined by SB250254 RB ((c)(2)), which is not confirmed",
+     "reason": "Model matches; applicability is defined by Boeing Requirements Bulletin B787-81205-SB250254-00 RB, Issue 001 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-13983",
+   "adNumber": "2026-14-05",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "A321-271NX listed in (c)(3); all serials",
+     "reason": "A321-271NX S/N 10234 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "A320ceo model A320-214 not listed; only neo (N) models",
+     "reason": "Model A320-214 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "(c)(3) lists -253NY and -271NY only; -272NY is not named",
+     "reason": "Model A321-272NY is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16505",
+   "adNumber": "2026-16-03",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "AS355F1 listed; all serials",
+     "reason": "AS355F1 S/N 5240 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "single-engine AS350 not listed",
+     "reason": "Model AS350B3 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "AS355NP is a distinct model not named in (c) (only AS355N)",
+     "reason": "Model AS355NP is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-16507",
+   "adNumber": "2026-16-05",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed and effectivity per EASA AD 2025-0263 confirmed in",
+     "reason": "AS350B2 S/N 9104 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "only AS350B2 listed",
+     "reason": "Model AS350B3 is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "(c) limits to AS350B2 'as specified in' EASA AD 2025-0263; no effectivity confirmation recorded",
+     "reason": "Model matches; applicability is defined by EASA AD 2025-0263 — confirm effectivity"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-19171",
+   "adNumber": "2026-18-52",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed; all engines",
+     "reason": "RB211-Trent 892B-17 S/N 51234 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Trent 700 not listed; only Trent 800 variants",
+     "reason": "Model RB211-Trent 768-60 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Trent 890-17 is a Trent 800 variant but not among those named in (c)",
+     "reason": "Model RB211-Trent 890-17 is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-20098",
+   "adNumber": "2026-20-08",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "AS355N listed in (c); all helicopters of listed models",
+     "reason": "AS355N S/N 5612 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "model not listed",
+     "reason": "Model EC130B4 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "(c) covers all AS355F2 helicopters; the fan wheel/impeller P/N 704A33691014/-015 amdt C only define the affected part for actions in (h)(3), not product applicability",
+     "reason": "AS355F2 S/N 5333 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-20120",
+   "adNumber": "2026-20-04",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all 757-300 airplanes",
+     "reason": "757-300 S/N 29016 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "only 757-300 series listed",
+     "reason": "Model 757-200 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "(c)(2) says STC ST01518SE installation does not affect the AD; it only removes need for a change-in-product AMOC, not an exclusion",
+     "reason": "757-300 S/N 32811 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-21854",
+   "adNumber": "2026-21-10",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all SA 365 N helicopters",
+     "reason": "SA 365 N S/N 6012 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "AS 365 N3 not listed",
+     "reason": "Model AS 365 N3 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "SA 365 N1 is a separate type-certificated model; (c) names only SA 365 N",
+     "reason": "Listed as series SA 365 N; confirm SA 365 N1 is covered"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-21902",
+   "adNumber": "2026-21-13",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Group 2 model with listed pitch trim actuator P/N DL5040M8 installed; all serials",
+     "reason": "SA227-DC S/N DC-845B is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "installed parts recorded and none match DL5040M5/M6/M8",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Group 1 model listed but no parts data recorded; applicability requires listed actuator P/N installed",
+     "reason": "no installed-parts data to check P/N DL5040M5, DL5040M6, DL5040M8"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-22780",
+   "adNumber": "2026-22-08",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "all EC130B4 helicopters affected",
+     "reason": "EC130B4 S/N 7712 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "EC130T2 not listed; only EC130B4",
+     "reason": "Model EC130T2 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "applicability is all EC130B4 with no part/mod narrowing in (c); recorded mods/parts do not remove it from scope",
+     "reason": "EC130B4 S/N 3001 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-23633",
+   "adNumber": "2026-24-01",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed; (c) covers all airplanes of listed models",
+     "reason": "Dornier 228-212 S/N 8205 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Dornier 328 not listed",
+     "reason": "Model Dornier 328-100 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "applicability is all listed-model airplanes; pump motor P/N 1259A only gates the (g) replacement action and (h) installation prohibition still applies",
+     "reason": "Dornier 228-202 S/N 8160 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-23860",
+   "adNumber": "2026-22-14",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed in (c); all serials affected",
+     "reason": "CFM56-7B26/3 S/N 890123 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "CFM56-5B series not listed in (c)",
+     "reason": "Model CFM56-5B4/3 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "CFM56-7B18 is a 7B-series rating but is not among the models listed in (c); list starts at -7B20",
+     "reason": "Model CFM56-7B18 is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-24634",
+   "adNumber": "2026-24-09",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "(c) applies to all 777-300ER airplanes; no RB effectivity narrowing in (c)",
+     "reason": "777-300ER S/N 62701 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "787 not listed",
+     "reason": "Model 787-9 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "777F freighter is a separate model not named in (c) (only -200, -200LR, -300, -300ER)",
+     "reason": "Model 777F is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-25136",
+   "adNumber": "2026-25-06",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed in (c)(8); all serials",
+     "reason": "A340-642 S/N 0795 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "A350 not listed",
+     "reason": "Model A350-941 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "freighter variant A330-243F is not named in (c)(1); only A330-243 passenger model is",
+     "reason": "Model A330-243F is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2026-25156",
+   "adNumber": "2026-25-05",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": null,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "Bell 429 listed but affected helicopters are 'as identified in' Transport Canada AD CF-2025-64; no confirmation recorded",
+     "reason": "Model matches; applicability is defined by Transport Canada AD CF-2025-64 — confirm effectivity"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Bell 407 not listed",
+     "reason": "Model 407 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "effectivity per TCCA AD CF-2025-64 confirmed out",
+     "reason": "Operator confirmed not in effectivity of Transport Canada AD CF-2025-64"
+    }
+   ]
+  }
+ ]
+}

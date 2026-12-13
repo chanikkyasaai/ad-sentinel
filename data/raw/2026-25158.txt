@@ -1,0 +1,549 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 236 (Thursday, December 10, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 236 (Thursday, December 10, 2026)]
+[Rules and Regulations]
+[Pages 80850-80853]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-25158]
+
+
+
+[[Page 80850]]
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-7231; Project Identifier MCAI-2026-00112-R; 
+Amendment 39-23538; AD 2026-25-03]
+RIN 2120-AA64
+
+
+Airworthiness Directives; Airbus Helicopters
+
+AGENCY: Federal Aviation Administration (FAA), DOT.
+
+ACTION: Final rule.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The FAA is superseding Airworthiness Directive (AD) 2022-01-
+01, which applied to all Airbus Helicopters Model AS350B, AS350BA, 
+AS350B1, AS350B2, AS350B3, AS350D, AS355E, AS355F, AS355F1, AS355F2, 
+AS355N, AS355NP, AS 365 N2, AS 365 N3, EC130B4, EC130T2, SA 365 C1, SA 
+365 C2, SA 365 N, and SA 365 N1 helicopters. AD 2022-01-01 required the 
+application of alignment markings on, and repetitive inspections of, 
+the main rotor (MR) pitch rod upper links and, depending on findings, 
+the accomplishment of applicable corrective actions. Since the FAA 
+issued AD 2022-01-01 the manufacturer designed a new pitch rod lever 
+axis attachment screw and issued applicable modification material as an 
+alternative option of compliance. This AD retains all the actions of AD 
+2022-01-01 and allows the modification as a terminating action to the 
+repetitive inspections and corrective actions. This AD also prohibits 
+installing certain affected pitch rod lever axis attachment screws 
+unless certain requirements are met. The FAA is issuing this AD to 
+address the unsafe condition on these products.
+
+DATES: This AD is effective January 15, 2027.
+    The Director of the Federal Register approved the incorporation by 
+reference of a certain publication listed in this AD as of January 15, 
+2027.
+
+ADDRESSES: 
+    AD Docket: You may examine the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-7231; or in person at Docket Operations between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays. The AD 
+docket contains this final rule, the mandatory continuing airworthiness 
+information (MCAI), any comments received, and other information. The 
+address for Docket Operations is U.S. Department of Transportation, 
+Docket Operations, M-30, West Building Ground Floor, Room W12-140, 1200 
+New Jersey Avenue SE, Washington, DC 20590.
+    Material Incorporated by Reference:
+    <bullet> For European Union Aviation Safety Agency (EASA) material 
+identified in this AD, contact EASA, Konrad-Adenauer-Ufer 3, 50668 
+Cologne, Germany; phone: +49 221 8999 000; email: <a href="/cdn-cgi/l/email-protection#bbfaffc8fbdedac8da95decec9d4cbda95dece"><span class="__cf_email__" data-cfemail="4100053201242032206f2434332e31206f2434">[email&#160;protected]</span></a>; 
+website: easa.europa.eu. You may find the EASA material on the EASA 
+website at ad.easa.europa.eu.
+    <bullet> You may view this material at the Airworthiness Products 
+Section, Operational Safety Branch, 10101 Hillwood Parkway, Fort Worth, 
+TX 76177. For information on the availability of this material at the 
+FAA, call (817) 222-5110. It is also available at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-7231.
+
+FOR FURTHER INFORMATION CONTACT: Olivia Rasmussen, Aviation Safety 
+Engineer, FAA, 1600 Stewart Avenue, Suite 410, Westbury, NY 11590; 
+phone: (847) 294-7117; email: <a href="/cdn-cgi/l/email-protection#1c7370756a757d3279326e7d6f71696f6f79725c7a7d7d327b736a"><span class="__cf_email__" data-cfemail="77181b1e011e165912590516041a02040412193711161659101801">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION:
+
+Background
+
+    The FAA issued a notice of proposed rulemaking (NPRM) to amend 14 
+CFR part 39 to supersede AD 2022-01-01, Amendment 39-21889 (87 FR 4800, 
+January 31, 2022) (AD 2022-01-01). AD 2022-01-01 applied to all Airbus 
+Helicopters Model AS350B, AS350BA, AS350B1, AS350B2, AS350B3, AS350D, 
+AS355E, AS355F, AS355F1, AS355F2, AS355N, AS355NP, AS 365 N2, AS 365 
+N3, EC130B4, EC130T2, SA 365 C1, SA 365 C2, SA 365 N, and SA 365 N1, 
+helicopters. AD 2022-01-01 required the application of alignment 
+markings on, and repetitive inspections of, the MR pitch rod upper 
+links and, depending on findings, the accomplishment of applicable 
+corrective actions. The FAA issued AD 2022-01-01 to address loss of 
+tightening torque of the screws connecting the MR pitch rods to the 
+horns of the upper links, which if not addressed, could result in loss 
+of one or more MR pitch rod upper links and result in loss of control 
+of the helicopter.
+    The NPRM was published in the Federal Register on July 29, 2026 (91 
+FR 47794). The NPRM was prompted by an MCAI originated by EASA, which 
+is the Technical Agent for the Member States of the European Union. 
+EASA issued EASA AD 2023-0064, dated March 20, 2023 (EASA AD 2023-0064) 
+(also referred to as the MCAI). The MCAI states the manufacturer 
+designed a new pitch rod lever axis attachment screw and has issued 
+applicable modification instructions, for in-service embodiment. The 
+MCAI further states that this modification is optional and constitutes 
+a terminating action for the corrective actions and the repetitive 
+marking inspections.
+    In the NPRM, the FAA proposed to continue to require all the 
+actions of AD 2022-01-01 and would allow the modification as a 
+terminating action to the repetitive inspections and corrective 
+actions. In the NPRM, the FAA also proposed to prohibit installing 
+certain affected pitch rod lever axis attachment screws unless certain 
+requirements are met.
+    You may examine the MCAI in the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-7231.
+
+Discussion of Final Airworthiness Directive
+
+Comments
+
+    The FAA received comments from three commenters. The commenters 
+were two anonymous commenters and the Native Claim Firm. One anonymous 
+commenter supports the NPRM without change. The following presents the 
+comments received on the NPRM and the FAA's response to each comment.
+
+Request for Clarification and Revision to the Pilot Inspection
+
+    The first anonymous commenter requested that the FAA clarify and 
+revise the allowance for the pilot to perform the visual inspection of 
+the alignment markings. This anonymous commenter stated the MR pitch 
+rod upper link is a single-point-of-failure flight control component, 
+and slight line misalignments, subtle paint cracking, or secondary 
+hardware distress would require a certified mechanic to detect. This 
+anonymous commenter requested the FAA revise paragraph (h)(3) of the 
+proposed AD to include formal AD compliance sign-offs and recurring 
+inspection tracking to remain restricted to certified maintenance 
+personnel.
+    The Native Claim Firm supports this AD and requested that the FAA 
+clarify the scope of the pilot-inspection provision. The Native Claim 
+Firm stated the MR pitch rod upper link inspection in this proposed AD 
+is a recurring item tied to the flight control system, which 14 CFR 
+part 135 provisions treat carefully. The Native Claim Firm further 
+stated that 14 CFR 43.3(h) allows the Administrator to approve pilot-
+performed preventive maintenance for rotorcraft operating under 14 CFR 
+part 135, but only for operations in a remote area, and for certain 
+cases, and with specific approval. The Native Claim Firm requested the 
+FAA clarify which operating rules the owner/operator (pilot) holding at 
+least a private pilot
+
+[[Page 80851]]
+
+certificate may inspect under. The Native Claim Firm requested that the 
+FAA revise the NPRM to include clarification on whether the pilot-
+inspection allowance is intended to apply only to aircraft operating 
+under 14 CFR part 91 or whether the FAA intends to extend to aircraft 
+operating under 14 CFR part 121 and 135 as well. The Native Claim Firm 
+also requested that the FAA revise the NPRM to include clarification on 
+whether 14 CFR part 135 or part 121 certificate holders should instead 
+have this inspection performed by appropriately certified maintenance 
+personnel under their existing program, especially in remote area 
+operations.
+    The FAA partially agrees. The FAA disagrees with only allowing AD 
+compliance sign-offs and performing the visual check to be restricted 
+to certified maintenance personnel. FAA policy allows AD compliance 
+sign-offs to be completed by private pilots when deemed appropriate.
+    The FAA acknowledges that the operational specifications (op 
+specs), which could include maintenance programs, of aircraft operating 
+under 14 CFR part 121 and part 135 may or may not allow pilots to 
+perform these checks. However, the FAA disagrees with revising this AD 
+to add clarifying language to explain whether the pilot-check allowance 
+is intended to apply only to aircraft operating under 14 CFR part 91 or 
+whether the FAA intends it to extend to aircraft operating under 14 CFR 
+part 121 or part 135. The FAA did not change the AD in response to this 
+comment.
+
+Request To Revise the Special Flight Permits
+
+    The first anonymous commenter requested that the FAA revise 
+paragraph (j) of the proposed AD to permit conditional special flight 
+permits. This anonymous commenter stated that helicopters operating in 
+offshore, utility, or remote emergency medical service environments 
+that discover a minor visual misalignment during pre-flight cannot 
+legally be operated to a maintenance facility. The anonymous commenter 
+also stated completely barring special flight permits forces operators 
+to attempt complex pitch rod horn disassembly or torque verification in 
+field environments where they lack proper tooling, cleanroom 
+conditions, or shelter from the elements, which increases maintenance-
+induced error. The first anonymous commenter also stated they did not 
+understand why the FAA would prohibit all special flight permits, which 
+could strand aircraft while allowing the permanent hardware redesign as 
+an optional action instead of making it a required action. The 
+commenter followed up and stated that continuing a known hardware flaw 
+through repetitive visual checks while blocking safe transit to repair 
+facilities lacks a rational connection between the facts found and the 
+choice made.
+    The FAA agrees and has revised this final rule by removing 
+paragraph (j). Special flight permits can be approved on a case-by-case 
+basis to ensure the aircraft is safe for flight, and the FAA agrees to 
+allow these requests. The FAA has redesignated subsequent paragraphs of 
+this AD accordingly. By removing this paragraph, special flight permits 
+are now allowed.
+
+Request To Require Reporting
+
+    The first anonymous commenter requested that the FAA revise the 
+NPRM by requiring reporting and returning of parts as required in the 
+MCAI. This anonymous commenter stated by severing these feedback 
+mechanisms without substituting domestic data collection, the FAA 
+deprives the record of the empirical baseline necessary to evaluate the 
+safety efficacy of repetitive visual inspections across affected U.S. 
+aircraft.
+    The FAA disagrees. The FAA acknowledges that reporting and 
+returning of parts are specified in the material referenced within the 
+MCAI, rather than the MCAI itself. Also, while owner/operators have the 
+option to report this information, the FAA AD does not mandate such 
+reporting. The decision not to require reporting is based on the 
+assessment that it does not significantly contribute to safety 
+oversight or the evaluation process. In addition, the FAA determined 
+that the absence of a reporting requirement from the FAA does not 
+compromise the empirical baseline needed to assess the safety efficacy 
+of repetitive visual inspections across affected U.S. aircraft. This is 
+because the FAA relies on other robust data collection and monitoring 
+mechanisms to ensure safety standards are maintained.
+
+Additional Changes
+
+    After further analysis and due to the comments received, the FAA is 
+revising paragraph (h)(3) of this AD to delete the word ``inspection'' 
+and add the word ``check'' in its place. This wording is in accordance 
+with standard FAA AD policy.
+
+Conclusion
+
+    These products have been approved by the civil aviation authority 
+of another country and are approved for operation in the United States. 
+Pursuant to the FAA's bilateral agreement with this State of Design 
+Authority, that authority has notified the FAA of the unsafe condition 
+described in the MCAI referenced above. The FAA reviewed the relevant 
+data, considered any comments received, and determined that air safety 
+requires adopting this AD as proposed. Accordingly, the FAA is issuing 
+this AD to address the unsafe condition on these products. Except for 
+minor editorial changes, and any other changes described previously, 
+this AD is adopted as proposed in the NPRM. None of the changes will 
+increase the economic burden on any operator.
+
+Material Incorporated by Reference Under 1 CFR Part 51
+
+    The FAA reviewed EASA AD 2023-0064, which specifies procedures for 
+the application of alignment markings on the screw, washer, nut, and 
+horn on both sides of each MR pitch rod upper link, and repetitive 
+visual inspections of the two alignment markings to determine if the 
+markings are aligned on both sides. If, during any inspection the 
+markings on one or both sides of an MR pitch rod upper link are found 
+misaligned, EASA AD 2023-0064 requires additional actions and 
+corrective actions, which include but are not limited to, measuring 
+torque, further inspections, replacing and installing new parts, and 
+applying primer and paint. EASA AD 2023-0064 also specifies that 
+accomplishing the modification in accordance with the applicable 
+modification material is an alternative to the corrective actions and 
+the modification also is a terminating action for the repetitive 
+marking inspections. Additionally, EASA AD 2023-0064 prohibits 
+installing an affected pitch rod lever axis attachment screw part 
+number (P/N) 350A31-1873-20 on any helicopter unless certain 
+requirements are met.
+    This material is reasonably available because the interested 
+parties have access to it through their normal course of business or by 
+the means identified in the ADDRESSES section.
+
+Differences Between This AD and the MCAI
+
+    The MCAI applies to Airbus Helicopters Model AS350BB and SA 365 C3 
+helicopters, whereas this AD does not because those models do not have 
+an FAA type certificate.
+    Where the MCAI specifies to repetitively inspect the two alignment 
+markings on each MR pitch rod upper link in accordance with the 
+instructions of the applicable material, for this AD, the owner/
+operator (pilot) holding at least a private pilot certificate may
+
+[[Page 80852]]
+
+check the two alignment markings on each MR pitch rod upper link and 
+must enter compliance with this AD in the helicopter maintenance 
+records in accordance with 14 CFR 43.9(a) and 91.417(a)(2)(v). The 
+record must be maintained as required by 14 CFR 91.417, 121.380, or 
+135.439. The pilot may perform this check because it only involves 
+visually checking the two markings. This action can be performed 
+equally well by a pilot or a mechanic. This action is an exception to 
+the FAA's standard maintenance regulations.
+
+Costs of Compliance
+
+    The FAA estimates that this AD affects 1,302 helicopters of U.S. 
+registry.
+    The FAA estimates the following costs to comply with this AD:
+
+                                                 Estimated Costs
+----------------------------------------------------------------------------------------------------------------
+                                                                                     Cost per      Cost on U.S.
+                Action                         Labor cost           Parts cost        product        operators
+----------------------------------------------------------------------------------------------------------------
+Check.................................  1 work-hour x $85 per                 $0             $85        $110,670
+                                         hour = $85.
+----------------------------------------------------------------------------------------------------------------
+
+    The FAA has determined that application of alignment markings would 
+take a minimal amount of time at a nominal cost.
+    The FAA estimates the following costs to do any replacements that 
+will be required based on the results of the inspection. The agency has 
+no way of determining the number of helicopters that might need these 
+replacements:
+
+                                               On-Condition Costs
+----------------------------------------------------------------------------------------------------------------
+                                                                                                     Cost per
+                    Action                                 Labor cost               Parts cost        product
+----------------------------------------------------------------------------------------------------------------
+Screw, Washer, Nut, and Split Pin Replacement.  1 work-hour x $85 per hour = $85             $40            $125
+Spherical Bearing Replacement.................  4 work-hours x $85 per hour =                500             840
+                                                 $340.
+Pitch Rod Replacement.........................  4 work-hours x $85 per hour =              3,000           3,340
+                                                 $340.
+Pitch Horn Replacement........................  16 work-hours x $85 per hour =             4,000           5,360
+                                                 $1,360.
+----------------------------------------------------------------------------------------------------------------
+
+
+                                      Estimated Costs for Optional Actions
+----------------------------------------------------------------------------------------------------------------
+               Action                         Labor cost                Parts cost           Cost per product
+----------------------------------------------------------------------------------------------------------------
+Screw modification (including        4 work-hour x $85 per hour   Up to $506............  Up to $846
+ hardware).                           = $340.
+----------------------------------------------------------------------------------------------------------------
+
+Authority for This Rulemaking
+
+    Title 49 of the United States Code specifies the FAA's authority to 
+issue rules on aviation safety. Subtitle I, section 106, describes the 
+authority of the FAA Administrator. Subtitle VII: Aviation Programs, 
+describes in more detail the scope of the Agency's authority.
+    The FAA is issuing this rulemaking under the authority described in 
+Subtitle VII, Part A, Subpart III, Section 44701: General requirements. 
+Under that section, Congress charges the FAA with promoting safe flight 
+of civil aircraft in air commerce by prescribing regulations for 
+practices, methods, and procedures the Administrator finds necessary 
+for safety in air commerce. This regulation is within the scope of that 
+authority because it addresses an unsafe condition that is likely to 
+exist or develop on products identified in this rulemaking action.
+
+Regulatory Findings
+
+    The FAA has determined that this AD will not have federalism 
+implications under Executive Order 13132. This AD will not have a 
+substantial direct effect on the States, on the relationship between 
+the national government and the States, or on the distribution of power 
+and responsibilities among the various levels of government.
+    For the reasons discussed above, I certify that this AD:
+    (1) Is not a ``significant regulatory action'' under Executive 
+Order 12866,
+    (2) Will not affect intrastate aviation in Alaska, and
+    (3) Will not have a significant economic impact, positive or 
+negative, on a substantial number of small entities under the criteria 
+of the Regulatory Flexibility Act.
+
+List of Subjects in 14 CFR Part 39
+
+    Air transportation, Aircraft, Aviation safety, Incorporation by 
+reference, Safety.
+
+The Amendment
+
+    Accordingly, under the authority delegated to me by the 
+Administrator, the FAA amends 14 CFR part 39 as follows:
+
+PART 39--AIRWORTHINESS DIRECTIVES
+
+0
+1. The authority citation for part 39 continues to read as follows:
+
+    Authority:  49 U.S.C. 106(g), 40113, 44701.
+
+
+Sec.  39.13  [Amended]
+
+0
+2. The FAA amends Sec.  39.13 by:
+0
+a. Removing Airworthiness Directive 2022-01-01, Amendment 39-21889 (87 
+FR 4800, January 31, 2022); and
+0
+b. Adding the following new airworthiness directive:
+
+2026-25-03 Airbus Helicopters: Amendment 39-23538; Docket No. FAA-
+2026-7231; Project Identifier MCAI-2026-00112-R.
+
+(a) Effective Date
+
+    This airworthiness directive (AD) is effective January 15, 2027.
+
+(b) Affected ADs
+
+    This AD replaces AD 2022-01-01, Amendment 39-21889 (87 FR 4800, 
+January 31, 2022) (AD 2022-01-01).
+
+(c) Applicability
+
+    This AD applies to all Airbus Helicopters, certificated in any 
+category, identified in paragraphs (c)(1) through (3) of this AD.
+
+[[Page 80853]]
+
+    (1) Model AS350B, AS350BA, AS350B1, AS350B2, AS350B3, AS350D, 
+EC130B4, and EC130T2 helicopters.
+    (2) Model AS355E, AS355F, AS355F1, AS355F2, AS355N, and AS355NP 
+helicopters.
+    (3) Model AS 365 N2, AS 365 N3, SA 365 C1, SA 365 C2, SA 365 N, 
+and SA 365 N1 helicopters.
+
+(d) Subject
+
+    Joint Aircraft System Component (JASC) Code 6200, Main rotor 
+drive system.
+
+(e) Unsafe Condition
+
+    This AD was prompted by a report of increased vibration during 
+flight on an Airbus Helicopters Model AS 365 helicopter. Subsequent 
+investigation found a total loss of tightening torque of one screw 
+connecting the main rotor (MR) pitch rod to the horn of its upper 
+link, which led to abnormal wear of the screw and consequently 
+increased the vibrations coming from the MR control chain to the 
+pilot's flight controls. The FAA is issuing this AD to address loss 
+of tightening torque of the screws connecting the MR pitch rods to 
+the horns of the upper links. The unsafe condition, if not 
+addressed, could result in loss of one or more MR pitch rod upper 
+links and result in loss of control of the helicopter.
+
+(f) Compliance
+
+    Comply with this AD within the compliance times specified, 
+unless already done.
+
+(g) Requirements
+
+    Except as specified in paragraphs (h) and (i) of this AD: Comply 
+with all required actions and compliance times specified in, and in 
+accordance with, European Union Aviation Safety Agency (EASA) AD 
+2023-0064, dated March 20, 2023 (EASA AD 2023-0064).
+
+(h) Exceptions to EASA AD 2023-0064
+
+    (1) Where EASA AD 2023-0064 refers to its effective date, this 
+AD requires using the effective date of this AD.
+    (2) Where EASA AD 2023-0064 refers to March 2, 2021 (the 
+effective date of EASA AD 2021-0048), this AD requires using March 
+7, 2022 (the effective date of AD 2022-01-01).
+    (3) Where paragraph (2) of EASA AD 2023-0064 specifies 
+``accomplish a visual inspection of the two alignment markings on 
+each MR pitch rod upper link in accordance with the instructions of 
+Section 3.B.2.b of the ASB,'' this AD requires replacing that text 
+with ``accomplish a visual check of the two alignment markings on 
+each MR pitch rod upper link by ensuring that the two red lines of 
+the pitch rod upper link are aligned. The owner/operator (pilot) 
+holding at least a private pilot certificate may check the two 
+alignment markings on each MR pitch rod upper link and must enter 
+compliance with paragraph (g) of this AD in the helicopter 
+maintenance records in accordance with 14 CFR 43.9(a) and 
+91.417(a)(2)(v). The record must be maintained as required by 14 CFR 
+91.417, 121.380, or 135.439''.
+    (4) Where the material referenced in EASA AD 2023-0064 specifies 
+discarding parts, this AD requires removing those parts from 
+service.
+    (5) Where the material referenced in EASA AD 2023-0064 specifies 
+returning a part to the manufacturer, this AD does not include that 
+requirement.
+    (6) For Model AS 365 helicopters: For the visual inspection of 
+the pitch horn, where the material referenced in EASA AD 2023-0064 
+specifies to do a dye penetrant inspection ``if in doubt,'' this AD 
+requires doing a fluorescent penetrant inspection.
+    (7) For Model EC130 helicopters: where the material referenced 
+in EASA AD 2023-0064 refers to ``the pitch change lever,'' for this 
+AD, that term is equivalent to ``pitch horn.''
+    (8) This AD does not adopt the ``Remarks'' section of EASA AD 
+2023-0064.
+
+(i) No Reporting Requirement
+
+    Although the material referenced in EASA AD 2023-0064 specifies 
+to submit certain information to the manufacturer, this AD does not 
+include that requirement.
+
+(j) Alternative Methods of Compliance (AMOCs)
+
+    (1) The Manager, International Validation Branch, FAA, has the 
+authority to approve AMOCs for this AD, if requested using the 
+procedures found in 14 CFR 39.19. In accordance with 14 CFR 39.19, 
+send your request to your principal inspector or local Flight 
+Standards District Office, as appropriate. If sending information 
+directly to the manager of the International Validation Branch, send 
+it to the attention of the person identified in paragraph (k) of 
+this AD and email to: <a href="/cdn-cgi/l/email-protection#084945474b486e6969266f677e"><span class="__cf_email__" data-cfemail="1f5e52505c5f797e7e31787069">[email&#160;protected]</span></a>.
+    (2) Before using any approved AMOC, notify your appropriate 
+principal inspector, or lacking a principal inspector, the manager 
+of the local flight standards district office/certificate holding 
+district office.
+
+(k) Additional Information
+
+    For more information about this AD, contact Olivia Rasmussen, 
+Aviation Safety Engineer, FAA, 1600 Stewart Avenue, Suite 410, 
+Westbury, NY 11590; phone: (847) 294-7117; email: 
+<a href="/cdn-cgi/l/email-protection#ddb2b1b4abb4bcf3b8f3afbcaeb0a8aeaeb8b39dbbbcbcf3bab2ab"><span class="__cf_email__" data-cfemail="385754514e5159165d164a594b554d4b4b5d56785e5959165f574e">[email&#160;protected]</span></a>.
+
+(l) Material Incorporated by Reference
+
+    (1) The Director of the Federal Register approved the 
+incorporation by reference of the material listed in this paragraph 
+under 5 U.S.C. 552(a) and 1 CFR part 51.
+    (2) You must use this material as applicable to do the actions 
+required by this AD, unless the AD specifies otherwise.
+    (i) European Union Aviation Safety Agency (EASA) AD 2023-0064, 
+dated March 20, 2023.
+    (ii) [Reserved]
+    (3) For EASA material identified in this AD, contact EASA, 
+Konrad-Adenauer-Ufer 3, 50668 Cologne, Germany; phone: +49 221 8999 
+000; email: <a href="/cdn-cgi/l/email-protection#8ccdc8ffcce9edffeda2e9f9fee3fceda2e9f9"><span class="__cf_email__" data-cfemail="48090c3b082d293b29662d3d3a273829662d3d">[email&#160;protected]</span></a>; website: easa.europa.eu. You may 
+find the EASA material on the EASA website at ad.easa.europa.eu.
+    (4) You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 10101 Hillwood Parkway, 
+Fort Worth, TX 76177. For information on the availability of this 
+material at the FAA, call (817) 222-5110.
+    (5) You may view this material at the National Archives and 
+Records Administration (NARA). For information on the availability 
+of this material at NARA, visit <a href="http://www.archives.gov/federal-register/cfr/ibr-locations">www.archives.gov/federal-register/cfr/ibr-locations</a> or email <a href="/cdn-cgi/l/email-protection#4127336f282f3231242235282e2f012f2033206f262e37"><span class="__cf_email__" data-cfemail="3553471b5c5b46455056415c5a5b755b5447541b525a43">[email&#160;protected]</span></a>.
+
+    Issued on December 2, 2026.
+Paul R. Bernado,
+Director, Compliance & Airworthiness Division, Aircraft Certification 
+Service.
+[FR Doc. 2026-25158 Filed 12-9-26; 8:45 am]
+BILLING CODE 4910-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

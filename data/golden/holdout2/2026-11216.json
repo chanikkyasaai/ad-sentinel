@@ -1,0 +1,71 @@
+{
+  "frDoc": "2026-11216",
+  "adNumber": "2026-11-03",
+  "effectiveDate": "2026-07-09",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "FALCON 7X"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "EASA_AD",
+        "id": "EASA AD 2025-0092"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "FALCON 7X",
+        "serialNumber": "150",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EASA AD 2025-0092": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "Model listed and EASA AD effectivity confirmed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "FALCON 900EX",
+        "serialNumber": "250",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "FALCON 900EX not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "FALCON 7X",
+        "serialNumber": "406",
+        "installedParts": [],
+        "modifications": [
+          "mod M1000"
+        ]
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "7X with M1000 (marketed as FALCON 8X) is still Model FALCON 7X, but affected airplanes defined by EASA AD 2025-0092; no confirmation"
+    }
+  ],
+  "notes": "(b) 'affects' AD 2022-18-18 (terminating action in (j) for (c) airplanes) - not superseded, so supersedes empty. FALCON 8X is a marketing designation (Note 1). AFM revision times via EASA AD."
+}

@@ -1,0 +1,64 @@
+{
+  "frDoc": "2020-24865",
+  "adNumber": "2020-22-18",
+  "effectiveDate": "2020-12-15",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "AE 2100A",
+      "AE 2100D2",
+      "AE 2100D2A",
+      "AE 2100P"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "AE 2100D2A",
+        "serialNumber": "CAE-001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all AE 2100D2A engines affected"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "250-C20B",
+        "serialNumber": "CAE-002",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "AE 2100D3",
+        "serialNumber": "CAE-003",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "AE 2100D3 appears only in SB numbers, not in (c)"
+    }
+  ],
+  "notes": "No requirement has a directly stated numeric time: (g)(1) is 'next shop visit' (event-based), (g)(2) is 'before exceeding the life limit in Table 1' which is a graphic omitted from the text. compliance.requirements left empty."
+}

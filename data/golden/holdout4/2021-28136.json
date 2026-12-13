@@ -1,0 +1,90 @@
+{
+  "frDoc": "2021-28136",
+  "adNumber": "2022-01-04",
+  "effectiveDate": "2022-02-02",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "AE 2100D3"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "23084158"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "3rd-stage compressor wheel P/N 23084158 with S/N listed in Figure 1: L343502, L343539, L343545, L343546, L343547, L343550, L343553, L343554, L343555, L343566, L343569, L343573, L343576, L343578, L343579, L343580, L343584, L343588, L343593, L343594, L343597, L343602"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 5200,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "AE 2100D3",
+        "serialNumber": "CAE-312001",
+        "installedParts": [
+          {
+            "partNumber": "23084158",
+            "serialNumber": "L343550"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Listed P/N with listed wheel S/N L343550"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "AE 2100A",
+        "serialNumber": "CAE-311001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Only AE 2100D3 listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "AE 2100D3",
+        "serialNumber": "CAE-312002",
+        "installedParts": [
+          {
+            "partNumber": "23084158",
+            "serialNumber": "L343551"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "P/N matches but wheel S/N L343551 is not in Figure 1"
+    }
+  ],
+  "notes": "Engine serials unrestricted; applicability is by wheel P/N + wheel S/N (part serials kept in otherConditions). (g) 5,200 flight cycles since new of the wheel."
+}

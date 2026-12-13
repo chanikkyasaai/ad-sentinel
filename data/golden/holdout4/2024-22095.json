@@ -1,0 +1,126 @@
+{
+  "frDoc": "2024-22095",
+  "adNumber": "2024-19-17",
+  "effectiveDate": "2024-10-11",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "204B",
+      "205A",
+      "205A-1",
+      "205B",
+      "210",
+      "212",
+      "209/AH-1G",
+      "AH-1S",
+      "HH-1K",
+      "SW205A-1",
+      "TH-1F",
+      "TH-1L",
+      "UH-1A",
+      "UH-1B",
+      "UH-1E",
+      "UH-1F",
+      "UH-1H",
+      "UH-1L",
+      "UH-1P"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "AA-204-310-101-101",
+      "AA-204-310-101-101C",
+      "AA-204-310-101-103",
+      "AA-204-310-101-103C"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "TT straps with listed P/N installed in accordance with STC SR03408CH",
+      "restricted category models (c)(2): any type certificate holder ('include, but are not limited to')"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "212",
+        "serialNumber": "30900",
+        "installedParts": [
+          {
+            "partNumber": "AA-204-310-101-101C"
+          }
+        ],
+        "modifications": [
+          "STC SR03408CH"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "listed model, listed TT strap P/N, STC SR03408CH recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "412",
+        "serialNumber": "33100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model 412 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "UH-1H",
+        "serialNumber": "66-1234",
+        "installedParts": [
+          {
+            "partNumber": "204-310-101-105"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded, no listed AA- TT strap P/N installed"
+    }
+  ],
+  "notes": "(g)(1)(i) applies to straps with >=350 h since first installation as of effective date; (g)(1)(ii) to straps <350 h: before 400 total h since first installation (part-level, encoded SINCE_NEW). Note 1/2: SW204/SW204HP designations are UH-1B, SW205 is UH-1H (not separately listed). '209/AH-1G' kept as written."
+}

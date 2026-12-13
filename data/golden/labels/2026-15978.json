@@ -1,0 +1,148 @@
+{
+  "frDoc": "2026-15978",
+  "adNumber": "2026-15-17",
+  "effectiveDate": "2026-09-10",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "CH-3E",
+      "S-61A",
+      "S-61D",
+      "S-61E",
+      "S-61V",
+      "S-61L",
+      "S-61N",
+      "S-61NM",
+      "S-61R",
+      "SH-3A",
+      "SH-3H",
+      "CH-3C",
+      "HH-3C",
+      "HH-3E"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "S6135-20640-001",
+      "S6135-20640-002",
+      "S6137-23040-001"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "main rotor shaft (MRS) P/N S6135-20640-001, S6135-20640-002, or S6137-23040-001 installed",
+      "Model S-61NM limited to S/N 61454"
+    ]
+  },
+  "supersedes": [
+    "2015-20-12"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(4)(i)",
+        "initial": [
+          {
+            "amount": 30000,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 1500,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(4)(ii)",
+        "initial": [
+          {
+            "amount": 30000,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 5000,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(5)",
+        "initial": [
+          {
+            "amount": 5,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-61N",
+        "serialNumber": "61800",
+        "installedParts": [
+          {
+            "partNumber": "S6135-20640-002"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S-61N with listed MRS P/N installed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-76C",
+        "serialNumber": "760500",
+        "installedParts": [
+          {
+            "partNumber": "S6135-20640-002"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Sikorsky S-76C not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-61NM",
+        "serialNumber": "61455",
+        "installedParts": [
+          {
+            "partNumber": "S6135-20640-001"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S-61NM applicable only for S/N 61454"
+    }
+  ],
+  "notes": "Serial rules differ by group: all serials for every listed model except S-61NM, which is limited to S/N 61454; serials.all=true kept for the union, restriction in otherConditions. (c)(7) says 'Model USAF CH-3C, CH-3E, HH-3C, and HH-3E' - recorded without 'USAF' prefix; CH-3E appears in both (c)(1) and (c)(7). Models in (c)(1),(4)-(7) are listed without a single TC holder ('include but are not limited to'). Retirement lives are MRS part lives (lift cycles mapped to cycles; SINCE_NEW = part life). (g)(1),(2),(3),(6) carry over times measured from November 24, 2015 (AD 2015-20-12 effective date), not this AD's effective date, so not encoded. Non-REL MRS life revised to 7,300 hours TIS with record update within 5 days after effective date ((g)(4)(iii))."
+}

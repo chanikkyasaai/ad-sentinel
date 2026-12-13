@@ -1,0 +1,64 @@
+{
+  "frDoc": "2025-18497",
+  "adNumber": "2025-19-10",
+  "effectiveDate": "2025-10-09",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "AW189"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AW189",
+        "serialNumber": "49010",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "all AW189 helicopters affected"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AW169",
+        "serialNumber": "69010",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "AW169 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AW189",
+        "serialNumber": "49200",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EASA AD 2025-0147": "out"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "FAA applicability is all AW189; EASA AD is referenced for actions/compliance only, not applicability"
+    }
+  ],
+  "notes": "Compliance by reference to EASA AD 2025-0147; no FAA-stated compliance times. Applicability not by reference (all AW189)."
+}

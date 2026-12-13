@@ -1,0 +1,27 @@
+{
+  "frDoc": "2026-13475",
+  "adNumber": "2026-13-07",
+  "effectiveDate": "2026-08-06",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["787-8","787-9","787-10"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [
+      { "kind": "SERVICE_BULLETIN", "id": "Boeing Special Attention Requirements Bulletin B787-81205-SB250253-00 RB" },
+      { "kind": "SERVICE_BULLETIN", "id": "Boeing Requirements Bulletin B787-81205-SB250254-00 RB" }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "787-9", "serialNumber": "38755", "installedParts": [], "modifications": [], "effectivityConfirmations": { "Boeing Special Attention Requirements Bulletin B787-81205-SB250253-00 RB": "in" } }, "expected": "APPLIES", "why": "787-9 in (c)(1) and confirmed within SB250253 RB effectivity" },
+    { "asset": { "kind": "aircraft", "model": "787-10", "serialNumber": "60612", "installedParts": [], "modifications": [], "effectivityConfirmations": { "Boeing Requirements Bulletin B787-81205-SB250254-00 RB": "out" } }, "expected": "NOT_APPLICABLE", "why": "787-10 governed by (c)(2) SB250254 RB, confirmed out of its effectivity" },
+    { "asset": { "kind": "aircraft", "model": "787-10", "serialNumber": "60733", "installedParts": [], "modifications": [], "effectivityConfirmations": { "Boeing Special Attention Requirements Bulletin B787-81205-SB250253-00 RB": "in" } }, "expected": "NEEDS_REVIEW", "why": "confirmation recorded for the wrong RB: 787-10 effectivity is defined by SB250254 RB ((c)(2)), which is not confirmed" }
+  ],
+  "notes": "Model-specific by-reference: 787-8/-9 per SB250253 RB Issue 002; 787-10 per SB250254 RB Issue 001. Compliance times by reference to the RBs."
+}

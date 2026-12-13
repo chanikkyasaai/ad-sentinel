@@ -1,0 +1,27 @@
+{
+  "frDoc": "2019-24325",
+  "adNumber": "2019-21-08",
+  "effectiveDate": "2019-11-22",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["E33","E33A","E33C","F33","G33","35-C33","35-C33A","K35","M35","N35","P35","S35","V35","V35A","36","F33A","F33C","V35B","A36"],
+    "serials": { "all": false, "ranges": [{"from":"CE-290","to":"CE-680"},{"from":"CJ-26","to":"CJ-128"},{"from":"D-9069","to":"D-9961"},{"from":"E-185","to":"E-925"}], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)", "initial": [{"amount":30,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(h)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"A36","serialNumber":"E-500","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "Model A36 S/N E-500 within E-185 through E-925" },
+    { "asset": {"kind":"aircraft","model":"A36","serialNumber":"E-926","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "A36 S/N E-926 just above range E-185 through E-925" },
+    { "asset": {"kind":"aircraft","model":"F33A","serialNumber":"CE-290","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "F33A at lower inclusive boundary CE-290" }
+  ],
+  "notes": "Serial rules differ by group: (c)(1) models E33, E33A, E33C, F33, G33, 35-C33, 35-C33A, K35, M35, N35, P35, S35, V35, V35A, 36 are ALL serial numbers; ranges apply only to F33A (CE-290..CE-680), F33C (CJ-26..CJ-128), V35B (D-9069..D-9961), A36 (E-185..E-925). all=false recorded because some models are serial-limited. (h) follow-on actions are required before further flight after the (g) inspection (relative to the inspection, not the effective date), so initial left empty."
+}

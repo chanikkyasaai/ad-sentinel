@@ -1,0 +1,36 @@
+{
+  "frDoc": "2026-23633",
+  "adNumber": "2026-24-01",
+  "effectiveDate": "2026-12-24",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["Dornier 228-100","Dornier 228-101","Dornier 228-200","Dornier 228-201","Dornier 228-202","Dornier 228-212"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          { "amount": 200, "unit": "hours", "basis": "EFFECTIVE_DATE" },
+          { "amount": 600, "unit": "cycles", "basis": "EFFECTIVE_DATE" }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "Dornier 228-212", "serialNumber": "8205", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "model listed; (c) covers all airplanes of listed models" },
+    { "asset": { "kind": "aircraft", "model": "Dornier 328-100", "serialNumber": "3105", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Dornier 328 not listed" },
+    { "asset": { "kind": "aircraft", "model": "Dornier 228-202", "serialNumber": "8160", "installedParts": [{ "partNumber": "A-752511A00B", "serialNumber": "HP2231", "manufactureDate": "2025-08-01" }], "modifications": [] }, "expected": "APPLIES", "why": "applicability is all listed-model airplanes; pump motor P/N 1259A only gates the (g) replacement action and (h) installation prohibition still applies" }
+  ],
+  "notes": "Compliance alternatives are 'as applicable', not first/later: 200 hours TIS of the pump motor (if hydraulic system elapsed time indicator fitted) or 600 landings (if not), both after effective date; recorded as SINGLE with two terms. The 200 hours is pump-motor TIS, not airframe TIS. P/N 1259A is an action condition in (g), not in (c)."
+}

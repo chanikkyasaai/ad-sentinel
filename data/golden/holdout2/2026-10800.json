@@ -1,0 +1,132 @@
+{
+  "frDoc": "2026-10800",
+  "adNumber": "2026-11-04",
+  "effectiveDate": "2026-06-15",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "A319-111",
+      "A319-112",
+      "A319-113",
+      "A319-114",
+      "A319-115",
+      "A319-131",
+      "A319-132",
+      "A319-133",
+      "A319-151N",
+      "A319-153N",
+      "A319-171N",
+      "A319-173N",
+      "A320-211",
+      "A320-212",
+      "A320-214",
+      "A320-216",
+      "A320-231",
+      "A320-232",
+      "A320-233",
+      "A320-251N",
+      "A320-252N",
+      "A320-253N",
+      "A320-271N",
+      "A320-272N",
+      "A320-273N",
+      "A321-111",
+      "A321-112",
+      "A321-131",
+      "A321-211",
+      "A321-212",
+      "A321-213",
+      "A321-231",
+      "A321-232",
+      "A321-251N",
+      "A321-252N",
+      "A321-253N",
+      "A321-271N",
+      "A321-272N",
+      "A321-251NX",
+      "A321-252NX",
+      "A321-253NX",
+      "A321-271NX",
+      "A321-272NX"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(3)(i)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(3)(ii)",
+        "initial": [
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A320-214",
+        "serialNumber": "5123",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All A320-214 airplanes affected; applicability is not narrowed by EASA AD"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A330-302",
+        "serialNumber": "1500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "A330 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A321-253NY",
+        "serialNumber": "11500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "A321-253NY (XLR) is not in the closed model list (only -253N and -253NX)"
+    }
+  ],
+  "notes": "Main action compliance times are in EASA AD 2026-0083 (byReference true). Only FAA-stated times are the reporting times in (h)(3)(i) (30 days after the inspection - encoded LAST_DONE, i.e. after the action was done) and (h)(3)(ii) (30 days after effective date, for inspections done before it). EASA AD is not used for applicability (c says 'all')."
+}

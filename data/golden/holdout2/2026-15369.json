@@ -1,0 +1,79 @@
+{
+  "frDoc": "2026-15369",
+  "adNumber": "2026-15-03",
+  "effectiveDate": "2026-09-03",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "Arriel 2E"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(3)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "Arriel 2E",
+        "serialNumber": "50123",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All Arriel 2E engines"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "Arriel 2D",
+        "serialNumber": "50999",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Arriel 2D not named"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "Arriel 2E",
+        "serialNumber": "60001",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EASA AD 2025-0079": "out"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "EASA AD 2025-0079 only defines actions/times, not applicability; (c) covers all Arriel 2E engines"
+    }
+  ],
+  "notes": "Actions/times by reference to EASA AD 2025-0079 paragraph (3) only ((1),(2),(4),(5) not required). FAA-stated time: (h)(3) incorporate limitations into maintenance/inspection program within 90 days after effective date (replaces EASA 12 months)."
+}

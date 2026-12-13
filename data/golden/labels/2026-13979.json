@@ -1,0 +1,148 @@
+{
+  "frDoc": "2026-13979",
+  "adNumber": "2026-14-06",
+  "effectiveDate": "2026-07-27",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "LEAP-1A23",
+      "LEAP-1A24",
+      "LEAP-1A24E1",
+      "LEAP-1A26",
+      "LEAP-1A26CJ",
+      "LEAP-1A26E1",
+      "LEAP-1A29",
+      "LEAP-1A29CJ",
+      "LEAP-1A30",
+      "LEAP-1A32",
+      "LEAP-1A33",
+      "LEAP-1A33B2",
+      "LEAP-1A35A"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "2747M92P01",
+      "2553M91G03",
+      "2553M91G05",
+      "2553M91G06",
+      "2553M91G07",
+      "2553M91G08"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "Installed HPT rotor stage 1 blade (listed P/N) that has accumulated more than 1,100 South Asia takeoffs (Bangladesh, Bhutan, India, Maldives, Nepal, Sri Lanka)",
+      "and has accumulated 2,500 part cycles since new (PCSN) for Group 1 engines (LEAP-1A29, -1A29CJ, -1A30, -1A32, -1A33, -1A33B2, -1A35A) or 5,100 PCSN for Group 2 engines (LEAP-1A23, -1A24, -1A24E1, -1A26, -1A26CJ, -1A26E1)"
+    ]
+  },
+  "supersedes": [
+    "2025-21-03"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 2500,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 100,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          {
+            "amount": 150,
+            "unit": "cycles",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 5100,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 100,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [
+          {
+            "amount": 300,
+            "unit": "cycles",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "LEAP-1A26",
+        "serialNumber": "598-123",
+        "installedParts": [
+          {
+            "partNumber": "2553M91G05"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model and blade P/N match, but South Asia takeoffs and blade PCSN are not recorded"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "LEAP-1B28",
+        "serialNumber": "602-123",
+        "installedParts": [
+          {
+            "partNumber": "2553M91G05"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "LEAP-1B model not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "LEAP-1A32",
+        "serialNumber": "598-456",
+        "installedParts": [
+          {
+            "partNumber": "2747M92P02"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded; installed HPT blade P/N is not a listed P/N"
+    }
+  ],
+  "notes": "Applicability depends on usage data (South Asia takeoffs > 1,100 and PCSN) not in an asset record, so no test case can be definitively APPLIES. (c) wording is internally ambiguous: it applies to blades that 'has accumulated 2,500 PCSN' (Group 1) / '5,100 PCSN' (Group 2), while (h) requires the initial BSI 'before the blade accumulates 2,500/5,100 PCSN' - unclear whether the PCSN figure is a threshold for applicability or a compliance limit. (h)(1)(i)/(2)(i) initial: within 100 FCs after accumulating 1,100 South Asia takeoffs, before blade reaches 2,500/5,100 PCSN, or within 100 FCs after effective date, whichever later; the '100 FCs after 1,100 South Asia takeoffs' term has no basis in the schema and is omitted; how its 'whichever later' combines with the PCSN term is ambiguous. Repeat: 150 FCs (Group 1) / 300 FCs (Group 2) since last BSI. (h)(3)/(h)(4) dispositions and sister-engine inspection times are per CFM SB."
+}

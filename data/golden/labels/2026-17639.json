@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-17639",
+  "adNumber": "2026-15-12",
+  "effectiveDate": "2026-10-02",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["PC-12/47E"],
+    "serials": { "all": false, "ranges": [{ "from": "2001", "to": "2999" }], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "PC-12/47E", "serialNumber": "2450", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "PC-12/47E MSN within 2001-2999" },
+    { "asset": { "kind": "aircraft", "model": "PC-12/47E", "serialNumber": "1500", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "MSN below 2001" },
+    { "asset": { "kind": "aircraft", "model": "PC-12/47E", "serialNumber": "2999", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "Upper boundary of inclusive range" }
+  ],
+  "notes": "Applicability stated directly (model + MSN 2001-2999); EASA AD 2025-0182 cited only for actions and compliance times. The EASA AD may itself narrow applicability (e.g., PSU trim panel configuration) but FAA (c) does not say 'as identified in'."
+}

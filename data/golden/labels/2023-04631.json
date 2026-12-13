@@ -1,0 +1,49 @@
+{
+  "frDoc": "2023-04631",
+  "adNumber": "2023-04-20",
+  "effectiveDate": "2023-03-21",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["SF50"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [{ "amount": 25, "unit": "hours", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [{ "amount": 25, "unit": "hours", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(6)",
+        "initial": [{ "amount": 25, "unit": "hours", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "SF50", "serialNumber": "0200", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "Model SF50, all serial numbers affected" },
+    { "asset": { "kind": "aircraft", "model": "SR22", "serialNumber": "0200", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "SR22 is not listed; only Model SF50" },
+    { "asset": { "kind": "aircraft", "model": "SF50", "serialNumber": "0410", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "S/N 0410 is outside the 0005-0409 group for (g)(1)/(g)(2)/(g)(6) but the AD applies to all S/Ns and (g)(3) ALS revision applies to all serial numbers" }
+  ],
+  "notes": "Applicability is all SF50 serials. Paragraphs (g)(1), (g)(2), (g)(6) apply only to S/Ns 0005-0409 inclusive ((g)(6) further only if Field Modification FRA00019905 not done); (g)(3) applies to all S/Ns. All requirements are within 25 hours TIS after effective date, one-time. (g)(2) also 25 hours TIS after effective date (omitted from list to keep 3)."
+}

@@ -1,0 +1,33 @@
+{
+  "frDoc": "2026-16954",
+  "adNumber": "2026-17-03",
+  "effectiveDate": "2026-09-24",
+  "productType": "engine",
+  "applicability": {
+    "models": ["V2522-A5", "V2524-A5", "V2525-D5", "V2527-A5", "V2527E-A5", "V2527M-A5", "V2528-D5", "V2530-A5", "V2531-E5", "V2533-A5"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["6A8353", "6A8688"],
+    "byReference": [],
+    "otherConditions": ["3rd stage HPC rotor blade having P/N 6A8353 or 6A8688 installed"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "V2527-A5", "serialNumber": "V12345", "installedParts": [{ "partNumber": "6A8353", "serialNumber": "", "manufactureDate": "" }], "modifications": [] }, "expected": "APPLIES", "why": "Listed model with 3rd stage HPC blade P/N 6A8353 installed" },
+    { "asset": { "kind": "engine", "model": "V2500-A1", "serialNumber": "V10001", "installedParts": [{ "partNumber": "6A8353", "serialNumber": "", "manufactureDate": "" }], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "V2500-A1 not listed" },
+    { "asset": { "kind": "engine", "model": "V2533-A5", "serialNumber": "V15678", "installedParts": [{ "partNumber": "6A8688-001", "serialNumber": "", "manufactureDate": "" }], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Recorded blade P/N 6A8688-001 is the modified (eligible) P/N, not 6A8688; recorded parts do not match" }
+  ],
+  "notes": "Compliance is event-based: at next engine shop visit after effective date where the 3rd stage HPC rotor is exposed; no hours/cycles/calendar time, so initial is empty. Edge case 3 relies on 6A8688-001 being distinct from 6A8688 (AD (h)(1)(ii) treats -001 as eligible); a prefix-matching interpretation would differ."
+}

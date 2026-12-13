@@ -1,0 +1,26 @@
+{
+  "frDoc": "2020-21377",
+  "adNumber": "2020-20-04",
+  "effectiveDate": "2020-10-14",
+  "productType": "engine",
+  "applicability": {
+    "models": ["AE 2100D3"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)", "initial": [{"amount":30,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"engine","model":"AE 2100D3","serialNumber":"CAE-312001","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all AE 2100D3 engines affected" },
+    { "asset": {"kind":"engine","model":"AE 2100A","serialNumber":"CAE-310001","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "different RRC engine model not listed" },
+    { "asset": {"kind":"engine","model":"AE 2100D2","serialNumber":"CAE-311500","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "near-miss model AE 2100D2 not listed; only D3" }
+  ],
+  "notes": "Maintenance manual/CAMP revision (ALS insertion) within 30 days; (g)(2) is a no-alternative-intervals restriction with no compliance time."
+}

@@ -1,0 +1,334 @@
+{
+  "frDoc": "2022-10952",
+  "adNumber": "2022-11-04",
+  "effectiveDate": "2022-06-27",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "S-92A"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "92209-07111-101",
+      "92070-20125-101",
+      "92209-07403-041",
+      "92070-20117-041",
+      "92070-20117-045",
+      "92070-20117-046",
+      "92070-20125-041",
+      "92070-20125-042",
+      "92070-20125-043",
+      "92070-20125-044",
+      "92205-07400-043",
+      "92205-07400-045",
+      "92205-07400-047"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "Forward root fitting P/N 92209-07111-101 or 92070-20125-101 installed; OR stabilizer strut fitting P/N 92209-07403-041 or 92070-20117-041 installed on stabilizer assembly P/N 92070-20117-045, -046, 92070-20125-041, -042, -043, -044, 92205-07400-043, -045, or -047 (strut fitting alone is not sufficient)"
+    ]
+  },
+  "supersedes": [
+    "2020-26-13"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(i)(A)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(i)(B)",
+        "initial": [
+          {
+            "amount": 7900,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [
+          {
+            "amount": 7900,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(iii)(B)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(iii)(C)",
+        "initial": [
+          {
+            "amount": 19100,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(iv)",
+        "initial": [
+          {
+            "amount": 19100,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)(iii)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)(iv)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 250,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 1,
+            "unit": "years",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [
+          {
+            "amount": 250,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 1,
+            "unit": "years",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)(i)(A)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(i)(B)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)(C)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)(C)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)(C)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)(D)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)(D)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)(D)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(ii)(E)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(iv)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)(iv)(B)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-92A",
+        "serialNumber": "920300",
+        "installedParts": [
+          {
+            "partNumber": "92209-07111-101"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Listed forward root fitting installed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-76D",
+        "serialNumber": "761001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Only S-92A listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "S-92A",
+        "serialNumber": "920301",
+        "installedParts": [
+          {
+            "partNumber": "92209-07403-041"
+          },
+          {
+            "partNumber": "92205-07400-049"
+          },
+          {
+            "partNumber": "92209-07111-103"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Listed strut fitting is recorded but on a non-listed stabilizer assembly (-049), and the recorded root fitting P/N is not listed"
+    }
+  ],
+  "notes": "Applicability is an OR of two P/N conditions; strut fittings count only when on one of the listed stabilizer assemblies. All (c) P/Ns put in partNumbers. (g)(1)(i)(B)/(ii) and (iii)(C)/(iv) are part life limits (7,900 / 19,100 total hours TIS of the part; if root fitting hours unknown use stabilizer assembly hours) recorded as SINCE_NEW; (g)(1)(iii) sits under the 50-hour (g)(1) window. (g)(2) 50h initial/repeat applies only with strut fitting -041 installed; (g)(4) P/N 92209-07404-041 terminates (g)(2). (g)(3) 250h or 1 year FIRST, repeat same. All other bff entries are conditional on findings. (g)(5) installation prohibition, no time."
+}

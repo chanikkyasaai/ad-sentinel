@@ -1,0 +1,157 @@
+{
+  "frDoc": "2024-08539",
+  "adNumber": "2024-06-13",
+  "effectiveDate": "2024-05-28",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "DA 42",
+      "DA 42 NG",
+      "DA 42 M-NG"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2022-21-15"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(4)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(j)(1)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(j)(2)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(j)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 42 NG",
+        "serialNumber": "42.N100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "DA 42 NG all serial numbers"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 40 NG",
+        "serialNumber": "40.N100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DA 40 NG not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "DA 42 M",
+        "serialNumber": "42.MN001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "DA 42 M is not listed (only DA 42, DA 42 NG, DA 42 M-NG)"
+    }
+  ],
+  "notes": "Group 1/2 (S/Ns in DAI MSB 42-143/1 & 42NG-086/1 and MSB 42-146 & 42NG-087) vs Group 3 only selects which requirements apply; AD applies to all S/Ns. (h)(1) applies to Groups 1/2; (j)(1) initial is 200 h after the (h)(1) inspection (recorded LAST_DONE); (j)(2) Group 3 200 h after effective date. (i)(1)/(i)(2) bolt replacement 'concurrently with (h)(1)' - no separate time, not labelled. bff entries conditional on findings. EASA AD 2023-0013 related info only."
+}

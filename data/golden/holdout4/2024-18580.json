@@ -1,0 +1,128 @@
+{
+  "frDoc": "2024-18580",
+  "adNumber": "2024-16-01",
+  "effectiveDate": "2024-09-04",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "205A",
+      "205A-1",
+      "205B",
+      "212",
+      "412",
+      "412CF",
+      "412EP"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "205-030-207-005",
+      "212-030-191-001"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "Models 205A, 205A-1, 205B: cap angle P/N 205-030-207-005 installed",
+      "Models 212, 412, 412CF, 412EP: cap angle P/N 212-030-191-001 installed"
+    ]
+  },
+  "supersedes": [
+    "2000-18-09"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 25,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 25,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(ii)(A)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(ii)(B)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "212",
+        "serialNumber": "30600",
+        "installedParts": [
+          {
+            "partNumber": "212-030-191-001"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Model 212 with cap angle P/N 212-030-191-001"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "407",
+        "serialNumber": "53000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model 407 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "205B",
+        "serialNumber": "30050",
+        "installedParts": [
+          {
+            "partNumber": "212-030-191-001"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "for 205B only P/N 205-030-207-005 qualifies; parts recorded and it is absent"
+    }
+  ],
+  "notes": "P/N is model-group specific ((c)(1) vs (c)(2)). (g)(1): 25 h TIS initial/repeat for all except 412EP S/N 36694-36999 and 37002-37999, which get 50 h/50 h; only the 25 h group encoded. 412EP S/Ns outside 36087-37999 (and 37000-37001) have no stated compliance time though in applicability. (g)(2) report within 10 days after a crack finding not encoded."
+}

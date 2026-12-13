@@ -1,0 +1,84 @@
+{
+  "frDoc": "2023-12914",
+  "adNumber": "2023-11-12",
+  "effectiveDate": "2023-07-21",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "TBM 700"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "434",
+          "to": "1424"
+        }
+      ],
+      "list": [],
+      "excluded": [
+        "1408",
+        "1420"
+      ]
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N within 434-1424 and not excluded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1425",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N above 1424"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1408",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "S/N 1408 is explicitly excepted"
+    }
+  ],
+  "notes": "Range 434-1424 inclusive. (g) re-modification 'before further flight' only if the operational check fails (conditional, kept within (g)). EASA AD 2022-0149 is related information only."
+}

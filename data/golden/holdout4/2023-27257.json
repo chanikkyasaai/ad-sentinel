@@ -1,0 +1,24 @@
+{
+  "frDoc": "2023-27257",
+  "adNumber": "2023-24-09",
+  "effectiveDate": "2024-01-17",
+  "productType": "engine",
+  "applicability": {
+    "models": ["Arrius 2R"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": {"kind":"engine","model":"Arrius 2R","serialNumber":"52001","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all Arrius 2R engines; (c) has no further narrowing" },
+    { "asset": {"kind":"engine","model":"Arrius 2F","serialNumber":"34100","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "Arrius 2F not listed" },
+    { "asset": {"kind":"engine","model":"Arrius 2B2","serialNumber":"40500","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "near-miss Arrius variant not listed" }
+  ],
+  "notes": "Actions and compliance times entirely per EASA AD 2022-0265R1 (g); FAA substitutes this AD's effective date for January 4, 2023 (h)(1). No FAA-stated times. EASA AD defines actions, not applicability, per FAA (c) wording."
+}

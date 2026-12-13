@@ -1,0 +1,92 @@
+{
+  "frDoc": "2020-21440",
+  "adNumber": "2020-19-06",
+  "effectiveDate": "2020-11-03",
+  "productType": "appliance",
+  "applicability": {
+    "models": [],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "McCauley Alert Service Bulletin ASB273C"
+      }
+    ],
+    "otherConditions": [
+      "McCauley propeller governor models listed in table 2 of McCauley ASB273C, installed on airplanes",
+      "(c)(1): governor S/N 170061 through 180501, excluding S/Ns listed in table 1 of ASB273C",
+      "(c)(2): any S/N with installation date after January 31, 2017 or installation date that cannot be determined",
+      "Governors stamped with letter B per ASB273C have already complied (Note 1)"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(f)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 24,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "appliance",
+        "model": "McCauley governor (ASB273C table 2 model)",
+        "serialNumber": "175000",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "McCauley ASB273C": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "Model/serial effectivity confirmed in ASB273C; S/N within 170061-180501"
+    },
+    {
+      "asset": {
+        "kind": "propeller",
+        "model": "B3D36C431",
+        "serialNumber": "123456",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "AD applies to McCauley governors only, not propellers"
+    },
+    {
+      "asset": {
+        "kind": "appliance",
+        "model": "McCauley governor (ASB273C table 2 model)",
+        "serialNumber": "160000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "S/N outside 170061-180501, but (c)(2) still captures it if installed after Jan 31, 2017 or install date unknown; install date not recorded"
+    }
+  ],
+  "notes": "Component (propeller governor) AD; productType could alternatively be 'propeller' (JASC 61). Governor models are defined only by table 2 of ASB273C (not in FAA text), so models left empty and byReference used. serials.all=true because (c)(2) captures any serial number (conditioned on installation date); the (c)(1) S/N range and table-1 exclusions are in otherConditions. (h) parts-installation prohibition has no time interval."
+}

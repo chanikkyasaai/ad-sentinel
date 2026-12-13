@@ -1,0 +1,117 @@
+{
+  "frDoc": "2026-14110",
+  "adNumber": "2026-14-09",
+  "effectiveDate": "2026-08-18",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "CL-600-1A11",
+      "CL-600-2A12",
+      "CL-600-2B16"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "(c)(1): all CL-600-1A11 (600), CL-600-2A12 (601), and CL-600-2B16 (601-3A and 601-3R Variants)",
+      "(c)(2)/(c)(3): CL-600-2B16 (604 Variant) only S/Ns 5301-5665, 5701-6049, and 6050-6192 inclusive",
+      "(j) task 27-42-01-110 timing depends on HSTA P/N 604-92305-7 history (replacement per AD 2015-05-07 or manufactured before November 1, 2015)"
+    ]
+  },
+  "supersedes": [
+    "2025-17-12"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(i)(1)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(i)(2)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(j)",
+        "initial": [
+          {
+            "amount": 12,
+            "unit": "years",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "CL-600-2B16",
+        "serialNumber": "5500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "CL-600-2B16 S/N 5500 is within 5301-5665 (604 variant) and any 601-3A/3R variant is all-S/N, so in scope either way"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "BD-700-1A10",
+        "serialNumber": "9001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Bombardier model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "CL-600-2B16",
+        "serialNumber": "6193",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "outside 604-variant ranges (ends 6192); only in scope if a 601-3A/3R variant, and variant is not recorded"
+    }
+  ],
+  "notes": "Serials differ by group: CL-600-1A11, CL-600-2A12 and the CL-600-2B16 601-3A/3R variants are all-S/N; the CL-600-2B16 604 variant is limited to 5301-5665, 5701-6049, 6050-6192. Because the union includes all-S/N groups and variants share one model designation, serials.all=true with restrictions in otherConditions. Parenthetical variant/marketing names dropped. Retained (g)(1)/(g)(2) require revision within 90 days after October 31, 2025 (fixed date, effective date of AD 2025-17-12) - not expressible as an EFFECTIVE_DATE basis, so not listed. Task initial times are per TLMC/TR documents (whichever later with 90 days), hence compliance.byReference=true. (j): 12 years after HSTA replacement ((j)(1)) or from part entry into service ((j)(2)), or 90 days after effective date, whichever later; the 12-year term recorded as SINCE_NEW is an approximation."
+}

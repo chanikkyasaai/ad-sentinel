@@ -1,0 +1,33 @@
+{
+  "frDoc": "2026-03609",
+  "adNumber": "2026-03-05",
+  "effectiveDate": "2026-03-31",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["EMB-505"],
+    "serials": {
+      "all": false,
+      "ranges": [
+        { "from": "50500004", "to": "50500012" },
+        { "from": "50500016", "to": "50500665" },
+        { "from": "50500667", "to": "50500779" }
+      ],
+      "list": ["50500014"],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["2023-22-11"],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "EMB-505", "serialNumber": "50500300", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "EMB-505 S/N within 50500016-50500665" },
+    { "asset": { "kind": "aircraft", "model": "EMB-500", "serialNumber": "50000300", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "EMB-500 not listed" },
+    { "asset": { "kind": "aircraft", "model": "EMB-505", "serialNumber": "50500666", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "S/N 50500666 falls in the gap between listed ranges (also 50500013, 50500015 not covered)" }
+  ],
+  "notes": "Applicability serials stated directly in FAA (c); ANAC AD 2023-02-01R3 only defines actions and compliance times (with FAA exceptions in (h)). Compliance times by reference to ANAC AD."
+}

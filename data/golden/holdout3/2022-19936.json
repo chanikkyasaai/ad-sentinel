@@ -1,0 +1,138 @@
+{
+  "frDoc": "2022-19936",
+  "adNumber": "2022-19-12",
+  "effectiveDate": "2022-10-20",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R44",
+      "R44 II",
+      "R66"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "C029-3",
+      "F029-1"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "R44/R44 II: tail rotor blade P/N C029-3 with blade S/N 9410 through 10659 inclusive installed",
+      "R66: tail rotor blade P/N F029-1 with blade S/N 2410 through 2589 inclusive installed"
+    ]
+  },
+  "supersedes": [
+    "2021-19-08"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 3,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(4)",
+        "initial": [
+          {
+            "amount": 6,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "12000",
+        "installedParts": [
+          {
+            "partNumber": "C029-3",
+            "serialNumber": "9500"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "blade C029-3 S/N 9500 in 9410-10659"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R22 Beta",
+        "serialNumber": "4000",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "R22 Beta not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R66",
+        "serialNumber": "0800",
+        "installedParts": [
+          {
+            "partNumber": "F029-1",
+            "serialNumber": "2590"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "blade S/N 2590 just outside F029-1 range 2410-2589"
+    }
+  ],
+  "notes": "(g)(1) before further flight and thereafter before each flight (pilot check); 'before each flight' repeat has no schema unit, repeat left empty. (g)(3) is 3 months after September 22, 2021 (effective date of superseded AD 2021-19-08), NOT this AD's effective date; basis EFFECTIVE_DATE used for lack of a better option. (g)(3) covers blade S/N 9410-9909, (g)(4) covers 9910-10659 and R66 blades. (g)(5)/(g)(6) installation prohibitions have no time."
+}

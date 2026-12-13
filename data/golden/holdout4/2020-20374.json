@@ -1,0 +1,152 @@
+{
+  "frDoc": "2020-20374",
+  "adNumber": "2020-18-09",
+  "effectiveDate": "2020-10-21",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "ALF502L",
+      "ALF502L-2",
+      "ALF502L-2A",
+      "ALF502L-2C",
+      "ALF502L-3",
+      "ALF502R-3",
+      "ALF502R-3A",
+      "ALF502R-4",
+      "ALF502R-5",
+      "ALF502R-6",
+      "LF507-1F",
+      "LF507-1H"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [
+          {
+            "amount": 3000,
+            "unit": "cycles",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 5,
+            "unit": "years",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [
+          {
+            "amount": 3500,
+            "unit": "cycles",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 5,
+            "unit": "years",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(iii)",
+        "initial": [
+          {
+            "amount": 500,
+            "unit": "cycles",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 5,
+            "unit": "years",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 3000,
+            "unit": "cycles",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "ALF502R-5",
+        "serialNumber": "LF-12345",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All ALF502R-5 engines are affected"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "TFE731-2",
+        "serialNumber": "P-1001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Honeywell TFE731 is not a listed model"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "LF507-1",
+        "serialNumber": "LF-0001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Only LF507-1F and LF507-1H are listed; plain LF507-1 is not"
+    }
+  ],
+  "notes": "(g)(1)(i)/(ii) cycle limits are valve 'engine cycles since last overhaul' (recorded as LAST_DONE; arguably since overhaul rather than since last AD action); group selection depends on valve cycles since overhaul on the effective date. (g)(1)(iii) says 'before exceeding 500 engine cycles' without stating a basis; interpreted as after the effective date. (g)(2) repeat 3,000 engine cycles since last visual inspection. (g)(3) before further flight only if valve rejected. (g)(4) overhaul at next engine shop visit (and each thereafter) if valve TSN/TSO >8,000 cycles or unknown - shop-visit trigger not expressible, not labelled."
+}

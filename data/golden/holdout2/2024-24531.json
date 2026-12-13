@@ -1,0 +1,101 @@
+{
+  "frDoc": "2024-24531",
+  "adNumber": "2024-20-03",
+  "effectiveDate": "2024-11-29",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R22 Beta",
+      "R22 Mariner",
+      "R44",
+      "R44 II"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "D270-1"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "governor controller P/N D270-1 at Revision A through E inclusive installed (Revision F or later not affected)"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "12500",
+        "installedParts": [
+          {
+            "partNumber": "D270-1",
+            "serialNumber": "G1234",
+            "manufactureDate": "2018-03-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Listed model with P/N D270-1 installed, but revision (A-E affected vs F+ not) is not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R66",
+        "serialNumber": "0800",
+        "installedParts": [
+          {
+            "partNumber": "D270-1",
+            "serialNumber": "G5555",
+            "manufactureDate": "2018-03-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "R66 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R22 Mariner",
+        "serialNumber": "2600M",
+        "installedParts": [
+          {
+            "partNumber": "D270-2",
+            "serialNumber": "H777",
+            "manufactureDate": "2020-01-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Parts recorded and governor controller P/N D270-1 not among them"
+    }
+  ],
+  "notes": "Applicability narrowed by P/N plus revision letter (A through E); asset records have no revision field, so a recorded D270-1 alone is NEEDS_REVIEW."
+}

@@ -1,0 +1,29 @@
+{
+  "frDoc": "2020-18829",
+  "adNumber": "2020-18-08",
+  "effectiveDate": "2020-08-27",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["R44 II"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["A785-31"],
+    "byReference": [],
+    "otherConditions": ["orange silicone engine air induction hose P/N A785-31 installed; does not apply to helicopters with black neoprene hose P/N A785-31 installed"]
+  },
+  "supersedes": ["2019-12-18"],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)(i)", "initial": [{"amount":10,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(ii)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(iii)", "initial": [{"amount":50,"unit":"hours","basis":"LAST_DONE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(2)", "initial": [{"amount":100,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "FIRST", "repeat": [{"amount":100,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "FIRST", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"R44 II","serialNumber":"14200","installedParts":[{"partNumber":"A785-31","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NEEDS_REVIEW", "why": "P/N A785-31 installed but hose material (orange silicone vs excluded black neoprene, same P/N) is not recorded" },
+    { "asset": {"kind":"aircraft","model":"R44","serialNumber":"2100","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "Model R44 (not R44 II) not listed" },
+    { "asset": {"kind":"aircraft","model":"R44 II","serialNumber":"14269","installedParts":[{"partNumber":"A785-35","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "parts recorded, none is P/N A785-31; S/N 14269 exception in (g)(1) only affects compliance grouping, not applicability" }
+  ],
+  "notes": "No APPLIES case possible from recorded fields: orange silicone and black neoprene hoses share P/N A785-31. Serial group 14168-14314 (except 14269, 14287, 14299, 14304) or hose installed 2017-10-01..effective date only selects the (g)(1) 10-hour schedule; all R44 II with orange hose get (g)(2). (g)(1)(iii) 'within 50 hours TIS' has no stated anchor; recorded as LAST_DONE (after the (g)(1)(i) inspection) - ambiguous, may mean after effective date. (g)(2) alternative terms 'next annual inspection' / 'each annual inspection' (whichever first) not representable as amount/unit; only the 100-hour terms recorded. (g)(1)(ii) and (g)(2) before-further-flight removal is conditional on findings."
+}

@@ -1,0 +1,77 @@
+{
+  "frDoc": "2024-03442",
+  "adNumber": "2024-03-01",
+  "effectiveDate": "2024-03-27",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "PW307A",
+      "PW307D"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 36,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW307A",
+        "serialNumber": "PCE-CK0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "PW307A listed; (c) has no further narrowing"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW306A",
+        "serialNumber": "PCE-CC0100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PW306A not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "PW307B",
+        "serialNumber": "PCE-CK0500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Only PW307A and PW307D listed"
+    }
+  ],
+  "notes": "Actions/times by reference to Transport Canada AD CF-2023-30 (compliance.byReference=true); applicability in (c) is all PW307A/PW307D engines, so TCCA AD not recorded as applicability byReference (affected HPT disks are in its Tables 1-4, which govern actions). FAA-stated time: (h)(2) replaces 'Before 31 January 2027' with 36 months after effective date. (h)(3) next piece-part exposure is not expressible. (h)(1) TCCA effective-date references become this AD's effective date."
+}

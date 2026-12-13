@@ -1,0 +1,81 @@
+{
+  "frDoc": "2020-27741",
+  "adNumber": "2020-26-05",
+  "effectiveDate": "2020-12-17",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "560XL"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "560-6001",
+          "to": "560-6290"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 50,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "560XL",
+        "serialNumber": "560-6100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "serial within 560-6001 to 560-6290"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "560XL",
+        "serialNumber": "560-6291",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "serial above range"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "560XL",
+        "serialNumber": "560-6290",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "upper boundary, inclusive"
+    }
+  ],
+  "notes": "Corrective actions in (g) are before further flight (beforeFurtherFlight true)."
+}

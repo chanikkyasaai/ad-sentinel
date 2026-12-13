@@ -1,0 +1,74 @@
+{
+  "frDoc": "2026-21333",
+  "adNumber": "2026-20-14",
+  "effectiveDate": "2026-11-23",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "737-600",
+      "737-700",
+      "737-700C",
+      "737-800",
+      "737-900",
+      "737-900ER"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "SERVICE_BULLETIN",
+        "id": "Boeing Alert Requirements Bulletin 737-55A1104 RB"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "737-800",
+        "serialNumber": "30001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed, applicability narrowed by Boeing ARB 737-55A1104 RB"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "737-8",
+        "serialNumber": "60001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "737-8 (MAX) not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "737-900ER",
+        "serialNumber": "35001",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Boeing Alert Requirements Bulletin 737-55A1104 RB": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "listed model confirmed in RB effectivity"
+    }
+  ],
+  "notes": "Compliance times per the Compliance paragraph of Boeing Alert RB 737-55A1104 RB dated June 12, 2025, with original issue date replaced by this AD's effective date."
+}

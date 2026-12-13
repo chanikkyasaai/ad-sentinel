@@ -1,0 +1,490 @@
+{
+ "ads": 12,
+ "modelsExact": 8,
+ "modelPrecision": 0.9841269841269841,
+ "modelRecall": 0.3974358974358974,
+ "refsLabelled": 2,
+ "refsFound": 0,
+ "supersedesExact": 12,
+ "complianceLabelled": 12,
+ "complianceInitialExact": 9,
+ "repeatLabelled": 4,
+ "repeatExact": 1,
+ "cases": 36,
+ "verdictCorrect": 28,
+ "unsafeMisses": 0,
+ "overCautious": 8,
+ "confusion": {
+  "NEEDS_REVIEW->NEEDS_REVIEW": 7,
+  "NOT_APPLICABLE->NOT_APPLICABLE": 14,
+  "APPLIES->NEEDS_REVIEW": 5,
+  "NOT_APPLICABLE->NEEDS_REVIEW": 3,
+  "APPLIES->APPLIES": 7
+ },
+ "perAd": [
+  {
+   "frDoc": "2022-02398",
+   "adNumber": "2022-03-23",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and STC recorded, but yaw servo software version not recorded",
+     "reason": "configuration \"a Garmin International\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Textron King Air C90GTx not a listed model",
+     "reason": "Model C90GTx is not listed"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; G1000 STC installation and software version not recorded",
+     "reason": "configuration \"a Garmin International\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2022-03640",
+   "adNumber": "2022-04-04",
+   "modelsOk": false,
+   "missingModels": [
+    "C1251",
+    "C1252",
+    "C1452",
+    "C1452H",
+    "IO360C",
+    "IO360D",
+    "IO360DB",
+    "IO360H",
+    "IO360HB",
+    "IO360K",
+    "IO360KB",
+    "IO470E",
+    "IO470S",
+    "IO550B",
+    "IO550G",
+    "O300B",
+    "O300C",
+    "O300D",
+    "O300E",
+    "O470A",
+    "O470B",
+    "O470G",
+    "O470J",
+    "O470K",
+    "O470L",
+    "O470M",
+    "O470N",
+    "O470R",
+    "O470S",
+    "O470U",
+    "O47011",
+    "O47015",
+    "TSIO360E",
+    "TSIO360EB",
+    "TSIO360F",
+    "TSIO360FB",
+    "TSIO360GB",
+    "TSIO360LB",
+    "TSIO360MB",
+    "TSIO360SB",
+    "TSIO520C",
+    "TSIO520CE",
+    "TSIO520E",
+    "TSIO520UB",
+    "IO520A",
+    "IO520B",
+    "IO520BA",
+    "IO520BB",
+    "IO520C",
+    "IO520D",
+    "IO520J",
+    "IO520L"
+   ],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and qualifying oil filter adapter STC recorded",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "IO-520-E not in the listed IO-520 variants",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed but oil filter adapter STC status not recorded",
+     "reason": "Applicability paragraph not machine-readable; review the AD text"
+    }
+   ]
+  },
+  {
+   "frDoc": "2022-07749",
+   "adNumber": "2022-08-03",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Model 140, serial within 10070-15075",
+     "reason": "140 S/N 12345 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "serial just above range for Model 120",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "Model 140A is all serial numbers even though outside the 120/140 range",
+     "reason": "140A S/N 15500 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2022-08852",
+   "adNumber": "2022-09-13",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed, serial inside range",
+     "reason": "PA-34-200 S/N 34-7350112 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "PA-34-200T not listed",
+     "reason": "Model PA-34-200T is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "serial at upper range boundary (inclusive)",
+     "reason": "PA-34-200 S/N 34-7450220 is in scope"
+    }
+   ]
+  },
+  {
+   "frDoc": "2022-11059",
+   "adNumber": "2022-10-02",
+   "modelsOk": false,
+   "missingModels": [
+    "T5311A",
+    "T53L11"
+   ],
+   "extraModels": [
+    "FORMERMILITARYT53L11"
+   ],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "listed model, no serial restriction",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "T55 not listed",
+     "reason": "Model T55-L-712 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "T53-L-701 not listed (only T53-L-703)",
+     "reason": "Model T53-L-701 is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2022-12883",
+   "adNumber": "2022-12-08",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "R44 II serial inside 14412-14512",
+     "reason": "R44 II S/N 14450 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "R66 not listed",
+     "reason": "Model R66 is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "14513 is a gap between listed R44 II ranges 14412-14512 and 14514-14517",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2022-16371",
+   "adNumber": "2022-16-03",
+   "modelsOk": false,
+   "missingModels": [
+    "GTSIO520",
+    "IO346",
+    "IO470",
+    "IO520",
+    "IO550",
+    "LTSIO520",
+    "O470",
+    "TSIO520",
+    "TSIOL550",
+    "AEIO320",
+    "AEIO360",
+    "AEIO540",
+    "AIO320",
+    "AIO360",
+    "GO480",
+    "GSO480",
+    "HIO360",
+    "HIO540",
+    "IGO480",
+    "IGO540",
+    "IGSO480",
+    "IGSO540",
+    "IO320",
+    "IO360",
+    "IO540",
+    "LIO360",
+    "LTIO540",
+    "O235",
+    "O320",
+    "O360",
+    "O540",
+    "TIGO541",
+    "TIO360",
+    "TIO540",
+    "TIO541",
+    "TVO435",
+    "VO435",
+    "VO540",
+    "IO720"
+   ],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "magneto S/N in range and made Jul 2021, but exact engine model list is in Table 1 (graphic, not in text) and 'sold' date not recorded",
+     "reason": "configuration \"an S-1200 series magneto\" not recorded"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "turboprop, not a listed reciprocating engine series",
+     "reason": "configuration \"an S-1200 series magneto\" not recorded"
+    },
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "series listed; magneto data not recorded",
+     "reason": "configuration \"an S-1200 series magneto\" not recorded"
+    }
+   ]
+  },
+  {
+   "frDoc": "2022-19936",
+   "adNumber": "2022-19-12",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "blade C029-3 S/N 9500 in 9410-10659",
+     "reason": "R44 II S/N 12000 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "R22 Beta not listed",
+     "reason": "Model R22 Beta is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "blade S/N 2590 just outside F029-1 range 2410-2589",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-02152",
+   "adNumber": "2023-02-12",
+   "modelsOk": false,
+   "missingModels": [
+    "GTSIO520"
+   ],
+   "extraModels": [],
+   "refsMissing": [
+    "SAP MSB22-01 A"
+   ],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "affected valve P/N recorded, but lot number field unknown and engine must be in MSB Application Table",
+     "reason": "Listed as series IO-550; confirm IO-550-N is covered"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "O-200 not a listed model series",
+     "reason": "Model O-200-A is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NEEDS_REVIEW",
+     "why": "model series listed but confirmed not in SAP MSB22-01 A Application Table",
+     "reason": "Listed as series IO-520; confirm IO-520-BB is covered"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-02154",
+   "adNumber": "2023-01-08",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [
+    "Continental Aerospace Technologies GmbH SB CG 125-1027 P1, Revision 1"
+   ],
+   "supersedesOk": true,
+   "complianceOk": false,
+   "cases": [
+    {
+     "expected": "NEEDS_REVIEW",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed; engine S/N effectivity defined by SB CG 125-1027 P1",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "TAE 125-01 not listed",
+     "reason": "Model TAE 125-01 is not listed"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "model listed and S/N confirmed in SB Models Affected",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  },
+  {
+   "frDoc": "2023-02986",
+   "adNumber": "2023-02-17",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "APPLIES",
+     "why": "model listed, all serials",
+     "reason": "T210N S/N 21063500 is in scope"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "Model 172S not listed",
+     "reason": "Model 172S is not listed"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "T210M is named in the unsafe condition (accident airplane) but is not in paragraph (c)",
+     "reason": "Model T210M is not listed"
+    }
+   ]
+  },
+  {
+   "frDoc": "2024-03920",
+   "adNumber": "2024-04-02",
+   "modelsOk": true,
+   "missingModels": [],
+   "extraModels": [],
+   "refsMissing": [],
+   "supersedesOk": true,
+   "complianceOk": true,
+   "cases": [
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "C029-3 S/N 12000 <= 14329",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    },
+    {
+     "expected": "NOT_APPLICABLE",
+     "got": "NOT_APPLICABLE",
+     "why": "blade S/N 14330 above the 14329 limit",
+     "reason": "Model listed, but serial/configuration excludes this asset"
+    },
+    {
+     "expected": "APPLIES",
+     "got": "NEEDS_REVIEW",
+     "why": "blade S/N exactly at inclusive upper limit 3099",
+     "reason": "Model matches; part of the applicability text needs a human reading"
+    }
+   ]
+  }
+ ]
+}

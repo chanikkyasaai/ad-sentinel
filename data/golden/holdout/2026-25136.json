@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-25136",
+  "adNumber": "2026-25-06",
+  "effectiveDate": "2027-01-14",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["A330-201","A330-202","A330-203","A330-223","A330-243","A330-301","A330-302","A330-303","A330-321","A330-322","A330-323","A330-341","A330-342","A330-343","A330-841","A330-941","A340-211","A340-212","A340-213","A340-311","A340-312","A340-313","A340-541","A340-642"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["2023-07-02"],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "A340-642", "serialNumber": "0795", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "model listed in (c)(8); all serials" },
+    { "asset": { "kind": "aircraft", "model": "A350-941", "serialNumber": "0101", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "A350 not listed" },
+    { "asset": { "kind": "aircraft", "model": "A330-243F", "serialNumber": "1004", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "freighter variant A330-243F is not named in (c)(1); only A330-243 passenger model is" }
+  ],
+  "notes": "All requirements and compliance times by reference to EASA AD 2025-0216; FAA text only substitutes dates. Placard 'affected part' definition lives in the EASA AD (action scope, not product applicability)."
+}

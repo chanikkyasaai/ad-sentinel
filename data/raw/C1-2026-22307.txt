@@ -1,0 +1,41 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 221 (Wednesday, November 18, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 221 (Wednesday, November 18, 2026)]
+[Rules and Regulations]
+[Page 74086]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: C1-2026-22307]
+
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-11820; Project Identifier MCAI-2026-00964-E; 
+Amendment 39-23505; AD 2026-22-03]
+RIN 2120-AA64
+
+
+Airworthiness Directives; BRP-Rotax GmbH & Co KG (Formerly BRP-
+POWERTRAIN GMBH & CO KG and Bombardier-Rotax GmbH) Engines
+
+Correction
+
+    In rule document 2026-22307 beginning on page 68882 in the issue of 
+Monday, November 2, 2026, make the following correction:
+    On page 68882, in the third column, in the DATES section, 
+``November 23, 2026'' should read ``November 4, 2026''.
+
+[FR Doc. C1-2026-22307 Filed 11-17-26; 8:45 am]
+BILLING CODE 0099-10-D
+
+
+</pre></body>
+</html>

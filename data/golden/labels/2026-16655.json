@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-16655",
+  "adNumber": "2026-16-13",
+  "effectiveDate": "2026-08-31",
+  "productType": "engine",
+  "applicability": {
+    "models": ["PW210A", "PW210A1", "PW210S"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["2026-13-09"],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "PW210A", "serialNumber": "PCE-DK0123", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "All PW210A engines affected" },
+    { "asset": { "kind": "engine", "model": "PW207D", "serialNumber": "PCE-BG0123", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "PW207D not listed" },
+    { "asset": { "kind": "engine", "model": "PW210", "serialNumber": "PCE-DK0456", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "Bare PW210 not listed; only PW210A, PW210A1, PW210S" }
+  ],
+  "notes": "Compliance by reference to Transport Canada Emergency AD CF-2026-35 (hours air time replaced by hours TIS). TCCA AD defines actions/times only; FAA (c) says all engines of the listed models. Edge case 3 assumes 'PW210' without suffix is a distinct (unlisted) designation."
+}

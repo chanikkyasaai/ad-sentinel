@@ -1,0 +1,33 @@
+{
+  "frDoc": "2026-13218",
+  "adNumber": "2026-13-16",
+  "effectiveDate": "2026-07-01",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["757-200","757-200PF","757-200CB","757-300","767-200","767-300","767-300F","767-400ER","767-2C"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)",
+        "initial": [{ "amount": 0, "unit": "days", "basis": "IMMEDIATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "767-300F", "serialNumber": "33404", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "767-300F listed in (c)(2); applies to all airplanes of listed series" },
+    { "asset": { "kind": "aircraft", "model": "777-200", "serialNumber": "28510", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "777 not listed in (c)" },
+    { "asset": { "kind": "aircraft", "model": "767-2C", "serialNumber": "34122", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "767-2C explicitly listed in (c)(2)" }
+  ],
+  "notes": "(c) covers all listed-series airplanes; paragraph (g) says no actions are required for 'radio altimeter tolerant' airplanes (action exemption, not an applicability restriction) - treated as in scope. AFM revision is required before further flight in Canadian airspace only. 'Series' wording: e.g. a 767-300ER-labelled asset would arguably be within the 767-300 series (not used as a test case)."
+}

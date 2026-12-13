@@ -1,0 +1,32 @@
+{
+  "frDoc": "2021-03478",
+  "adNumber": "2021-04-10",
+  "effectiveDate": "2021-04-12",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["208","208B"],
+    "serials": { "all": false,
+      "ranges": [{"from":"20800564","to":"20800594"},{"from":"20800603","to":"20800605"},{"from":"208B5141","to":"208B5285"},{"from":"208B5287","to":"208B5305"},{"from":"208B5307","to":"208B5312"},{"from":"208B5316","to":"208B5344"},{"from":"208B5346","to":"208B5350"},{"from":"208B5356","to":"208B5359"},{"from":"208B5362","to":"208B5366"}],
+      "list": ["208B5314","208B5353","208B5354","208B5401","208B5403","208B5404","208B5408"], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)(i)", "initial": [{"amount":800,"unit":"hours","basis":"SINCE_NEW"},{"amount":200,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "LATER", "repeat": [{"amount":200,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(ii)", "initial": [{"amount":200,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [{"amount":200,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(iii)", "initial": [{"amount":200,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(2)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(h)", "initial": [{"amount":30,"unit":"days","basis":"LAST_DONE"},{"amount":30,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "LATER", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"208B","serialNumber":"208B5200","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "208B S/N within 208B5141-208B5285" },
+    { "asset": {"kind":"aircraft","model":"208","serialNumber":"20800600","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "Model 208 S/N in gap between 20800594 and 20800603" },
+    { "asset": {"kind":"aircraft","model":"208B","serialNumber":"208B5286","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "208B5286 is the single gap between ranges 208B5141-5285 and 208B5287-5305" }
+  ],
+  "notes": "Ranges 2080xxxx apply to Model 208 only; 208Bxxxx to Model 208B. (g)(1)(i) applies if <800 h TIS at effective date; (ii) 800-<4,000 h; (iii) >=4,000 h one-time. Repeats end at 4,000 h TIS or replacement of all 48 fasteners (terminating). (g)(2) replacement before further flight only if findings. (h) reporting: 30 days after initial inspection or 30 days after effective date, whichever later (LAST_DONE used for 'after the initial inspection'); additional reports within 30 days after each inspection with findings."
+}

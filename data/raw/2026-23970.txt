@@ -1,0 +1,490 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 226 (Wednesday, November 25, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 226 (Wednesday, November 25, 2026)]
+[Rules and Regulations]
+[Pages 76141-76147]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-23970]
+
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-2721; Project Identifier MCAI-2025-00617-T; 
+Amendment 39-23527; AD 2026-24-03]
+RIN 2120-AA64
+
+
+Airworthiness Directives; Airbus Canada Limited Partnership (Type 
+Certificate Previously Held by C Series Aircraft Limited Partnership 
+(CSALP); Bombardier, Inc.) Airplanes
+
+AGENCY: Federal Aviation Administration (FAA), DOT.
+
+ACTION: Final rule.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The FAA is adopting a new airworthiness directive (AD) for 
+certain Airbus Canada Limited Partnership Model BD-500-1A10 and BD-500-
+1A11 airplanes. This AD was prompted by a report of multiple in-service 
+failures of pressure regulating shutoff valves (PRSOVs). This AD 
+requires revising the existing airplane flight manual (AFM) to 
+incorporate procedures for reducing the thrust lever or shutting down 
+the engine when the BLEED LEAK caution message is persistent, prohibits 
+operation in known or forecasted icing conditions under certain minimum 
+equipment list (MEL) provisions where the only operative PRSOV is an 
+affected part, and requires replacement of affected PRSOVs with 
+improved PRSOVs. The FAA is issuing this AD to address the unsafe 
+condition on these products.
+
+DATES: This AD is effective December 30, 2026.
+    The Director of the Federal Register approved the incorporation by 
+reference of a certain publication listed in this AD as of December 30, 
+2026.
+
+ADDRESSES: 
+    AD Docket: You may examine the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-2721; or in person at Docket Operations between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays. The AD 
+docket contains this final rule, the mandatory continuing airworthiness 
+information (MCAI), any comments received, and other information. The 
+address for Docket Operations is U.S. Department of Transportation, 
+Docket Operations, M-30, West Building Ground Floor, Room W12-140, 1200 
+New Jersey Avenue SE, Washington, DC 20590.
+    Material Incorporated by Reference:
+    <bullet> For Transport Canada material identified in this AD, 
+contact Transport Canada, Transport Canada National Aircraft 
+Certification, 159 Cleopatra Drive, Nepean, Ontario K1A 0N5, Canada; 
+telephone 888-663-3639; email <a href="/cdn-cgi/l/email-protection#c29681ec83abb0b5adb0b6aaabaca7b1b186abb0a7a1b6abb4a7b1ef81adacb1aba5aca7b1a6a7aca3b4aba5a3a0abaeabb6a7ec968182b6a1eca5a1eca1a3"><span class="__cf_email__" data-cfemail="693d2a4728001b1e061b1d0100070c1a1a2d001b0c0a1d001f0c1a442a06071a000e070c1a0d0c07081f000e080b0005001d0c473d2a291d0a470e0a470a08">[email&#160;protected]</span></a>. You may find this material on the 
+Transport Canada website at tc.canada.ca/en/aviation.
+    <bullet> You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 2200 South 216th St., Des 
+Moines, WA. For information on the availability of this material at the 
+FAA, call 206-231-3195. It is also available at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-2721.
+
+FOR FURTHER INFORMATION CONTACT: Erica Bayles, Aviation Safety 
+Engineer, FAA, 2200 South 216th St., Des Moines, WA 98198; phone: 907-
+271-5844; email: <a href="/cdn-cgi/l/email-protection#fb9e8992989ad59ed5999a82979e88bb9d9a9ad59c948d"><span class="__cf_email__" data-cfemail="5134233832307f347f3330283d3422113730307f363e27">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION:
+
+Background
+
+    The FAA issued a notice of proposed rulemaking (NPRM) to amend 14 
+CFR part 39 by adding an AD that would apply to certain Airbus Canada 
+Limited Partnership Model BD-500-1A10 and BD-500-1A11 airplanes. The 
+NPRM was published in the Federal Register on March 24, 2026 (91 FR 
+13982). The
+
+[[Page 76142]]
+
+NPRM was prompted by Transport Canada AD CF-2025-20, dated April 15, 
+2025 (Transport Canada AD CF-2025-20) (also referred to as the MCAI), 
+issued by Transport Canada, which is the aviation authority for Canada. 
+The MCAI states that there have been multiple in-service failures of 
+PRSOVs. The PRSOVs allow isolation of the bleed air system in the event 
+of a bleed air leak detection. In case of failure, the inability to 
+isolate a bleed air source combined with a bleed air leak on the same 
+engine side could cause damage to surrounding structures and systems 
+that can prevent continued safe flight and landing.
+    The MCAI also states the PRSOVs provide bleed air sources from the 
+engines to pneumatic systems. Current master minimum equipment list 
+(MMEL) items allow airplane dispatch with one inoperative PRSOV. In the 
+event of dispatching the airplane with one or both engines bleed ON, 
+the high failure rate of the PRSOVs could lead to a total loss of bleed 
+air systems, thus reducing safety margin and increasing pilots' 
+workload.
+    In the NPRM, the FAA proposed to require revising the existing AFM 
+to incorporate procedures for reducing the thrust lever or shutting 
+down the engine when the BLEED LEAK caution message is persistent, 
+prohibit operation in known or forecasted icing conditions under 
+certain MEL provisions where the only operative PRSOV is an affected 
+part, and require replacement of affected PRSOVs with improved PRSOVs, 
+as specified in Transport Canada AD CF-2025-20. The FAA is issuing this 
+AD to address the high failure rate of the PRSOVs, which could lead to 
+the inability to isolate a bleed air leak. The unsafe condition, if not 
+addressed, could lead to damage to surrounding structures and systems 
+(e.g., loss of functionality for assisted engine start capability, 
+cabin pressurization, fuel tank inerting, and wing anti-ice systems), 
+which could reduce the safety margin and increase the pilots' workload 
+or result in loss of continued safe flight and landing.
+    You may examine the MCAI in the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-2721.
+
+Discussion of Final Airworthiness Directive
+
+Comments
+
+    The FAA received comments from the Air Line Pilots Association, 
+International (ALPA), who supported the NPRM without change.
+    The FAA received additional comments from Delta Air Lines (Delta). 
+The following presents the comments received on the NPRM and the FAA's 
+response to each comment.
+
+Request To Revise the Compliance Time
+
+    Delta requested that the FAA revise paragraph (h)(2) of the 
+proposed AD to specify the compliance time in aircraft flight hours 
+instead of total flight hours. Delta noted that the engines and PRSOVs 
+are individually tracked and accumulate distinct total flight hours due 
+to part replacement and overall reliability. Delta also noted that the 
+total flight hours accumulated on an airplane could differ from the 
+total flight hours accumulated on an installed PRSOV or engine due to 
+part replacement. Delta stated the requested change clarifies that the 
+compliance time is based on the flight hours accumulated on the 
+airplane from the effective date of the proposed AD, not since airplane 
+delivery.
+    The FAA agrees that the compliance time for replacing the affected 
+engine PRSOVs is 9,350 flight hours accumulated on the airplane from 
+the effective date of this AD, not since delivery of the airplane. 
+However, it is not necessary to include the word ``aircraft'' because 
+unless otherwise stated, the compliance time applies to flight hours 
+accumulated on the airplane. Accordingly, the FAA has revised paragraph 
+(h)(2) of this AD to specify the compliance time in flight hours, 
+instead of total flight hours. The FAA notes this change is consistent 
+with the service bulletin referenced in Transport Canada AD CF-2025-20, 
+which also specifies the compliance time in flight hours.
+
+Request To Identify the Applicable FAA MMEL Items
+
+    Delta requested that the FAA add an exception in paragraph (h) of 
+the proposed AD to depict or list the FAA MMEL items corresponding to 
+the MEL items identified in the MCAI. Delta stated that FAA operators 
+need this clarification because Part II of Transport Canada AD CF-2025-
+20 only identifies the Transport Canada MMEL items.
+    The FAA agrees and has added paragraph (h)(4) to this AD to clarify 
+which FAA MMEL items correspond to the MEL items specified in 
+paragraphs A. and B., Part II of Transport Canada AD CF-2025-20.
+
+Request To Allow Use of Other Approved Procedures
+
+    Delta requested that the FAA add an exception to the proposed AD to 
+allow replacement of the affected PRSOVs with redesigned PRSOVs in 
+accordance with ``approved procedures'' as an alternative to 
+accomplishing the service bulletin referenced in Transport Canada AD 
+CF-2025-20. Delta stated that the referenced service bulletin does not 
+include alternative methods for replacing the affected PRSOVs, such as 
+replacing an engine equipped with an affected PRSOV with an engine not 
+equipped with an affected PRSOV.
+    The FAA disagrees with revising the AD to allow replacement of 
+affected PRSOVs using ``approved procedures'' because that language is 
+vague and will result in different and inconsistent application or 
+cause confusion. However, the FAA agrees that replacement of an engine 
+equipped with an affected PRSOV with an engine equipped with a 
+redesigned PRSOV is an acceptable method for addressing the unsafe 
+condition of this AD, provided that the affected PRSOV is replaced 
+using the service information referenced in Transport Canada AD CF-
+2025-20. Accordingly, the FAA has added paragraph (h)(5) to this AD.
+
+Request To Address Other AD That Prohibits Dispatch Under MMEL Item 36-
+12-01
+
+    Delta requested that the FAA revise the proposed AD to specify 
+AMOCs approved for AD 2026-13-52, Amendment 39-23403 (91 FR 41542, July 
+7, 2026) (AD 2026-13-52), that address MMEL Item 36-12-01 are 
+applicable to the proposed AD provided that all other actions mandated 
+by this AD are complied with. Delta stated that AD 2026-13-52 requires 
+suspension of several MMEL items, including MMEL Item 36-12-01, which 
+would also be affected by the proposed AD. Delta also stated that it is 
+seeking an AMOC to AD 2026-13-52 to reinstate the use of MMEL Item 36-
+12-01.
+    The FAA disagrees with this request. Operators are required to 
+comply with all applicable ADs and can do so by complying with the most 
+restrictive requirement. In the case of this AD and AD 2026-13-52, 
+dispatching an airplane under MMEL Item 36-12-01 and following the 
+additional operational restriction required by this AD will violate the 
+dispatch prohibition of AD 2026-13-52. Therefore, to meet the MMEL 
+requirements of both ADs, an airplane should not be dispatched under 
+the provisions of MMEL Item 36-12-01. If an AMOC is approved for AD 
+2026-13-52 to allow airplane dispatch under MMEL Item 36-12-01, 
+operators are required to meet the requirements of the approved AMOC 
+and the additional dispatch restriction required by this AD to comply 
+with the MMEL requirements
+
+[[Page 76143]]
+
+of both ADs. The FAA has not revised this AD in this regard.
+
+Conclusion
+
+    These products have been approved by the civil aviation authority 
+of another country and are approved for operation in the United States. 
+Pursuant to the FAA's bilateral agreement with this State of Design 
+Authority, that authority has notified the FAA of the unsafe condition 
+described in the MCAI referenced above. The FAA reviewed the relevant 
+data, considered any comments received, and determined that air safety 
+requires adopting this AD as proposed. Accordingly, the FAA is issuing 
+this AD to address the unsafe condition on these products. Except for 
+minor editorial changes, and any other changes described previously, 
+this AD is adopted as proposed in the NPRM. None of the changes will 
+increase the economic burden on any operator.
+
+Material Incorporated by Reference Under 1 CFR Part 51
+
+    Transport Canada AD CF-2025-20 specifies procedures for revising 
+the existing AFM to incorporate ``L BLEED LEAK (Caution)'' and ``R 
+BLEED LEAK (Caution)'' procedures instructing pilots to reduce the 
+thrust lever or shut down the engine when the BLEED LEAK caution 
+message is persistent; prohibiting operation in known or forecasted 
+icing conditions under certain MEL provisions where the only operative 
+(functional) PRSOV is part number (P/N) 70115B010001; and replacing the 
+right and left engine PRSOV with a re-designed part having P/N 
+70115C010001, which includes replacing the PRSOV precooler sense hose 
+assembly, P/N 999D0004-513, with P/N 999D0004-515.
+    This material is reasonably available because the interested 
+parties have access to it through their normal course of business or by 
+the means identified in the ADDRESSES section.
+
+Costs of Compliance
+
+    The FAA estimates that this AD affects 112 airplanes of U.S. 
+registry. The FAA estimates the following costs to comply with this AD:
+
+                                      Estimated Costs for Required Actions
+----------------------------------------------------------------------------------------------------------------
+              Labor cost                      Parts cost            Cost per product      Cost on U.S. operators
+----------------------------------------------------------------------------------------------------------------
+Up to 13 work-hours x $85 per hour =   Up to $30,156..........  Up to $31,261..........  Up to $3,501,232.
+ $1,105.
+----------------------------------------------------------------------------------------------------------------
+
+Authority for This Rulemaking
+
+    Title 49 of the United States Code specifies the FAA's authority to 
+issue rules on aviation safety. Subtitle I, section 106, describes the 
+authority of the FAA Administrator. Subtitle VII: Aviation Programs, 
+describes in more detail the scope of the Agency's authority.
+    The FAA is issuing this rulemaking under the authority described in 
+Subtitle VII, Part A, Subpart III, Section 44701: General requirements. 
+Under that section, Congress charges the FAA with promoting safe flight 
+of civil aircraft in air commerce by prescribing regulations for 
+practices, methods, and procedures the Administrator finds necessary 
+for safety in air commerce. This regulation is within the scope of that 
+authority because it addresses an unsafe condition that is likely to 
+exist or develop on products identified in this rulemaking action.
+
+Regulatory Findings
+
+    This AD will not have federalism implications under Executive Order 
+13132. This AD will not have a substantial direct effect on the States, 
+on the relationship between the national government and the States, or 
+on the distribution of power and responsibilities among the various 
+levels of government.
+    For the reasons discussed above, I certify that this AD:
+    (1) Is not a ``significant regulatory action'' under Executive 
+Order 12866,
+    (2) Will not affect intrastate aviation in Alaska, and
+    (3) Will not have a significant economic impact, positive or 
+negative, on a substantial number of small entities under the criteria 
+of the Regulatory Flexibility Act.
+
+List of Subjects in 14 CFR Part 39
+
+    Air transportation, Aircraft, Aviation safety, Incorporation by 
+reference, Safety.
+
+The Amendment
+
+    Accordingly, under the authority delegated to me by the 
+Administrator, the FAA amends 14 CFR part 39 as follows:
+
+PART 39--AIRWORTHINESS DIRECTIVES
+
+0
+1. The authority citation for part 39 continues to read as follows:
+
+    Authority: 49 U.S.C. 106(g), 40113, 44701.
+
+
+Sec.  39.13   [Amended]
+
+0
+2. The FAA amends Sec.  39.13 by adding the following new airworthiness 
+directive:
+
+2026-24-03 Airbus Canada Limited Partnership (Type Certificate 
+Previously Held by C Series Aircraft Limited Partnership (CSALP); 
+Bombardier, Inc.): Amendment 39-23527; Docket No. FAA-2026-2721; 
+Project Identifier MCAI-2025-00617-T.
+
+(a) Effective Date
+
+    This airworthiness directive (AD) is effective December 30, 
+2026.
+
+(b) Affected ADs
+
+    None.
+
+(c) Applicability
+
+    This AD applies to Airbus Canada Limited Partnership (Type 
+Certificate previously held by C Series Aircraft Limited Partnership 
+(CSALP); Bombardier, Inc.) Model BD-500-1A10 and BD-500-1A11 
+airplanes, certificated in any category, as identified in Transport 
+Canada AD CF-2025-20, dated April 15, 2025 (Transport Canada AD CF-
+2025-20).
+
+(d) Subject
+
+    Air Transport Association (ATA) of America Code 36, Pneumatic.
+
+(e) Unsafe Condition
+
+    This AD was prompted by a report of multiple in-service failures 
+of pressure regulating shutoff valves (PRSOVs). The FAA is issuing 
+this AD to address the high failure rate of the PRSOVs, which could 
+lead to the inability to isolate a bleed air leak. The unsafe 
+condition, if not addressed, could lead to damage to the surrounding 
+structures and systems (e.g., loss of functionality for assisted 
+engine start capability, cabin pressurization, fuel tank inerting, 
+and wing anti-ice systems), which could reduce the safety margin and 
+increase the pilots' workload or result in loss of continued safe 
+flight and landing.
+
+(f) Compliance
+
+    Comply with this AD within the compliance times specified, 
+unless already done.
+
+(g) Requirements
+
+    Except as specified in paragraph (h) of this AD: Comply with all 
+required actions and compliance times specified in, and in 
+accordance with, Transport Canada AD CF-2025-20.
+
+[[Page 76144]]
+
+(h) Exception to Transport Canada AD CF-2025-20
+
+    (1) Where Transport Canada AD CF-2025-20 refers to its effective 
+date, this AD requires using the effective date of this AD.
+    (2) Where Transport Canada AD CF-2025-20 refers to total hours 
+air time, this AD requires using flight hours.
+    (3) Where paragraph B. of Part I of Transport Canada AD CF-2025-
+20 specifies to ``inform all flight crews of these changes in the 
+AFM procedures and thereafter operate the aeroplane accordingly,'' 
+this AD does not require those actions as those actions are already 
+required by existing FAA operating regulations (see 14 CFR 91.9, 
+91.505, and 121.137).
+    (4) Where Part II of Transport Canada AD CF-2025-20 specifies to 
+follow an additional operational restriction to not operate the 
+airplane in known or forecasted icings conditions, for airplane 
+dispatch with a single engine bleed PRSOV inoperative under certain 
+Minimum Equipment List (MEL) items: For this AD, the FAA Master 
+Minimum Equipment List (MMEL) items for dispatch with a single 
+engine bleed PRSOV inoperative that correspond to the MEL items 
+identified in paragraphs A. and B., Part II of Transport Canada AD 
+CF-2025-20 are identified in figure 1, figure 2, and figure 3 to 
+paragraph (h)(4) of this AD.
+BILLING CODE 4910-13-P
+[GRAPHIC] [TIFF OMITTED] TR25NO26.081
+
+
+[[Page 76145]]
+
+
+[GRAPHIC] [TIFF OMITTED] TR25NO26.082
+
+
+[[Page 76146]]
+
+
+[GRAPHIC] [TIFF OMITTED] TR25NO26.083
+
+BILLING CODE 4910-13-C
+    (5) Where Part III of Transport Canada AD CF-2025-20 specifies 
+to replace the left and right engines PRSOV part number (P/N) 
+70115B010001 with the redesigned PRSOV in accordance with the ``ACLP 
+SB'': For this AD, replacing the right and left engines equipped 
+with PRSOV P/N 70115B010001 with engines equipped with the 
+redesigned PRSOV is acceptable for compliance with the requirements 
+of paragraphs A. and B., Part III of Transport Canada AD CF-2025-20, 
+as applicable, provided the redesigned PRSOV is installed in 
+accordance with the ``ACLP SB'' referenced in Transport Canada AD 
+CF-2025-20.
+
+(i) Additional AD Provisions
+
+    The following provisions also apply to this AD:
+    (1) Alternative Methods of Compliance (AMOCs): The Manager, AIR-
+520, Continued Operational Safety Branch, FAA, has the authority to 
+approve AMOCs for this AD, if requested using the procedures found 
+in 14 CFR 39.19. In accordance with 14 CFR 39.19, send your request 
+to your principal inspector or responsible Flight Standards Office, 
+as appropriate. If sending information directly to the manager of 
+the Operational Safety Branch, send it to the attention of the 
+person identified in paragraph (j) of this AD and email to: 
+<a href="/cdn-cgi/l/email-protection#3574787a76755354541b525a43"><span class="__cf_email__" data-cfemail="4a0b0705090a2c2b2b642d253c">[email&#160;protected]</span></a>. Before using any approved AMOC, notify your 
+appropriate principal inspector, or lacking a principal inspector, 
+the manager of the responsible Flight Standards Office.
+    (2) Contacting the Manufacturer: For any requirement in this AD 
+to obtain instructions from a manufacturer, the instructions must be 
+accomplished using a method approved by the Manager, AIR-520, 
+Continued Operational Safety Branch, FAA; or Transport Canada; or 
+Airbus Canada's Transport Canada Design Approval Organization (DAO). 
+If approved by the DAO, the approval must include the DAO-authorized 
+signature.
+
+[[Page 76147]]
+
+    (3) Required for Compliance (RC): Except as required by 
+paragraph (i)(2) of this AD, if any material contains procedures or 
+tests that are identified as RC, those procedures and tests must be 
+done to comply with this AD; any procedures or tests that are not 
+identified as RC are recommended. Those procedures and tests that 
+are not identified as RC may be deviated from using accepted methods 
+in accordance with the operator's maintenance or inspection program 
+without obtaining approval of an AMOC, provided the procedures and 
+tests identified as RC can be done and the airplane can be put back 
+in an airworthy condition. Any substitutions or changes to 
+procedures or tests identified as RC require approval of an AMOC.
+
+(j) Additional Information
+
+    For more information about this AD, contact Erica Bayles, 
+Aviation Safety Engineer, FAA, 2200 South 216th St., Des Moines, WA 
+98198; phone: 907-271-5844; email: <a href="/cdn-cgi/l/email-protection#5d382f343e3c7338733f3c2431382e1d3b3c3c733a322b"><span class="__cf_email__" data-cfemail="b9dccbd0dad897dc97dbd8c0d5dccaf9dfd8d897ded6cf">[email&#160;protected]</span></a>.
+
+(k) Material Incorporated by Reference
+
+    (1) The Director of the Federal Register approved the 
+incorporation by reference of the material listed in this paragraph 
+under 5 U.S.C. 552(a) and 1 CFR part 51.
+    (2) You must use this material as applicable to do the actions 
+required by this AD, unless this AD specifies otherwise.
+    (i) Transport Canada AD CF-2025-20, dated April 15, 2025.
+    (ii) [Reserved]
+    (3) For Transport Canada material identified in this AD, contact 
+Transport Canada, Transport Canada National Aircraft Certification, 
+159 Cleopatra Drive, Nepean, Ontario K1A 0N5, Canada; telephone 888-
+663-3639; email <a href="/cdn-cgi/l/email-protection#67332449260e15100815130f0e09021414230e150204130e1102144a240809140e0009021403020906110e0006050e0b0e1302493324271304490004490406"><span class="__cf_email__" data-cfemail="7125325f301803061e030519181f140202351803141205180714025c321e1f0218161f140215141f100718161013181d1805145f25323105125f16125f1210">[email&#160;protected]</span></a>. You may find this material on 
+the Transport Canada website at tc.canada.ca/en/aviation.
+    (4) You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 2200 South 216th St., 
+Des Moines, WA. For information on the availability of this material 
+at the FAA, call 206-231-3195.
+    (5) You may view this material at the National Archives and 
+Records Administration (NARA). For information on the availability 
+of this material at NARA, visit <a href="http://www.archives.gov/federal-register/cfr/ibr-locations">www.archives.gov/federal-register/cfr/ibr-locations</a> or email <a href="/cdn-cgi/l/email-protection#365044185f5845465355425f5958765857445718515940"><span class="__cf_email__" data-cfemail="066074286f6875766365726f6968466867746728616970">[email&#160;protected]</span></a>.
+
+    Issued on November 23, 2026.
+Lona C. Saccomando,
+Acting Deputy Director, Integrated Certificate Management Division, 
+Aircraft Certification Service.
+[FR Doc. 2026-23970 Filed 11-24-26; 8:45 am]
+BILLING CODE 4910-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

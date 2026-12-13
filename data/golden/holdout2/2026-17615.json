@@ -1,0 +1,69 @@
+{
+  "frDoc": "2026-17615",
+  "adNumber": "2026-17-51",
+  "effectiveDate": "2026-09-14",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "222"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "TCCA_AD",
+        "id": "Transport Canada Emergency AD CF-2026-39"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "222",
+        "serialNumber": "47010",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "Transport Canada Emergency AD CF-2026-39": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "Model 222 listed and TC Emergency AD CF-2026-39 effectivity confirmed in"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "407",
+        "serialNumber": "53001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model 407 not named in (c)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "222",
+        "serialNumber": "47055",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Model listed but affected helicopters are defined by TC Emergency AD CF-2026-39; no effectivity confirmation recorded"
+    }
+  ],
+  "notes": "Final rule adopting emergency AD 2026-17-51 (issued Aug 11, 2026, effective on receipt for those notified); 2026-09-14 is effective date for others. All compliance times come from TC AD; (h)(1) only rewrites 'before next flight' to 'before further flight' within the TC AD times, so no FAA-stated requirement recorded. Only 'Model 222' is named; whether 222B/222U are covered depends on TC AD."
+}

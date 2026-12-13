@@ -1,0 +1,228 @@
+{
+  "frDoc": "2024-28178",
+  "adNumber": "2024-23-01",
+  "effectiveDate": "2025-01-07",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R44",
+      "R44 II"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": null,
+          "to": "14089"
+        },
+        {
+          "from": "30001",
+          "to": "30022"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "A185-1",
+      "A185-2",
+      "A185-5"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "riveted belt tension clutch actuator brackets P/N A185-1, A185-2, or A185-5 installed; brackets attached to fan scroll housing with screws are not affected (Note 2)",
+      "R44 Cadet designation is Model R44 (Note 1)"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 300,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)(i)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)(ii)(A)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)(ii)(B)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)(ii)(C)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44",
+        "serialNumber": "2480",
+        "installedParts": [
+          {
+            "partNumber": "A185-2",
+            "serialNumber": "",
+            "manufactureDate": "2010-05-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "R44 at inclusive serial limit 2480 with listed P/N installed, but whether bracket is riveted (vs screwed, Note 2) is not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44",
+        "serialNumber": "2481",
+        "installedParts": [
+          {
+            "partNumber": "A185-1",
+            "serialNumber": "",
+            "manufactureDate": "2010-05-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "R44 serial above 2480 and not in 30001-30022 (the up-to-14089 limit is for R44 II only)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "14089",
+        "installedParts": [
+          {
+            "partNumber": "A185-9",
+            "serialNumber": "",
+            "manufactureDate": "2015-01-01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Serial at boundary but recorded parts contain none of A185-1/-2/-5"
+    }
+  ],
+  "notes": "Per-model serials: R44 S/N up to 2480 and 30001-30022; R44 II S/N up to 14089 (open lower bound). Ranges field is the union, which overstates R44 coverage (R44 2481-14089 NOT affected). (g) initial 300 h TIS or 12 months whichever first; nested conditional corrective actions all 'before further flight'; (g)(1)(iii), (g)(2)(ii), (iii), (iv) carry no own time."
+}

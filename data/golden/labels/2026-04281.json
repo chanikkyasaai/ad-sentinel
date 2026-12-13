@@ -1,0 +1,119 @@
+{
+  "frDoc": "2026-04281",
+  "adNumber": "2026-04-11",
+  "effectiveDate": "2026-04-08",
+  "productType": "engine",
+  "applicability": {
+    "models": [],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "LW-13923",
+      "LW-11750",
+      "78030",
+      "LW-19332",
+      "LW-13865",
+      "77450",
+      "LW-13422",
+      "LW-13937",
+      "LW-15288"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "Affected P/N installed AND engine assembled within ship date range 01/30/2009-09/09/2021 (same range for all nine P/Ns in Table 1)"
+    ]
+  },
+  "supersedes": [
+    "2024-21-02"
+  ],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 4,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(4)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-540-K1A5",
+        "serialNumber": "L-33333-48A",
+        "installedParts": [
+          {
+            "partNumber": "LW-11750"
+          }
+        ],
+        "modifications": [],
+        "manufactureDate": "2019-03-01"
+      },
+      "expected": "APPLIES",
+      "why": "affected P/N installed, assembled within 01/30/2009-09/09/2021"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "IO-540-K1A5",
+        "serialNumber": "L-33333-48A",
+        "installedParts": [
+          {
+            "partNumber": "SL11750"
+          }
+        ],
+        "modifications": [],
+        "manufactureDate": "2019-03-01"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded; SL11750 is a part eligible for installation, not an affected P/N"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "O-320-D2J",
+        "serialNumber": "L-44444-39A",
+        "installedParts": [
+          {
+            "partNumber": "LW-13923"
+          }
+        ],
+        "modifications": [],
+        "manufactureDate": "2021-09-09"
+      },
+      "expected": "APPLIES",
+      "why": "ship date range end 09/09/2021 is inclusive"
+    }
+  ],
+  "notes": "Paragraph (c) names no closed model list: it applies to Lycoming engines with an affected P/N installed AND assembled within the ship date range for that P/N (Table 1). Note 1 lists engine series 'known' to have the parts; it is informational, so models is left empty. It is not fully clear whether 'assembled within the ship date range' refers to the engine assembly/ship date or the part ship date; test cases assume the engine manufactureDate. (g)(1) initial: next oil change OR 4 months after effective date, whichever first (oil-change term has no amount); repeat at every oil change (no fixed amount) until bushing replacement. (g)(2)/(g)(3) are conditional before-further-flight actions; (g)(4) replacement at next engine overhaul (no amount)."
+}

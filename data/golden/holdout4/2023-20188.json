@@ -1,0 +1,27 @@
+{
+  "frDoc": "2023-20188",
+  "adNumber": "2023-18-03",
+  "effectiveDate": "2023-10-24",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["DHC-3"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      { "paragraph": "(g)(1)", "initial": [{"amount":90,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(h)(2)", "initial": [{"amount":30,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"DHC-3","serialNumber":"420","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all DHC-3 serial numbers" },
+    { "asset": {"kind":"aircraft","model":"DHC-2 Mk. I","serialNumber":"1500","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "DHC-2 Beaver not listed" },
+    { "asset": {"kind":"aircraft","model":"DHC-3","serialNumber":"1","installedParts":[],"modifications":["STC SA01795CH"]}, "expected": "APPLIES", "why": "no carve-outs for modifications/STCs (e.g. turbine conversions); all S/Ns affected" }
+  ],
+  "notes": "compliance.byReference=true because task thresholds, intervals and life limits come from Viking PSM 1-3-5 Rev IR Parts 2/3. (g)(1) has two FAA-stated times: incorporate into maintenance records within 90 days (recorded), and do each initial task within 6 months after effective date or at the PSM Part 3 threshold, whichever later (not separately recorded to avoid duplicate paragraph label). (h)(1) reporting times per PSM part 3 para 5 (by reference); (h)(2) 30 days for pre-effective-date inspections. Test case 3 STC number is illustrative."
+}

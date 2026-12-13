@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-11511",
+  "adNumber": "2026-12-04",
+  "effectiveDate": "2026-07-14",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["A350-941"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "EASA_AD", "id": "EASA AD 2025-0209" }],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "A350-941", "serialNumber": "0512", "installedParts": [], "modifications": [], "effectivityConfirmations": { "EASA AD 2025-0209": "in" } }, "expected": "APPLIES", "why": "model listed and EASA AD 2025-0209 effectivity confirmed in" },
+    { "asset": { "kind": "aircraft", "model": "A350-1041", "serialNumber": "0377", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "only A350-941 listed; A350-1041 excluded by omission" },
+    { "asset": { "kind": "aircraft", "model": "A350-941", "serialNumber": "0601", "installedParts": [], "modifications": ["SB A350-57-P093"] }, "expected": "NEEDS_REVIEW", "why": "affected airplanes defined by EASA AD 2025-0209; no effectivity confirmation; recorded SB embodiment does not by itself settle applicability per FAA text" }
+  ],
+  "notes": "Applicability by reference to EASA AD 2025-0209 (no 'all'). Affected parts defined via Airbus SB A350-57-P093."
+}

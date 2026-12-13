@@ -1,0 +1,83 @@
+{
+  "frDoc": "2026-18601",
+  "adNumber": "2026-18-05",
+  "effectiveDate": "2026-10-16",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "FALCON 2000EX"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "Original airworthiness certificate or original export certificate of airworthiness issued on or before January 15, 2026",
+      "Retained (g) applies only to airplanes with original (export) CofA issued on or before January 15, 2023"
+    ]
+  },
+  "supersedes": [
+    "2023-23-06"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(j)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "FALCON 2000EX",
+        "serialNumber": "150",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2012-04-01"
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; original CofA issue date not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "FALCON 900EX",
+        "serialNumber": "200",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Dassault model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "FALCON 2000EX",
+        "serialNumber": "450",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2026-03-01"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "manufactured after 2026-01-15, so original CofA cannot predate the cutoff"
+    }
+  ],
+  "notes": "(j) new requirement: program revision per EASA AD 2026-0041 within 90 days after effective date; task times per EASA AD limitations. Retained (g)/(h) requirement uses 90 days after January 16, 2024 (fixed date) per EASA AD 2023-0100 and is terminated by (j); not listed."
+}

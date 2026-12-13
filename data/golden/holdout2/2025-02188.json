@@ -1,0 +1,204 @@
+{
+  "frDoc": "2025-02188",
+  "adNumber": "2025-01-04",
+  "effectiveDate": "2025-03-11",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "TBM 700"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "except airplanes with DAHER Modification (MOD) 70-0777-27 installed during production"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [
+          {
+            "amount": 10,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)(i)",
+        "initial": [
+          {
+            "amount": 3000,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)(ii)",
+        "initial": [
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [
+          {
+            "amount": 400,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(4)",
+        "initial": [
+          {
+            "amount": 0,
+            "unit": "days",
+            "basis": "IMMEDIATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "250",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Model listed, all serials, but production MOD 70-0777-27 carve-out status not recorded"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TB 20",
+        "serialNumber": "2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Model TB 20 not named"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "TBM 700",
+        "serialNumber": "1300",
+        "installedParts": [],
+        "modifications": [
+          "mod 70-0777-27"
+        ]
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "MOD 70-0777-27 recorded, but exclusion only for MOD installed during production; retrofit vs production not recorded"
+    }
+  ],
+  "notes": "(g)(1): later of (g)(1)(i) [400 h TIS or 12 months, first, since first installation of LH/RH inner flap actuator - encoded SINCE_NEW] and (g)(1)(ii) [10 h TIS after effective date]; repeat 400 h/12 mo first. (g)(2): later of (g)(2)(i) [3,000 h TIS since first actuator installation - SINCE_NEW] and (g)(2)(ii) [400 h/12 mo since last play measurement - LAST_DONE]; repeat stated in (g)(2). Combinator between roman sub-items is LATER. (h) drive nut replacement terminates (g)(1)/(2) if P/N 1-5295-B / 2-5295-B actuators not installed. TBM 850/900/9xx marketing names fall under Model TBM 700."
+}

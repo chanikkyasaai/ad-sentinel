@@ -1,0 +1,69 @@
+{
+  "frDoc": "2026-18848",
+  "adNumber": "2026-17-11",
+  "effectiveDate": "2026-10-20",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "PC-24"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "EASA_AD",
+        "id": "EASA AD 2026-0008"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-24",
+        "serialNumber": "100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed, applicability narrowed by EASA AD 2026-0008"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-12/47E",
+        "serialNumber": "2100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PC-12/47E not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "PC-24",
+        "serialNumber": "101",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EASA AD 2026-0008": "out"
+        }
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "PC-24 confirmed outside EASA AD 2026-0008 effectivity"
+    }
+  ],
+  "notes": "Affected PC-24 airplanes defined only by reference to EASA AD 2026-0008; serials.all=false with no FAA-listed ranges. Compliance per EASA AD."
+}

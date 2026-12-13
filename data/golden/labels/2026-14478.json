@@ -1,0 +1,112 @@
+{
+  "frDoc": "2026-14478",
+  "adNumber": "2026-14-03",
+  "effectiveDate": "2026-08-21",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "GEnx-1B64",
+      "GEnx-1B64/P1",
+      "GEnx-1B64/P2",
+      "GEnx-1B67",
+      "GEnx-1B67/P1",
+      "GEnx-1B67/P2",
+      "GEnx-1B70",
+      "GEnx-1B70/75/P1",
+      "GEnx-1B70/75/P2",
+      "GEnx-1B70/P1",
+      "GEnx-1B70/P2",
+      "GEnx-1B70C/P1",
+      "GEnx-1B70C/P2",
+      "GEnx-1B74/75/P1",
+      "GEnx-1B74/75/P2",
+      "GEnx-1B76/P2",
+      "GEnx-1B76A/P2",
+      "GEnx-2B67",
+      "GEnx-2B67B",
+      "GEnx-2B67/P"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [
+      "2426M07P01",
+      "2426M08P01",
+      "2477M34P01",
+      "2477M35P01"
+    ],
+    "byReference": [],
+    "otherConditions": [
+      "fuel tube hose installed with a P/N in Table 1 to paragraph (c) (GEnx-1B: 2426M07P01, 2426M08P01; GEnx-2B: 2477M34P01, 2477M35P01)"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "GEnx-1B74/75/P2",
+        "serialNumber": "956123",
+        "installedParts": [
+          {
+            "partNumber": "2426M08P01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "listed model with Table 1 P/N 2426M08P01 installed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "GEnx-1B67",
+        "serialNumber": "956200",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "listed model but no parts data recorded"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "GEnx-2B67",
+        "serialNumber": "959100",
+        "installedParts": [
+          {
+            "partNumber": "2477M36P01"
+          }
+        ],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "parts recorded and none match Table 1 P/Ns"
+    }
+  ],
+  "notes": "Table 1 P/Ns are engine-family specific (2426M07P01/2426M08P01 for GEnx-1B; 2477M34P01/2477M35P01 for GEnx-2B); union recorded. (h)(1) lot-number identification is at the next engine shop visit after the effective date (no numeric time, not expressible); (h)(2) replace before further flight if preform lot number 684141 or 677536. The lot numbers narrow which hoses need replacement but not (c) applicability."
+}

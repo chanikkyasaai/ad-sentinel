@@ -1,0 +1,44 @@
+{
+  "frDoc": "2026-16512",
+  "adNumber": "2026-16-11",
+  "effectiveDate": "2026-08-28",
+  "productType": "engine",
+  "applicability": {
+    "models": ["912 F2", "912 F3", "912 F4", "912 iSc2 Sport", "912 iSc3 Sport", "912 S2", "912 S3", "912 S4", "914 F2", "914 F3", "914 F4", "912 A1", "912 A2", "912 A3"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "SERVICE_BULLETIN", "id": "Rotax Alert Service Bulletin ASB-2026-001R00" }],
+    "otherConditions": [
+      "with an installed propeller gearbox having a serial number identified in Rotax ASB-2026-001R00 Chapter 4 Appendix paragraph 4.1 (installed initially on delivery) or 4.2 (delivered as spare part)",
+      "Model 912 A1, 912 A2, 912 A3 engines only when installed on aircraft in Table 1 to paragraph (c) as part of the aircraft type certification basis: AMT-200 (Super Ximango) 912 A2; HK 36 R \"SUPER DIMONA\" 912 A1; HK 36 TC & HK 36 TS 912 A3; DA20-A1 912 A3; DV 20 KATANA 912 A3; Sky Arrow 650 TC 912 A2; SF 25C 912 A2 or 912 A3"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [{ "amount": 5, "unit": "hours", "basis": "EFFECTIVE_DATE" }],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    { "asset": { "kind": "engine", "model": "912 S2", "serialNumber": "9567123", "installedParts": [], "modifications": [], "effectivityConfirmations": { "Rotax Alert Service Bulletin ASB-2026-001R00": "in" } }, "expected": "APPLIES", "why": "Listed model with gearbox S/N confirmed in ASB-2026-001R00 Appendix" },
+    { "asset": { "kind": "engine", "model": "915 iSc3 A", "serialNumber": "9567124", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "915 iS series not listed" },
+    { "asset": { "kind": "engine", "model": "912 A2", "serialNumber": "4410123", "installedParts": [], "modifications": [], "effectivityConfirmations": { "Rotax Alert Service Bulletin ASB-2026-001R00": "in" } }, "expected": "NEEDS_REVIEW", "why": "912 A2 affected only if installed on a Table 1 aircraft as part of its type certification basis; installation aircraft not recorded" }
+  ],
+  "notes": "Applicability narrowed by propeller gearbox S/N lists in Rotax ASB-2026-001R00 (gearbox serials, not engine serials). Table 1 lists aircraft models (not engine models) used only to qualify 912 A1/A2/A3. AD title includes 'Various Aircraft' but productType set to engine. (g)(1)(i): engines <25 h TIS: before further flight after effective date; (g)(1)(ii): >=25 h TIS: within 5 h TIS after effective date. One-time inspection."
+}

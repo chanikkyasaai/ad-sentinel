@@ -1,0 +1,84 @@
+{
+  "frDoc": "2026-18053",
+  "adNumber": "2026-18-01",
+  "effectiveDate": "2026-09-18",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "ATR42-500"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "EASA_AD",
+        "id": "EASA AD 2025-0135"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(g)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR42-500",
+        "serialNumber": "0800",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "EASA AD 2025-0135": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "model listed and confirmed in EASA AD 2025-0135"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR72-212A",
+        "serialNumber": "1300",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "model not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ATR42-500",
+        "serialNumber": "0810",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed but effectivity is 'as identified in' EASA AD 2025-0135"
+    }
+  ],
+  "notes": "Maintenance program revision within 90 days after effective date per (h)(2); task thresholds per EASA AD 2025-0135 or 90 days, whichever later."
+}

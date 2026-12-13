@@ -1,0 +1,97 @@
+{
+  "frDoc": "2022-07749",
+  "adNumber": "2022-08-03",
+  "effectiveDate": "2022-05-17",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "120",
+      "140",
+      "140A"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "10070",
+          "to": "15075"
+        }
+      ],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "140",
+        "serialNumber": "12345",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Model 140, serial within 10070-15075"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "120",
+        "serialNumber": "15076",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "serial just above range for Model 120"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "140A",
+        "serialNumber": "15500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Model 140A is all serial numbers even though outside the 120/140 range"
+    }
+  ],
+  "notes": "Serial range 10070-15075 applies only to Models 120 and 140; Model 140A is all serials. (g)(1)(i) requires no action. (g)(2) installation prohibition has no time."
+}

@@ -1,0 +1,30 @@
+{
+  "frDoc": "2021-27510",
+  "adNumber": "2021-25-11",
+  "effectiveDate": "2022-01-25",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["PA-23-250"],
+    "serials": { "all": false, "ranges": [{"from":"27-7654001","to":"27-7954121"}], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["78-02-03"],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)(i)", "initial": [{"amount":50,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(ii)", "initial": [{"amount":50,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(iii)", "initial": [{"amount":50,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(2)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(h)", "initial": [{"amount":10,"unit":"hours","basis":"EFFECTIVE_DATE"},{"amount":100,"unit":"hours","basis":"LAST_DONE"}], "initialCombinator": "LATER", "repeat": [{"amount":100,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"PA-23-250","serialNumber":"27-7854050","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "S/N inside 27-7654001 through 27-7954121" },
+    { "asset": {"kind":"aircraft","model":"PA-23-250","serialNumber":"27-7554100","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "S/N below range start 27-7654001" },
+    { "asset": {"kind":"aircraft","model":"PA-23-250","serialNumber":"27-7954121","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "upper inclusive boundary" }
+  ],
+  "notes": "(g)(1) retained from AD 78-02-03: 50 h TIS after January 26, 1978 (effective date of AD 78-02-03, NOT of this AD) - recorded as EFFECTIVE_DATE basis for lack of a fixed-date basis; sub-groups (g)(1)(i)-(iii) apply to narrower serial sub-ranges (and (iii) to stabilator P/N 15658-2/-3/-22/-23). (g)(2) balance before further flight after the (g)(1)(ii)/(iii) alterations (follow-on). (h): 10 h after effective date or 100 h after last AD 78-02-03 paragraph (a) inspection, whichever later (LAST_DONE), repeat 100 h."
+}

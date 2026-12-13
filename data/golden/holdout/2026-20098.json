@@ -1,0 +1,24 @@
+{
+  "frDoc": "2026-20098",
+  "adNumber": "2026-20-08",
+  "effectiveDate": "2026-11-05",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["AS355E","AS355F","AS355F1","AS355F2","AS355N"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": { "kind": "aircraft", "model": "AS355N", "serialNumber": "5612", "installedParts": [], "modifications": [] }, "expected": "APPLIES", "why": "AS355N listed in (c); all helicopters of listed models" },
+    { "asset": { "kind": "aircraft", "model": "EC130B4", "serialNumber": "4410", "installedParts": [], "modifications": [] }, "expected": "NOT_APPLICABLE", "why": "model not listed" },
+    { "asset": { "kind": "aircraft", "model": "AS355F2", "serialNumber": "5333", "installedParts": [{ "partNumber": "704A33691012", "serialNumber": "M1001", "manufactureDate": "2005-03-01" }], "modifications": [] }, "expected": "APPLIES", "why": "(c) covers all AS355F2 helicopters; the fan wheel/impeller P/N 704A33691014/-015 amdt C only define the affected part for actions in (h)(3), not product applicability" }
+  ],
+  "notes": "Affected part (fan wheel P/N 704A33691014 amdt C, impeller P/N 704A33691015 amdt C, S/Ns listed in ASB AS355-65-00-0001) is defined in (h)(3) as action scope; per guide P/Ns come from (c) only, so partNumbers empty. Some may argue a helicopter without the affected part has no action - helicopter still within AD applicability. Compliance by reference to EASA AD 2024-0127."
+}

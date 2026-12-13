@@ -1,0 +1,433 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 232 (Friday, December 4, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 232 (Friday, December 4, 2026)]
+[Rules and Regulations]
+[Pages 79483-79485]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-24641]
+
+
+
+[[Page 79483]]
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF TRANSPORTATION
+
+Federal Aviation Administration
+
+14 CFR Part 39
+
+[Docket No. FAA-2026-15287; Project Identifier MCAI-2026-01120-T; 
+Amendment 39-23532; AD 2026-24-08]
+RIN 2120-AA64
+
+
+Airworthiness Directives; Airbus Canada Limited Partnership (Type 
+Certificate Previously Held by C Series Aircraft Limited Partnership 
+(CSALP); Bombardier, Inc.) Airplanes
+
+AGENCY: Federal Aviation Administration (FAA), DOT.
+
+ACTION: Final rule; request for comments.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The FAA is adopting a new airworthiness directive (AD) for all 
+Airbus Canada Limited Partnership Model BD-500-1A10 and BD-500-1A11 
+airplanes. This AD was prompted by reports of an in-service event where 
+the left throttle lever could not be retarded from a high N1 setting in 
+flight due to detachment of the thrust reverser lockout cam inside the 
+throttle quadrant assembly (TQA). This AD requires replacement of 
+certain TQAs with a serviceable part and prohibits the installation of 
+affected parts. The FAA is issuing this AD to address the unsafe 
+condition on these products.
+
+DATES: This AD is effective December 21, 2026.
+    The Director of the Federal Register approved the incorporation by 
+reference of a certain publication listed in this AD as of December 21, 
+2026.
+    The FAA must receive comments on this AD by January 19, 2027.
+
+ADDRESSES: You may send comments, using the procedures found in 14 CFR 
+11.43 and 11.45, by any of the following methods:
+    <bullet> Federal eRulemaking Portal: Go to <a href="http://regulations.gov">regulations.gov</a>. Follow 
+the instructions for submitting comments.
+    <bullet> Fax: 202-493-2251.
+    <bullet> Mail: U.S. Department of Transportation, Docket 
+Operations, M-30, West Building Ground Floor, Room W12-140, 1200 New 
+Jersey Avenue SE, Washington, DC 20590.
+    <bullet> Hand Delivery: Deliver to Mail address above between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays.
+    AD Docket: You may examine the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-15287; or in person at Docket Operations between 9 
+a.m. and 5 p.m., Monday through Friday, except Federal holidays. The AD 
+docket contains this final rule, the mandatory continuing airworthiness 
+information (MCAI), any comments received, and other information. The 
+street address for Docket Operations is listed above.
+    Material Incorporated by Reference:
+    <bullet> For Transport Canada material identified in this AD, 
+contact Transport Canada, Transport Canada National Aircraft 
+Certification, 159 Cleopatra Drive, Nepean, Ontario K1A 0N5, Canada; 
+telephone 888-663-3639; email <a href="/cdn-cgi/l/email-protection#d88c9bf699b1aaafb7aaacb0b1b6bdabab9cb1aabdbbacb1aebdabf59bb7b6abb1bfb6bdabbcbdb6b9aeb1bfb9bab1b4b1acbdf68c9b98acbbf6bfbbf6bbb9"><span class="__cf_email__" data-cfemail="2d796e036c445f5a425f59454443485e5e69445f484e59445b485e006e42435e444a43485e4948434c5b444a4c4f444144594803796e6d594e034a4e034e4c">[email&#160;protected]</span></a>. You may find this material on the 
+Transport Canada website at tc.canada.ca/en/aviation.
+    <bullet> You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 2200 South 216th St., Des 
+Moines, WA. For information on the availability of this material at the 
+FAA, call 206-231-3195. It is also available at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-15287.
+
+FOR FURTHER INFORMATION CONTACT: Anthony Decaro, Aviation Safety 
+Engineer, FAA, 2200 South 216th St., Des Moines, WA 98198; phone: 562-
+627-5374; email: <a href="/cdn-cgi/l/email-protection#fa9b948e92959483d49ed49e9f999b8895ba9c9b9bd49d958c"><span class="__cf_email__" data-cfemail="8eefe0fae6e1e0f7a0eaa0eaebedeffce1cee8efefa0e9e1f8">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION:
+
+Comments Invited
+
+    The FAA invites you to send any written data, views, or arguments 
+about this final rule. Send your comments using a method listed under 
+the ADDRESSES section. Include ``Docket No. FAA-2026-15287; Project 
+Identifier MCAI-2026-01120-T'' at the beginning of your comments. The 
+most helpful comments reference a specific portion of the final rule, 
+explain the reason for any recommended change, and include supporting 
+data. The FAA will consider all comments received by the closing date 
+and may amend this final rule because of those comments.
+    Except for Confidential Business Information (CBI) as described in 
+the following paragraph, and other information as described in 14 CFR 
+11.35, the FAA will post all comments received, without change, to 
+<a href="http://regulations.gov">regulations.gov</a>, including any personal information you provide. The 
+agency will also post a report summarizing each substantive verbal 
+contact received about this final rule.
+
+Confidential Business Information
+
+    CBI is commercial or financial information that is both customarily 
+and actually treated as private by its owner. Under the Freedom of 
+Information Act (FOIA) (5 U.S.C. 552), CBI is exempt from public 
+disclosure. If your comments responsive to this AD contain commercial 
+or financial information that is customarily treated as private, that 
+you actually treat as private, and that is relevant or responsive to 
+this AD, it is important that you clearly designate the submitted 
+comments as CBI. Please mark each page of your submission containing 
+CBI as ``PROPIN.'' The FAA will treat such marked submissions as 
+confidential under the FOIA, and they will not be placed in the public 
+docket of this AD. Submissions containing CBI should be sent to Anthony 
+Decaro, Aviation Safety Engineer, FAA, 2200 South 216th St., Des 
+Moines, WA 98198; phone: 562-627-5374; email: <a href="/cdn-cgi/l/email-protection#fe9f908a96919087d09ad09a9b9d9f8c91be989f9fd0999188"><span class="__cf_email__" data-cfemail="f79699839f98998ed993d9939294968598b7919696d9909881">[email&#160;protected]</span></a>. 
+Any commentary that the FAA receives which is not specifically 
+designated as CBI will be placed in the public docket for this 
+rulemaking.
+
+Background
+
+    Transport Canada, which is the aviation authority for Canada, has 
+issued Transport Canada AD CF-2026-49, dated October 8, 2026 (Transport 
+Canada AD CF-2026-49) (also referred to as the MCAI), to correct an 
+unsafe condition for all Airbus Canada Limited Partnership Model BD-
+500-1A10 and BD-500-1A11 airplanes. The MCAI states that an in-service 
+event was reported where the left throttle lever could not be retarded 
+from a high N1 setting in flight. The subsequent investigation results 
+indicated that the thrust reverser lockout cam had detached inside the 
+TQA due to insufficient torque application in production. This resulted 
+in the loss of the clamping force in the cam-to-lever joint and the 
+inability to retard the throttle lever. This condition, if not 
+corrected, could lead to loss of thrust control (LOTC) and in-flight 
+shutdown (IFSD), which, combined with a rejected take-off or other 
+IFSD, could result in loss of control of the airplane.
+    The FAA is issuing this AD to address the unsafe condition on these 
+products.
+    You may examine the MCAI in the AD docket at <a href="http://regulations.gov">regulations.gov</a> under 
+Docket No. FAA-2026-15287.
+
+Material Incorporated by Reference Under 1 CFR Part 51
+
+    Transport Canada AD CF-2026-49 specifies procedures for replacement 
+of certain TQAs having part number 3F1223D and serial number 0191, 
+0192, 0193, 0200, 0201, 0204, 0205, or 0206 with a serviceable part. 
+Transport Canada AD CF-2026-49 also prohibits the installation of 
+affected parts.
+    This material is reasonably available because the interested 
+parties have access to it through their normal course
+
+[[Page 79484]]
+
+of business or by the means identified in the ADDRESSES section.
+
+FAA's Determination
+
+    These products have been approved by the civil aviation authority 
+of another country and are approved for operation in the United States. 
+Pursuant to the FAA's bilateral agreement with this State of Design 
+Authority, that authority has notified the FAA of the unsafe condition 
+described in the MCAI referenced above. The FAA is issuing this AD 
+after determining that the unsafe condition described previously is 
+likely to exist or develop on other products of the same type design.
+
+AD Requirements
+
+    This AD requires accomplishing the actions specified in Transport 
+Canada AD CF-2026-49 described previously, except for any differences 
+identified as exceptions in the regulatory text of this AD.
+
+Explanation of Required Compliance Information
+
+    In the FAA's ongoing efforts to improve the efficiency of the AD 
+process, the FAA developed a process to use some civil aviation 
+authority (CAA) ADs as the primary source of information for compliance 
+with requirements for corresponding FAA ADs. The FAA has been 
+coordinating this process with manufacturers and CAAs. As a result, 
+Transport Canada AD CF-2026-49 is incorporated by reference in this AD. 
+This AD requires compliance with Transport Canada AD CF-2026-49 in its 
+entirety through that incorporation, except for any differences 
+identified as exceptions in the regulatory text of this AD. Material 
+required by Transport Canada AD CF-2026-49 for compliance will be 
+available at <a href="http://regulations.gov">regulations.gov</a> under Docket No. FAA-2026-15287 after this 
+AD is published.
+
+Justification for Immediate Adoption and Determination of the Effective 
+Date
+
+    Section 553(b) of the Administrative Procedure Act (APA) (5 U.S.C. 
+551 et seq.) authorizes agencies to dispense with notice and comment 
+procedures for rules when the agency, for ``good cause,'' finds that 
+those procedures are ``impracticable, unnecessary, or contrary to the 
+public interest.'' Under this section, an agency, upon finding good 
+cause, may issue a final rule without providing notice and seeking 
+comment prior to issuance. Further, section 553(d) of the APA 
+authorizes agencies to make rules effective in less than thirty days, 
+upon a finding of good cause.
+    An unsafe condition exists that requires the immediate adoption of 
+this AD without providing an opportunity for public comments prior to 
+adoption. The FAA has found that the risk to the flying public 
+justifies forgoing notice and comment prior to adoption of this rule 
+because application of insufficient torque during production can result 
+in the loss of clamping force and detachment of the thrust reverser 
+lockout cam inside the TQA, eventually resulting in TQA failure, the 
+inability to retard the throttle lever, and subsequent engine 
+uncontrolled high thrust. Should TQA failure occur during a critical 
+phase of flight such as aborted takeoff, approach or landing, it could 
+lead to LOTC and IFSD, which could result in loss of control of the 
+airplane. Additionally, the compliance time in this AD is shorter than 
+the time necessary for the public to comment and for publication of the 
+final rule. Accordingly, notice and opportunity for prior public 
+comment are impracticable and contrary to the public interest pursuant 
+to 5 U.S.C. 553(b).
+    In addition, the FAA finds that good cause exists pursuant to 5 
+U.S.C. 553(d) for making this amendment effective in less than 30 days, 
+for the same reasons the FAA found good cause to forgo notice and 
+comment.
+
+Regulatory Flexibility Act
+
+    The requirements of the Regulatory Flexibility Act (RFA) do not 
+apply when an agency finds good cause pursuant to 5 U.S.C. 553 to adopt 
+a rule without prior notice and comment. Because the FAA has determined 
+that it has good cause to adopt this rule without notice and comment, 
+RFA analysis is not required.
+
+Costs of Compliance
+
+    The FAA estimates that this AD affects 226 airplanes of U.S. 
+registry. The FAA estimates the following costs to comply with this AD:
+
+                                      Estimated Costs for Required Actions
+----------------------------------------------------------------------------------------------------------------
+                                                                            Cost per
+                       Labor cost                          Parts cost       product       Cost on U.S. operators
+----------------------------------------------------------------------------------------------------------------
+3 work-hours x $85 per hour = $255......................         $0 *             $255                $2,040 **
+----------------------------------------------------------------------------------------------------------------
+* The FAA has received no definitive data on which to base the cost estimates for the parts specified in this
+  AD.
+** There are 8 affected parts to be replaced.
+
+Authority for This Rulemaking
+
+    Title 49 of the United States Code specifies the FAA's authority to 
+issue rules on aviation safety. Subtitle I, section 106, describes the 
+authority of the FAA Administrator. Subtitle VII: Aviation Programs, 
+describes in more detail the scope of the Agency's authority.
+    The FAA is issuing this rulemaking under the authority described in 
+Subtitle VII, Part A, Subpart III, Section 44701: General requirements. 
+Under that section, Congress charges the FAA with promoting safe flight 
+of civil aircraft in air commerce by prescribing regulations for 
+practices, methods, and procedures the Administrator finds necessary 
+for safety in air commerce. This regulation is within the scope of that 
+authority because it addresses an unsafe condition that is likely to 
+exist or develop on products identified in this rulemaking action.
+
+Regulatory Findings
+
+    This AD will not have federalism implications under Executive Order 
+13132. This AD will not have a substantial direct effect on the States, 
+on the relationship between the national government and the States, or 
+on the distribution of power and responsibilities among the various 
+levels of government.
+    For the reasons discussed above, I certify that this AD:
+    (1) Is not a ``significant regulatory action'' under Executive 
+Order 12866, and
+    (2) Will not affect intrastate aviation in Alaska.
+
+List of Subjects in 14 CFR Part 39
+
+    Air transportation, Aircraft, Aviation safety, Incorporation by 
+reference, Safety.
+
+The Amendment
+
+    Accordingly, under the authority delegated to me by the 
+Administrator, the FAA amends 14 CFR part 39 as follows:
+
+[[Page 79485]]
+
+PART 39--AIRWORTHINESS DIRECTIVES
+
+0
+1. The authority citation for part 39 continues to read as follows:
+
+    Authority:  49 U.S.C. 106(g), 40113, 44701.
+
+
+Sec.  39.13  [Amended]
+
+0
+2. The FAA amends Sec.  39.13 by adding the following new airworthiness 
+directive:
+
+2026-24-08 Airbus Canada Limited Partnership (Type Certificate 
+Previously Held by C Series Aircraft Limited Partnership (CSALP); 
+Bombardier, Inc.) Airplanes: Amendment 39-23532; Docket No. FAA-
+2026-15287; Project Identifier MCAI-2026-01120-T.
+
+(a) Effective Date
+
+    This airworthiness directive (AD) is effective December 21, 
+2026.
+
+(b) Affected ADs
+
+    None.
+
+(c) Applicability
+
+    This AD applies to all Airbus Canada Limited Partnership (Type 
+Certificate previously held by C Series Aircraft Limited Partnership 
+(CSALP); Bombardier, Inc.) Model BD-500-1A10 and BD-500-1A11 
+airplanes, certificated in any category.
+
+(d) Subject
+
+    Air Transport Association (ATA) of America Code 76, Engine 
+controls.
+
+(e) Unsafe Condition
+
+    This AD was prompted by reports of an in-service event where the 
+left throttle lever could not be retarded from a high N1 setting in 
+flight due to the detachment of the thrust reverser lockout cam 
+inside the throttle quadrant assembly (TQA). The FAA is issuing this 
+AD to address the loss of clamping force in the cam-to-lever joint 
+and the inability to retard the throttle lever. This condition, if 
+not corrected, could lead to loss of thrust control (LOTC) and in-
+flight shutdown (IFSD), which, combined with a rejected take-off or 
+other IFSD, could result in loss of control of the airplane.
+
+(f) Compliance
+
+    Comply with this AD within the compliance times specified, 
+unless already done.
+
+(g) Requirements
+
+    Except as specified in paragraph (h) of this AD: Comply with all 
+required actions and compliance times specified in, and in 
+accordance with, Transport Canada AD CF-2026-49, dated October 8, 
+2026 (Transport Canada AD CF-2026-49).
+
+(h) Exceptions to Transport Canada AD CF-2026-49
+
+    (1) Where Transport Canada AD CF-2026-49 refers to its effective 
+date, this AD requires using the effective date of this AD.
+    (2) Where Transport Canada AD CF-2026-49 refers to hours air 
+time, this AD requires using flight hours.
+    (3) Where the definition of ``affected TQA'' in Transport Canada 
+AD CF-2026-49 specifies ``Woodward SB 3F1223-76-0001, as documented 
+in the ACLP SB'', this AD requires replacing that text with 
+``Woodward SB 3F1223-76-0001, Initial Issue, dated March 23, 2026''.
+
+(i) Additional AD Provisions
+
+    The following provisions also apply to this AD:
+    (1) Alternative Methods of Compliance (AMOCs): The Manager, AIR-
+520, Continued Operational Safety Branch, FAA, has the authority to 
+approve AMOCs for this AD, if requested using the procedures found 
+in 14 CFR 39.19. In accordance with 14 CFR 39.19, send your request 
+to your principal inspector or responsible Flight Standards Office, 
+as appropriate. If sending information directly to the manager of 
+the Continued Operational Safety Branch, send it to the attention of 
+the person identified in paragraph (j) of this AD and email to: 
+<a href="/cdn-cgi/l/email-protection#56171b19151630373778313920"><span class="__cf_email__" data-cfemail="f8b9b5b7bbb89e9999d69f978e">[email&#160;protected]</span></a>. Before using any approved AMOC, notify your 
+appropriate principal inspector, or lacking a principal inspector, 
+the manager of the responsible Flight Standards Office.
+    (2) Contacting the Manufacturer: For any requirement in this AD 
+to obtain instructions from a manufacturer, the instructions must be 
+accomplished using a method approved by the Manager, AIR-520, 
+Continued Operational Safety Branch, FAA; or Transport Canada; or 
+Airbus Canada Limited Partnership's Transport Canada Design Approval 
+Organization (DAO). If approved by the DAO, the approval must 
+include the DAO-authorized signature.
+    (3) Required for Compliance (RC): Except as required by 
+paragraph (i)(2) of this AD, if any material referenced in Transport 
+Canada AD CF-2026-49 contains procedures or tests that are 
+identified as RC, those procedures and tests must be done to comply 
+with this AD; any procedures or tests that are not identified as RC 
+are recommended. Those procedures and tests that are not identified 
+as RC may be deviated from using accepted methods in accordance with 
+the operator's maintenance or inspection program without obtaining 
+approval of an AMOC, provided the procedures and tests identified as 
+RC can be done and the airplane can be put back in an airworthy 
+condition. Any substitutions or changes to procedures or tests 
+identified as RC require approval of an AMOC.
+
+(j) Additional Information
+
+    For more information about this AD, contact Anthony Decaro, 
+Aviation Safety Engineer, FAA, 2200 South 216th St., Des Moines, WA 
+98198; phone: 562-627-5374; email: <a href="/cdn-cgi/l/email-protection#accdc2d8c4c3c2d582c882c8c9cfcddec3eccacdcd82cbc3da"><span class="__cf_email__" data-cfemail="e4858a908c8b8a9dca80ca80818785968ba4828585ca838b92">[email&#160;protected]</span></a>.
+
+(k) Material Incorporated by Reference
+
+    (1) The Director of the Federal Register approved the 
+incorporation by reference (IBR) of the material listed in this 
+paragraph under 5 U.S.C. 552(a) and 1 CFR part 51.
+    (2) You must use this material as applicable to do the actions 
+required by this AD, unless this AD specifies otherwise.
+    (i) Transport Canada AD CF-2026-49, dated October 8, 2026.
+    (ii) [Reserved]
+    (3) For Transport Canada material identified in this AD, contact 
+Transport Canada, Transport Canada National Aircraft Certification, 
+159 Cleopatra Drive, Nepean, Ontario K1A 0N5, Canada; telephone 888-
+663-3639; email <a href="/cdn-cgi/l/email-protection#cc988fe28da5bebba3beb8a4a5a2a9bfbf88a5bea9afb8a5baa9bfe18fa3a2bfa5aba2a9bfa8a9a2adbaa5abadaea5a0a5b8a9e2988f8cb8afe2abafe2afad"><span class="__cf_email__" data-cfemail="beeafd90ffd7ccc9d1cccad6d7d0dbcdcdfad7ccdbddcad7c8dbcd93fdd1d0cdd7d9d0dbcddadbd0dfc8d7d9dfdcd7d2d7cadb90eafdfecadd90d9dd90dddf">[email&#160;protected]</span></a>. You may find this material on 
+the Transport Canada website at tc.canada.ca/en/aviation.
+    (4) You may view this material at the FAA, Airworthiness 
+Products Section, Operational Safety Branch, 2200 South 216th St., 
+Des Moines, WA. For information on the availability of this material 
+at the FAA, call 206-231-3195.
+    (5) You may view this material at the National Archives and 
+Records Administration (NARA). For information on the availability 
+of this material at NARA, visit <a href="http://www.archives.gov/federal-register/cfr/ibr-locations">www.archives.gov/federal-register/cfr/ibr-locations</a> or email <a href="/cdn-cgi/l/email-protection#0e687c2067607d7e6b6d7a6761604e606f7c6f20696178"><span class="__cf_email__" data-cfemail="e48296ca8d8a97948187908d8b8aa48a859685ca838b92">[email&#160;protected]</span></a>.
+
+    Issued on November 24, 2026.
+Lona C. Saccomando,
+Acting Deputy Director, Integrated Certificate Management Division, 
+Aircraft Certification Service.
+[FR Doc. 2026-24641 Filed 12-2-26; 4:15 pm]
+BILLING CODE 4910-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

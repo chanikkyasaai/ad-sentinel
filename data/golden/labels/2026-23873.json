@@ -1,0 +1,65 @@
+{
+  "frDoc": "2026-23873",
+  "adNumber": "2026-23-07",
+  "effectiveDate": "2026-12-29",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "H160-B"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": [
+      "delivered before October 21, 2025"
+    ]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "H160-B",
+        "serialNumber": "1010",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2022-05-01"
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "model listed; delivery date (before 2025-10-21) not a recorded field"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EC175B",
+        "serialNumber": "5020",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Airbus Helicopters EC175B not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "H160-B",
+        "serialNumber": "1090",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "2026-02-01"
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "manufactured after 2025-10-21, so cannot have been delivered before that date"
+    }
+  ],
+  "notes": "Compliance per EASA AD 2025-0279 (flight hours read as hours TIS). Applicability narrowed by delivery date, which is not an asset field; manufacture date used only as a one-sided bound in the edge case."
+}

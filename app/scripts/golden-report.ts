@@ -2,7 +2,7 @@
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { runGolden, ROOT } from '../test/golden-lib';
-const set = process.argv.includes('--holdout3') ? 'holdout3' : process.argv.includes('--holdout2') ? 'holdout2' : process.argv.includes('--holdout') ? 'holdout' : 'labels';
+const set = process.argv.includes('--holdout4') ? 'holdout4' : process.argv.includes('--holdout3') ? 'holdout3' : process.argv.includes('--holdout2') ? 'holdout2' : process.argv.includes('--holdout') ? 'holdout' : 'labels';
 const r = runGolden(set);
 writeFileSync(join(ROOT, 'golden', set === 'labels' ? 'report.json' : `report-${set}.json`), JSON.stringify(r, null, 1));
 const pct = (a: number, b: number) => `${a}/${b} (${((100 * a) / Math.max(1, b)).toFixed(1)}%)`;

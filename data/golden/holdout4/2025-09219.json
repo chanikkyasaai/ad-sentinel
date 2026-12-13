@@ -1,0 +1,148 @@
+{
+  "frDoc": "2025-09219",
+  "adNumber": "2025-08-07",
+  "effectiveDate": "2025-06-26",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "EMB-145",
+      "EMB-145ER",
+      "EMB-145MR",
+      "EMB-145LR",
+      "EMB-145XR",
+      "EMB-145MP",
+      "EMB-145EP"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2006-20-08"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(4)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(6)(i)(A)",
+        "initial": [
+          {
+            "amount": 6000,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(6)(ii)",
+        "initial": [
+          {
+            "amount": 6000,
+            "unit": "cycles",
+            "basis": "SINCE_NEW"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(8)",
+        "initial": [
+          {
+            "amount": 500,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(9)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 500,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(10)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 1000,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-145LR",
+        "serialNumber": "145400",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All EMB-145LR airplanes"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-135LR",
+        "serialNumber": "145500",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "EMB-135 models not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "EMB-145",
+        "serialNumber": "145001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Base EMB-145 model is listed; no serial or P/N narrowing in (c)"
+    }
+  ],
+  "notes": "Compliance by reference to ANAC AD 1999-02-01R7 with FAA exceptions. Several FAA-stated times are anchored to Nov 8, 2006 (effective date of replaced AD 2006-20-08), not this AD's effective date: (h)(5)(i) 3 days, (h)(5)(ii) 14 days, (h)(5)(iii) 500 FH, (h)(6)(i)(B) 3 days or 25 FH (LATER), and the 600 FC term in (h)(6)(ii) - not expressible with allowed bases, so omitted. (h)(6)(i) is LATER of (A) 6,000 total FH and (B); (h)(6)(ii) is 6,000 total FC or 600 FC after Nov 8, 2006, whichever LATER - only SINCE_NEW terms recorded. (h)(5)/(h)(6) depend on PCA P/N (394900-xxxx vs 418800-xxxx). (h)(8) 500 FH after installation of item (b) fittings (LAST_DONE). (h)(9)/(h)(10) are interval rewordings. (h)(4) replacements before further flight when cracked/failed. ANAC 'operating days' read as 'days'."
+}

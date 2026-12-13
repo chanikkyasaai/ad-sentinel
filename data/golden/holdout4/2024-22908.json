@@ -1,0 +1,349 @@
+{
+  "frDoc": "2024-22908",
+  "adNumber": "2024-17-02",
+  "effectiveDate": "2024-11-08",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "204B",
+      "205A",
+      "205A-1",
+      "205B",
+      "210"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(h)(1)",
+        "initial": [
+          {
+            "amount": 300,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(1)(i)(A)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(i)(B)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(i)(B)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(i)(B)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(ii)(A)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(ii)(B)(1)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(ii)(B)(2)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(ii)(B)(3)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(iii)(B)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(1)(iii)(C)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(2)",
+        "initial": [
+          {
+            "amount": 5,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 5,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(2)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(2)(i)(A)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(2)(ii)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)",
+        "initial": [
+          {
+            "amount": 600,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [
+          {
+            "amount": 600,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(3)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)(i)(A)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)(i)(B)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)(i)(C)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(h)(3)(ii)",
+        "initial": [
+          {
+            "amount": 5,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 5,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(4)",
+        "initial": [
+          {
+            "amount": 5000,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 5,
+            "unit": "years",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [
+          {
+            "amount": 5000,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 5,
+            "unit": "years",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "FIRST",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(h)(4)(ii)",
+        "initial": [
+          {
+            "amount": 5,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [
+          {
+            "amount": 5,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "205A-1",
+        "serialNumber": "30100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Model 205A-1 listed, all serials"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "212",
+        "serialNumber": "30600",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Bell 212 not listed in this AD"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "210",
+        "serialNumber": "21001",
+        "installedParts": [
+          {
+            "partNumber": "NAS577C9A",
+            "serialNumber": "",
+            "manufactureDate": ""
+          }
+        ],
+        "modifications": [
+          "ASB 210-21-15"
+        ]
+      },
+      "expected": "APPLIES",
+      "why": "applicability is model-only; nickel-alloy barrel nut or ASB embodiment does not remove the helicopter from scope (repetitive (h)(3)/(h)(4) still apply)"
+    }
+  ],
+  "notes": "(h)(1) 300 h TIS or 90 days after effective date, whichever first. (h)(2)/(h)(3)(ii)/(h)(4)(ii) torque checks 'after accumulating 1 hour TIS but not to exceed 5 hours TIS' after the preceding action, repeated (max three inspections) - recorded as 5 h LAST_DONE (1 h minimum not representable). (h)(3) initial is 600 h/12 months after applying torque stripes ((h)(2)(ii)), (h)(4) is 5,000 h/5 years after (h)(1) - both LAST_DONE. All listed before-further-flight items are conditional on findings/torque results (follow-on), so initial left empty. (h)(5) is an installation prohibition."
+}

@@ -1,0 +1,94 @@
+{
+  "frDoc": "2025-13596",
+  "adNumber": "2025-14-05",
+  "effectiveDate": "2025-08-25",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "ERJ 170-100 LR",
+      "ERJ 170-100 STD",
+      "ERJ 170-100 SE",
+      "ERJ 170-100 SU",
+      "ERJ 170-200 LR",
+      "ERJ 170-200 SU",
+      "ERJ 170-200 STD",
+      "ERJ 170-200 LL",
+      "ERJ 190-100 STD",
+      "ERJ 190-100 LR",
+      "ERJ 190-100 ECJ",
+      "ERJ 190-100 IGW",
+      "ERJ 190-200 STD",
+      "ERJ 190-200 LR",
+      "ERJ 190-200 IGW"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [
+      {
+        "kind": "ANAC_AD",
+        "id": "ANAC AD 2020-01-02R3"
+      }
+    ],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2020-12-12"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(h)(7)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ERJ 190-100 LR",
+        "serialNumber": "19000100",
+        "installedParts": [],
+        "modifications": [],
+        "effectivityConfirmations": {
+          "ANAC AD 2020-01-02R3": "in"
+        }
+      },
+      "expected": "APPLIES",
+      "why": "Listed model, effectivity confirmed in ANAC AD 2020-01-02R3"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ERJ 190-300 STD",
+        "serialNumber": "19020001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "ERJ 190-300 (E2) not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "ERJ 170-200 LL",
+        "serialNumber": "17000900",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NEEDS_REVIEW",
+      "why": "Listed model but airplanes are 'as identified in' ANAC AD 2020-01-02R3; no confirmation recorded"
+    }
+  ],
+  "notes": "Applicability narrowed by reference to ANAC AD 2020-01-02R3; all actions/times by reference. FAA exceptions: ANAC 28 Jan 2020 -> Aug 13, 2020; R1 date and ANAC effective date -> this AD's effective date; FC/FH thresholds counted since original (export) CofA except flagnoted items. Only FAA-stated time is (h)(7) repair before further flight (conditional on findings). Model names expanded from 'ERJ 170-100 LR, -100 STD...'."
+}

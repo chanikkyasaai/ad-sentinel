@@ -11,7 +11,7 @@ import { publishGlobal } from '@forge/realtime';
 export const QUEUE_KEY = 'ad-sentinel-jobs';
 export const REFRESH_CHANNEL = 'ad-sentinel-refresh';
 
-export type JobKind = 'install' | 'seed' | 'cleanup' | 'ingest' | 'publish' | 'sync' | 'backfill' | 'backfill-make';
+export type JobKind = 'install' | 'seed' | 'cleanup' | 'ingest' | 'publish' | 'sync' | 'backfill' | 'backfill-make' | 'llm-check' | 'llm-eval' | 'llm-all';
 
 export interface JobStatus {
   id: string;

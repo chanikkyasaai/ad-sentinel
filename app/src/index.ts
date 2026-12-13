@@ -18,6 +18,9 @@ import {
   ENGINE_VERSION, buildMatrix, cellDetail, cleanupSampleFleet, syncFromAssets, saveUserAsset, previewCsv, importCsv, previewHistory, importHistory, makeTerms, ensureCorpus, importStored, loadSampleFleet, publishRecords, recordDecision, today,
 } from './backend/service';
 import seedAds from './seed/ads.json';
+import evalAds from './eval/holdout4.json';
+import { crossCheck, saveCrossCheck, spentUsd, llmUsage, LLM_BUDGET_USD } from './backend/llm';
+import { appendEvalPage } from './backend/confluence';
 
 // ------------------------------------------------------------------ helpers
 
@@ -49,7 +52,7 @@ const num = (v: unknown): number | undefined => (v === '' || v === undefined || 
 const resolver = new Resolver();
 
 resolver.define('bootstrap', wrap('read', async (_p, ctx) => {
-  const kinds: JobKind[] = ['install', 'seed', 'cleanup', 'ingest', 'publish', 'sync', 'backfill'];
+  const kinds: JobKind[] = ['install', 'seed', 'cleanup', 'ingest', 'publish', 'sync', 'backfill', 'llm-eval', 'llm-all'];
   const [settings, admin, jobList, events, tour] = await Promise.all([getSettings(), isAdmin(), Promise.all(kinds.map((k) => latestJob(k))), recentEvents(15).catch(() => []), kvs.get(`tour:${ctx.accountId}`)]);
   const jobs = Object.fromEntries(kinds.map((k, i) => [k, jobList[i]]));
   return {
@@ -236,7 +239,7 @@ resolver.define('useSpace', wrap('admin', async (p) => {
 
 resolver.define('startJob', wrap('admin', async (p, ctx) => {
   const kind = str(p.kind, 20) as JobKind;
-  if (!['install', 'seed', 'cleanup', 'ingest', 'publish', 'sync', 'backfill'].includes(kind)) throw new Error('Unknown job');
+  if (!['install', 'seed', 'cleanup', 'ingest', 'publish', 'sync', 'backfill', 'llm-eval', 'llm-all'].includes(kind)) throw new Error('Unknown job');
   const prev = await latestJob(kind);
   if (prev && (prev.state === 'queued' || prev.state === 'running') && Date.now() - prev.startedAt < 15 * 60_000) return prev;
   if (kind === 'seed' && (await getSettings()).seeded) throw new Error('The sample fleet is already loaded. Remove it first to reload.');
@@ -244,6 +247,8 @@ resolver.define('startJob', wrap('admin', async (p, ctx) => {
 }));
 
 resolver.define('publishRecords', wrap('write', async (_p, ctx) => enqueue('publish', { actor: ctx.accountId ?? null, siteUrl: ctx.siteUrl ?? null })));
+
+resolver.define('llmUsage', wrap('admin', async () => llmUsage()));
 
 resolver.define('saveSettings', wrap('admin', async (p) => {
   const patch: Record<string, unknown> = {};
@@ -324,6 +329,7 @@ export async function jobConsumer(event: { body: { id: string; kind: JobKind; ac
   await setJob(id, { state: 'running' });
   try {
     let result: unknown;
+    if (kind !== 'install') await migrate(); // idempotent; new tables (e.g. llm_calls) exist before any job uses them
     if (kind === 'install') {
       await migrate();
       await ensureCorpus();
@@ -345,6 +351,39 @@ export async function jobConsumer(event: { body: { id: string; kind: JobKind; ac
       result = await publishRecords(siteUrl ?? undefined);
     } else if (kind === 'sync') {
       result = await syncFromAssets(actor ?? 'unknown');
+    } else if (kind === 'llm-check') {
+      // AI cross-check of compliance times for one AD (after import). Only the reconciled view is stored.
+      const n = String((event.body as { adNumber?: string }).adNumber ?? '');
+      const ad = await getAd(n);
+      if (ad) {
+        const a = analyseStored({ adNumber: ad.adNumber, frDocumentNumber: ad.frDoc, title: ad.title, effectiveDate: ad.effectiveDate, publicationDate: ad.publicationDate, sourceUrl: ad.sourceUrl, text: ad.text });
+        const c = await crossCheck(a.ad, a.plan.requirements, 'import');
+        await saveCrossCheck(n, c);
+        result = { adNumber: n, statuses: c.reconciled.map((r) => `${r.paragraph}:${r.status}`), error: c.error };
+      }
+    } else if (kind === 'llm-all') {
+      // Cross-check every stored AD that has directly stated compliance times and no AI reading yet.
+      let queued = 0;
+      for (const a of await listAds()) {
+        if (a.llm || !a.plan.requirements.some((r) => r.initial.length || r.repeat.length)) continue;
+        await enqueue('llm-check', { adNumber: a.adNumber });
+        queued++;
+      }
+      result = { queued };
+    } else if (kind === 'llm-eval') {
+      // Evaluation on the bundled held-out set (public AD texts); raw outputs go to a Confluence page for offline scoring.
+      const from = Number((event.body as { from?: number }).from ?? 0);
+      const batch = (evalAds as StoredAd[]).slice(from, from + 8);
+      const lines: string[] = [];
+      for (const s of batch) {
+        const a = analyseStored(s);
+        const c = await crossCheck(a.ad, a.plan.requirements, 'eval');
+        lines.push(JSON.stringify({ frDoc: s.frDocumentNumber, adNumber: s.adNumber, extraction: c.extraction ?? null, error: c.error ?? null }));
+      }
+      const st = await getSettings();
+      if (st.spaceId) await appendEvalPage(st.spaceId, lines);
+      if (from + 8 < (evalAds as StoredAd[]).length && (await spentUsd()) < LLM_BUDGET_USD) await enqueue('llm-eval', { actor, from: from + 8 });
+      result = { from, done: batch.length, usage: await llmUsage() };
     } else if (kind === 'backfill') {
       // Fan out: one job per manufacturer keeps each run inside the 900 s budget and polite to the Federal Register.
       const terms = makeTerms(await listAssets());

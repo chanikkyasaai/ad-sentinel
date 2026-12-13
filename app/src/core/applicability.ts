@@ -145,7 +145,8 @@ export function expandModelList(list: string): { models: string[]; notes: string
     }
     // "900" after "737-800" (missing dash in source) -> "737-900"; "747SP" stays.
     const base = lastFull.includes('-') ? lastFull.slice(0, lastFull.lastIndexOf('-')) : '';
-    if (/^\d{1,3}[A-Z]{0,3}$/.test(tok) && base && !tok.startsWith(base) && /-\d/.test(lastFull)) {
+    const lastSuffix = lastFull.includes('-') ? lastFull.slice(lastFull.lastIndexOf('-') + 1) : '';
+    if (/^\d{2,3}$/.test(tok) && base && !tok.startsWith(base) && /^\d+$/.test(lastSuffix) && lastSuffix.length === tok.length) {
       notes.push(`"${tok}" interpreted as suffix of ${base}`);
       out.push(`${base}-${tok}`);
       continue;
@@ -334,7 +335,7 @@ function clean(x: string): string {
 }
 
 /** Part-number token; "X" runs are wildcards ("2057-11XXXXXX"). */
-const PN_TOKEN = '(?:P\\/N\\s+)?[A-Z0-9][A-Z0-9\\-./]*[A-Z0-9](?:\\s*\\((?:[^()]|\\([^()]*\\))*\\))?';
+const PN_TOKEN = '(?:P\\/N\\s+)?[A-Z0-9][A-Z0-9\\-./]*(?:[A-Z0-9]|\\(\\s*\\))(?:\\s*\\((?:[^()]|\\([^()]*\\))*\\))?';
 
 export function extractPartNumbers(text: string, from = 0): { pns: string[]; start: number; end: number } | null {
   const re = /\b(?:part numbers?(?:\s*\(P\/Ns?\))?|P\/Ns?)\s+/gi;
@@ -346,12 +347,22 @@ export function extractPartNumbers(text: string, from = 0): { pns: string[]; sta
   const lm = after.match(listRe);
   if (!lm) return null;
   const pns = lm[1]
+    .replace(/\(\s*\)/g, '*')                       // "011-02571-0( )" = any dash number -> wildcard
     .replace(/\((?:[^()]|\([^()]*\))*\)/g, '')
     .split(/\s*,\s*(?:and |or )?|\s+(?:and|or)\s+/)
     .map((x) => x.replace(/^P\/N\s+/i, '').trim())
+    .flatMap(expandSlashSuffixes)
     .filter((x) => /\d/.test(x));
   if (!pns.length) return null;
   return { pns, start: m.index, end: m.index + m[0].length + lm[1].length };
+}
+
+/** "369H7531-9/-11/-13" -> 369H7531-9, 369H7531-11, 369H7531-13 (a "/-" introduces another dash number). */
+export function expandSlashSuffixes(pn: string): string[] {
+  if (!/\/-/.test(pn)) return [pn];
+  const [first, ...rest] = pn.split('/');
+  const base = first.includes('-') ? first.slice(0, first.lastIndexOf('-')) : first;
+  return [first, ...rest.map((r) => (r.startsWith('-') ? base + r : r))];
 }
 
 /** Part numbers listed in a P/N table (uses the column whose header is "P/N"). */
@@ -569,6 +580,12 @@ export function parseApplicability(ad: AdDocument): ApplicabilityRule {
   const base = para.span.start;
   const body = para.body;
   rule.references = findReferences(body, base);
+  // The subject of paragraph (c) outranks a truncated title: "applies to the McCauley ... governors".
+  const subject = body.match(/applies to (.{0,160}?)\b(governors?|magnetos?|seats?|altimeters?|transponders?|autopilots?|pumps?|valves?|actuators?|batteries|emergency locator transmitters?|fire extinguishers?|hoses?|cylinders?|turbochargers?|wheels?|brakes?|airplanes|helicopters|engines|propellers|gliders|balloons)\b/i);
+  if (subject && /^(?:governor|magneto|seat|altimeter|transponder|autopilot|pump|valve|actuator|batter|emergency|fire|hose|cylinder|turbocharger|wheel|brake)/i.test(subject[2]) && !/\b(?:airplanes|helicopters|engines)\b/i.test(subject[1])) {
+    rule.productType = 'appliance';
+    rule.notes.push(`Product type from paragraph (c): ${subject[2]}`);
+  }
 
   const clauses = splitClauses(body);
   const aliasNotes: { from: string; to: string }[] = [];

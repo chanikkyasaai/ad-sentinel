@@ -25,6 +25,9 @@ export async function createSpace(): Promise<{ id: string; key: string }> {
     method: 'POST', headers: JSON_HEADERS,
     body: JSON.stringify({ key: SPACE_KEY, name: 'AD Sentinel Records', description: { plain: { value: 'Airworthiness directive status records maintained by AD Sentinel (14 CFR 91.417(a)(2)(v)).', representation: 'plain' } } }),
   });
+  if (res.status === 404 || (res.status === 401 && !(await api.asApp().requestConfluence(route`/wiki/api/v2/spaces?limit=1`, { headers: JSON_HEADERS })).ok)) {
+    throw new Error('Confluence is not available on this site. Add Confluence (Free works) and run this step again; everything else in AD Sentinel works without it.');
+  }
   if (!res.ok) throw new Error(`Could not create Confluence space ${SPACE_KEY} (${res.status}): ${(await res.text()).slice(0, 200)}`);
   const s = (await res.json()) as { id: number; key: string };
   const found = await findSpace(s.key);
@@ -123,4 +126,18 @@ export async function deleteRecordPages(spaceId: string, tails: string[]): Promi
     }
   }
   return n;
+}
+
+/** Append raw AI cross-check evaluation lines (public AD data) to an evaluation page in the ADS space. */
+export async function appendEvalPage(spaceId: string, lines: string[]): Promise<void> {
+  const title = 'AD Sentinel AI cross-check evaluation (raw)';
+  const find = await api.asApp().requestConfluence(route`/wiki/api/v2/spaces/${spaceId}/pages?title=${title}&body-format=storage`, { headers: JSON_HEADERS });
+  const existing = find.ok ? ((await find.json()) as { results: { id: string; version: { number: number }; body?: { storage?: { value: string } } }[] }).results[0] : undefined;
+  const block = lines.map((l) => `<p>${esc(l)}</p>`).join('');
+  if (!existing) {
+    await api.asApp().requestConfluence(route`/wiki/api/v2/pages`, { method: 'POST', headers: JSON_HEADERS, body: JSON.stringify({ spaceId, status: 'current', title, body: { representation: 'storage', value: block } }) });
+    return;
+  }
+  const prev = existing.body?.storage?.value ?? '';
+  await api.asApp().requestConfluence(route`/wiki/api/v2/pages/${existing.id}`, { method: 'PUT', headers: JSON_HEADERS, body: JSON.stringify({ id: existing.id, status: 'current', title, body: { representation: 'storage', value: prev + block }, version: { number: existing.version.number + 1 } }) });
 }

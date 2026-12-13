@@ -19,7 +19,7 @@ Remove everything with **Setup → Remove sample data** (sample aircraft, their 
 | **Deterministic AD engine** (`app/src/core`, pure TypeScript, no Forge imports) | Federal Register text → paragraphs → applicability rule: models (with "-700, -800" suffix expansion, Lycoming-style model tables, designation aliases), serial ranges/lists/exclusions, installed part numbers (with `XXXX` wildcards and part-serial ranges), modification/SB/STC conditions, manufacture/delivery/certificate dates, model carve-outs, and **by-reference** applicability (EASA, Transport Canada, ANAC ADs; Boeing Requirements Bulletins; ATR/Textron SBs). |
 | **Never silently drops** | Restrictive wording the engine does not model is surfaced as "Needs decision" with the exact text. Unknown asset data (e.g. no parts list) → Needs decision. An operator decision (who/when in the audit log) can resolve a review; it never overrides a definite machine verdict (a sign-off of "not applicable" is only offered for Needs-review items; a conflicting record shows as a conflict to resolve). Review cells say *why*: "Needs decision" vs "Needs due point". |
 | **Compliance-time engine** | FH / cycles / calendar terms, since-new thresholds vs "after the effective date", "whichever occurs first/later", repeat intervals ("thereafter at intervals not to exceed"), before-further-flight, by-reference compliance times (planner enters the due point from the referenced document), supersedure carry-over of prior compliance. Due dates are projected from each aircraft's utilisation. |
-| **Golden set** | 116 real ADs labelled blind to the parser: 62 development + 54 held-out in three batches. See [Accuracy](#accuracy). |
+| **Golden set** | 190 real ADs labelled blind to the parser: 62 development + 128 held-out in four batches. See [Accuracy](#accuracy). |
 
 ## Forge surfaces
 - **Jira global page** — workload tiles (applicable ADs found with cited text, overdue, due in 30/90 days, needing a decision, needing a due point), Fleet × AD matrix, filters, drill-down (highlighted paragraph (c), evaluation trace, due-date maths, referenced documents with live EASA record lookup), AD import, fleet, activity/audit, setup, first-run tour.
@@ -40,7 +40,7 @@ Forge SQL + Assets ─▶ evaluate × fleet ─▶ matrix cells ─▶ UI Kit gl
                                                    └─▶ Rovo actions = rovo:mcp tools
 scheduledTrigger (hourly) ─▶ queue ─▶ new AD affects fleet? ─▶ event + Realtime ping ─▶ banner
 ```
-No external backend, no API keys, no LLM calls of our own. Egress only to two public government sources (declared in the manifest). Because of that egress the app is **not** eligible for the "Runs on Atlassian" badge, and we do not claim it.
+No external backend, no API keys. The only model calls are the optional AI cross-check through **Forge LLMs** (Claude, hosted by Atlassian; off unless the `ADS_LLM` environment variable is `on`; every call logged with tokens in Forge SQL; $10 budget cap). Egress only to public government sources (federalregister.gov, govinfo.gov, ad.easa.europa.eu; declared in the manifest). Because of that egress the app is **not** eligible for the "Runs on Atlassian" badge, and we do not claim it.
 
 ## Accuracy
 Labels were written by independent labelling agents that never saw the parser (guide: `data/golden/LABELING_GUIDE.md`), three test assets per AD (in scope, out of scope, edge case). They are **AI-produced, not certified by an A&P/IA**; disagreements were adjudicated against the AD text. Reproduce: `cd app && npm run golden` (and `npx tsx scripts/golden-report.ts --holdout`).
@@ -53,11 +53,26 @@ Labels were written by independent labelling agents that never saw the parser (g
 | Held-out 2 (24 ADs incl. 8 GA) — first run | 24 | 67/72 | 3 | 2 | 8/11 | — |
 | Held-out 2 — now | 24 | 70/72 (97.2%) | 0 | 2 | 8/11 | 8/10 |
 | Held-out 3 (12 never-surveyed 2022–24 GA ADs) — first run | 12 | 25/36 (69.4%) | 4 | 7 | 9/12 | 1/4 |
-| Held-out 3 — now | 12 | 28/36 (77.8%) | 0 | 8 | 9/12 | 1/4 |
+| Held-out 3 — now | 12 | 27/36 (75.0%) | 0 | 9 | 9/12 | 1/4 |
+| Held-out 4 (74 never-seen ADs: rotorcraft, engines, propellers/governors, appliances, GA) — first run | 74 | 187/222 (84.2%) | 10 | 25 | 33/48 | 24/33 |
+| Held-out 4 — now (systematic fixes, below) | 74 | 193/222 (86.9%) | 0 | 27 | 33/48 | 24/33 |
 
-Held-out compliance extraction combined (now): initial terms 19/27, repeat intervals 10/18 — still the weakest part, which is why an unparsed or uncertain time shows **Needs due point**, never "Open – not due".
+### AI cross-check of due times (Forge LLMs) — measured on data not tuned on
+The parser stays the authority. Claude reads the compliance paragraphs and must return, for each requirement, the **exact quoted span** for every time it reports. A deterministic verifier (`app/src/core/llmVerify.ts`) rejects any term whose quote is not found verbatim in the AD or whose number/unit is not in the quote. Then: same terms as the parser → *AGREE*; anything else (different terms, AI found nothing, quote rejected) → the cell shows **Needs due point** with both readings. The AI never sets a due date.
 
-\*Unsafe = engine said *Not applicable* where the label said Applies/Needs decision, or *Applies* where the label said Needs decision. First-run outputs are kept verbatim (`data/golden/holdout-first-run.txt`, `holdout2-first-run.txt`). Held-out misses and their general fixes: model `SA226-T(B)` (attached parenthetical stripped); title "Safran Helicopter Engines" classified as a helicopter AD (now: last product noun wins); a restrictive "Note to paragraph (c)" treated as informational (now: narrowing notes force review). Compliance-time extraction is the weaker part (initial terms 21/24 dev, 19/27 held-out; repeat intervals 4/4 dev, 10/18 held-out): any AD whose times are not cleanly parsed shows **Needs due point**, never "Airworthy". The development set over-samples hard cases (serial ranges, part numbers, by-reference); the held-out set is a random draw of recent ADs.
+Held-out 4 compliance labels (49 ADs with stated times, 89 labelled requirements; the cross-check prompt and verifier were frozen before scoring, `app/scripts/score-llm.ts`, output `data/llm-eval/holdout4-run1-score.txt`):
+
+| | Parser only | Parser + AI cross-check |
+|---|---|---|
+| Wrong due point shown as trustworthy | **13** | **3** (AI agreed with a wrong reading: 2022-10952 (g)(3), 2024-22908 (h)(3)(ii), 2024-26919 (g)(1)) |
+| Correct due point shown as trustworthy | 65 | 55 (10 correct readings now ask for a due point — false alarms) |
+| Requirement not extracted at all | 11 | 11 (always Needs due point) |
+
+The AI reading alone was correct on 76/89 with verified quotes; 13 quotes were rejected by the verifier. Cost of the two evaluation runs: 146 calls, at most $1.55 (upper-bound pricing). The three remaining wrong-and-agreed cases are reported, not tuned on.
+
+Held-out compliance extraction combined (now): initial terms 52/75, repeat intervals 34/51 — still the weakest part, which is why an unparsed or uncertain time shows **Needs due point**, never "Open – not due".
+
+\*Unsafe = engine said *Not applicable* where the label said Applies/Needs decision, or *Applies* where the label said Needs decision. First-run outputs are kept verbatim (`data/golden/holdout-first-run.txt`, `holdout2-first-run.txt`). Held-out misses and their general fixes: model `SA226-T(B)` (attached parenthetical stripped); title "Safran Helicopter Engines" classified as a helicopter AD (now: last product noun wins); a restrictive "Note to paragraph (c)" treated as informational (now: narrowing notes force review). Held-out 4's ten unsafe cases came from six systematic causes, each fixed generally: a missing-dash heuristic merging full designations ("205A-1, 205B" → "205A-205B"); alternative part lists treated as AND ("P/N A; or P/N B installed"); slash-suffix P/Ns ("369H7531-9/-11/-13"); part-number families ("011-02571-0( )"); product type taken from a truncated title instead of paragraph (c) ("governors"); and an exclusion with the same P/N as the inclusion (hose material) — now always "Needs decision". Compliance-time extraction is the weaker part (initial terms 21/24 dev, 19/27 held-out; repeat intervals 4/4 dev, 10/18 held-out): any AD whose times are not cleanly parsed shows **Needs due point**, never "Airworthy". The development set over-samples hard cases (serial ranges, part numbers, by-reference); the held-out set is a random draw of recent ADs.
 
 ## Security and permissions
 - Every resolver checks the caller with `asUser()` before any `asApp()`/SQL access (Browse projects to read; Create+Edit in the compliance project to write; Jira admin for setup/seed/cleanup; Edit issue for sign-off). Identity comes from the Forge context, never the payload. Errors are returned as data.

@@ -1,0 +1,63 @@
+{
+  "frDoc": "2024-24365",
+  "adNumber": "2024-19-05",
+  "effectiveDate": "2024-11-26",
+  "productType": "engine",
+  "applicability": {
+    "models": [
+      "Makila 1A",
+      "Makila 1A1",
+      "Makila 1A2"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "Makila 1A1",
+        "serialNumber": "1234",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "Makila 1A1 listed, no narrowing in (c)"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "Arriel 2D",
+        "serialNumber": "50001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Arriel not listed"
+    },
+    {
+      "asset": {
+        "kind": "engine",
+        "model": "Makila 1K2",
+        "serialNumber": "2001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Makila 1K2 is not a listed model"
+    }
+  ],
+  "notes": "All actions and compliance times by reference to EASA AD 2023-0218 (compliance.byReference=true, no FAA-stated times). (c) applies to all Makila 1A/1A1/1A2 engines; affected critical parts are defined in the EASA AD, but not as an applicability narrowing, so applicability byReference left empty."
+}

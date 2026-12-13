@@ -1,0 +1,65 @@
+{
+  "frDoc": "2025-17387",
+  "adNumber": "2025-18-01",
+  "effectiveDate": "2025-09-25",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "A109E",
+      "A109S",
+      "AW109SP",
+      "A119",
+      "AW119 MKII"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A109S",
+        "serialNumber": "22100",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "A109S listed, all serial numbers"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "AW139",
+        "serialNumber": "31001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "AW139 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "A109LUH",
+        "serialNumber": "13800",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "A109LUH appears in the EASA AD group definition but is not listed in FAA paragraph (c)"
+    }
+  ],
+  "notes": "All actions/compliance times by reference to EASA AD 2025-0131 (FH read as hours TIS); no FAA-stated times. (h)(6) EASA 2,400 FH swashplate reinstallation only an optional terminating action. Issued as final rule with request for comments; special flight permits prohibited."
+}

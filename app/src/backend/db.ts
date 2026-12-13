@@ -1,4 +1,5 @@
 import { sql, migrationRunner } from '@forge/sql';
+import { LLM_MIGRATION, LLM_RESULT_MIGRATION } from './llm';
 import { kvs, WhereConditions } from '@forge/kvs';
 import {
   analyseStored, type AnalysedAd, type ApplicabilityRule, type Asset, type CompliancePlan, type ComplianceRecord, type StoredAd,
@@ -66,7 +67,7 @@ const MIGRATIONS: [string, string][] = [
 
 export async function migrate(): Promise<void> {
   let r = migrationRunner;
-  for (const [name, stmt] of MIGRATIONS) r = r.enqueue(name, stmt);
+  for (const [name, stmt] of [...MIGRATIONS, LLM_MIGRATION, LLM_RESULT_MIGRATION]) r = r.enqueue(name, stmt);
   await r.run();
 }
 
@@ -142,12 +143,14 @@ export async function wipeKvs(): Promise<number> {
 
 interface AdRow {
   ad_number: string; fr_doc: string | null; title: string; publication_date: string | null; effective_date: string | null;
-  source_url: string | null; source: string; body?: string; rule_json: string; plan_json: string; imported_at: number;
+  source_url: string | null; source: string; body?: string; rule_json: string; plan_json: string; imported_at: number; llm_json?: string | null;
 }
 
 export interface AdSummary {
   adNumber: string; frDoc?: string; title: string; publicationDate?: string; effectiveDate?: string; sourceUrl?: string; source: string; importedAt: number;
   rule: ApplicabilityRule; plan: CompliancePlan;
+  /** Constrained LLM cross-check result (reconciled with the parser), if run. */
+  llm?: { reconciled: { paragraph: string; status: string; llm?: { initial: { amount: number; unit: string; quote: string }[]; repeat: { amount: number; unit: string; quote: string }[] }; parser?: { initial: string[]; repeat: string[] } }[]; model?: string; error?: string };
 }
 
 export async function upsertAd(s: StoredAd, source: 'seed' | 'api' | 'manual'): Promise<AnalysedAd> {
@@ -196,12 +199,12 @@ function rowToSummary(r: AdRow): AdSummary {
   return {
     adNumber: r.ad_number, frDoc: r.fr_doc ?? undefined, title: r.title, publicationDate: r.publication_date ?? undefined,
     effectiveDate: r.effective_date ?? undefined, sourceUrl: r.source_url ?? undefined, source: r.source, importedAt: Number(r.imported_at),
-    rule: JSON.parse(r.rule_json), plan: JSON.parse(r.plan_json),
+    rule: JSON.parse(r.rule_json), plan: JSON.parse(r.plan_json), llm: r.llm_json ? JSON.parse(r.llm_json) : undefined,
   };
 }
 
 export async function listAds(): Promise<AdSummary[]> {
-  const r = await sql.prepare<AdRow>('SELECT ad_number, fr_doc, title, publication_date, effective_date, source_url, source, rule_json, plan_json, imported_at FROM ads ORDER BY publication_date DESC').execute();
+  const r = await sql.prepare<AdRow>('SELECT ad_number, fr_doc, title, publication_date, effective_date, source_url, source, rule_json, plan_json, imported_at, llm_json FROM ads ORDER BY publication_date DESC').execute();
   return r.rows.map(rowToSummary);
 }
 

@@ -38,3 +38,11 @@ describe('golden held-out set 3', () => {
   it('has 12 ADs', () => expect(r.ads).toBe(12));
   it('no unsafe verdicts', () => expect(r.unsafeMisses).toBe(0));
 });
+
+// Held-out batch 4 (74 never-seen ADs: rotorcraft, engines, propellers/governors, appliances, GA). First run kept verbatim
+// in data/golden/holdout4-first-run.txt (187/222, 10 unsafe); systematic fixes followed (see README Accuracy).
+describe('golden held-out set 4', () => {
+  const r = runGolden('holdout4');
+  it('has 74 ADs', () => expect(r.ads).toBe(74));
+  it('no unsafe verdicts', () => expect(r.unsafeMisses).toBe(0));
+});

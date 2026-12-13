@@ -23,7 +23,7 @@ interface Cell { adNumber: string; assetId: string; tail?: string; verdict: Verd
 interface Workload { applicable: number; applicableAds: number; needsDecision: number; needsDuePoint: number; overdue: number; due30: number; due90: number; complied: number }
 interface Matrix { today: string; ads: MatrixAd[]; assets: MatrixAsset[]; cells: Cell[]; totals: Record<string, number>; adCount: number; fleetSource?: string; dueSoonDays: number; pairs?: number; autoDecided?: number; workload?: Workload; evalMs?: number }
 
-const JOB_LABEL: Record<string, string> = { install: 'Preparing the AD corpus', seed: 'Loading the sample fleet', cleanup: 'Removing sample data', ingest: 'Checking the Federal Register', publish: 'Publishing Confluence records', sync: 'Syncing from Assets', backfill: 'Backfilling ADs for your fleet' };
+const JOB_LABEL: Record<string, string> = { install: 'Preparing the AD corpus', seed: 'Loading the sample fleet', cleanup: 'Removing sample data', ingest: 'Checking the Federal Register', publish: 'Publishing Confluence records', sync: 'Syncing from Assets', backfill: 'Backfilling ADs for your fleet', 'llm-eval': 'AI cross-check evaluation', 'llm-all': 'AI cross-check of all ADs' };
 
 function jobSummary(kind: string, r: any): string {
   if (!r) return 'Finished.';
@@ -31,7 +31,9 @@ function jobSummary(kind: string, r: any): string {
   if (kind === 'cleanup') return `Removed ${r.assets} sample items, ${r.assetsObjects} Assets objects, ${r.issues} work items${r.issuesFailed ? ` (${r.issuesFailed} could not be deleted)` : ''}, ${r.pages} record pages.`;
   if (kind === 'publish') return `${r.pages} AD status record pages published in Confluence.`;
   if (kind === 'sync') return `${r.updated} items updated, ${r.added} added from Assets.`;
+  if (kind === 'llm-eval') return 'Batch from ' + r.from + ': ' + r.done + ' ADs cross-checked; ' + (r.usage?.calls ?? 0) + ' AI calls so far (at most $' + (r.usage?.usdUpper ?? 0).toFixed(2) + ' of $' + (r.usage?.budgetUsd ?? 10) + ').';
   if (kind === 'backfill') return `Backfill started for ${r.makes?.length ?? 0} manufacturers (${(r.makes ?? []).join(', ')}); new ADs appear as they are imported (see Activity).`;
+  if (kind === 'llm-all') return `${r.queued} ADs queued for the AI cross-check; results appear in each AD's due point as they finish.`;
   return 'Finished.';
 }
 
@@ -137,7 +139,7 @@ function App() {
             <Tab>Setup</Tab>
           </TabList>
           <TabPanel>
-            <MatrixView matrix={matrix} boot={boot} onOpen={(adNumber, tail) => setCellOpen({ adNumber, tail })} onSeed={() => startJob('seed')} busy={busy} />
+            <MatrixView matrix={matrix} boot={boot} onOpen={(adNumber, tail) => setCellOpen({ adNumber, tail })} onSeed={() => startJob('seed')} busy={busy} onReview={() => { const q = decisionQueue(matrix); if (q[0]) setCellOpen(q[0]); }} />
           </TabPanel>
           <TabPanel>
             <AdsView matrix={matrix} onImported={refresh} onOpen={(adNumber, tail) => { setCellOpen({ adNumber, tail }); }} />
@@ -154,7 +156,8 @@ function App() {
         </Tabs>
       </Stack>
       <ModalTransition>
-        {cellOpen && matrix ? <CellModal matrix={matrix} adNumber={cellOpen.adNumber} tail={cellOpen.tail} siteUrl={boot.siteUrl} onClose={() => setCellOpen(null)} onChanged={refresh} /> : null}
+        {cellOpen && matrix ? <CellModal key={`${cellOpen.adNumber}|${cellOpen.tail}`} matrix={matrix} adNumber={cellOpen.adNumber} tail={cellOpen.tail} siteUrl={boot.siteUrl} onClose={() => setCellOpen(null)} onChanged={refresh}
+          onNext={(() => { const q = decisionQueue(matrix); const i = q.findIndex((x) => x.adNumber === cellOpen.adNumber && x.tail === cellOpen.tail); const n = q[i + 1] ?? (i < 0 ? q[0] : undefined); return n ? () => setCellOpen(n) : undefined; })()} queueLeft={decisionQueue(matrix).length} /> : null}
       </ModalTransition>
     </Box>
   );
@@ -202,7 +205,18 @@ function Tour({ boot, matrix, onDismiss, onSeed, onTab }: { boot: Bootstrap; mat
 
 // ------------------------------------------------------------------ matrix
 
-function MatrixView({ matrix, boot, onOpen, onSeed, busy }: { matrix: Matrix | null; boot: Bootstrap; onOpen: (ad: string, tail: string) => void; onSeed: () => void; busy: boolean }) {
+/** Needs-decision cells, most recent AD first: the planner's review queue. */
+function decisionQueue(m: Matrix | null): { adNumber: string; tail: string }[] {
+  if (!m) return [];
+  const seen = new Set<string>();
+  const pub = new Map(m.ads.map((a) => [a.adNumber, a.publicationDate ?? '']));
+  return m.cells.filter((c) => c.status === 'REVIEW' && c.reviewKind !== 'DUE_POINT' && c.tail)
+    .sort((a, b) => (pub.get(b.adNumber) ?? '').localeCompare(pub.get(a.adNumber) ?? ''))
+    .map((c) => ({ adNumber: c.adNumber, tail: c.tail! }))
+    .filter((x) => { const k = `${x.adNumber}|${x.tail}`; if (seen.has(k)) return false; seen.add(k); return true; });
+}
+
+function MatrixView({ matrix, boot, onOpen, onSeed, busy, onReview }: { matrix: Matrix | null; boot: Bootstrap; onOpen: (ad: string, tail: string) => void; onSeed: () => void; busy: boolean; onReview: () => void }) {
   const [statusFilter, setStatusFilter] = useState<string[]>([]);
   const [tailFilter, setTailFilter] = useState<string[]>([]);
   const [q, setQ] = useState('');
@@ -260,14 +274,14 @@ function MatrixView({ matrix, boot, onOpen, onSeed, busy }: { matrix: Matrix | n
           <Card><Stack space="space.0"><Text size="small">Overdue</Text><Heading size="medium">{String(matrix.workload.overdue)}</Heading><Text size="small">fix first</Text></Stack></Card>
           <Card><Stack space="space.0"><Text size="small">Due in 30 / 90 days</Text><Heading size="medium">{`${matrix.workload.due30} / ${matrix.workload.due90}`}</Heading><Text size="small">projected from utilisation</Text></Stack></Card>
           <Card><Stack space="space.0"><Text size="small">Need your decision</Text><Heading size="medium">{String(matrix.workload.needsDecision)}</Heading><Text size="small">by-reference or unmodelled wording</Text></Stack></Card>
-          <Card><Stack space="space.0"><Text size="small">Need a due point</Text><Heading size="medium">{String(matrix.workload.needsDuePoint)}</Heading><Text size="small">times in a referenced document</Text></Stack></Card>
+          <Card><Stack space="space.0"><Text size="small">Need a due point</Text><Heading size="medium">{String(matrix.workload.needsDuePoint)}</Heading><Text size="small">times unclear, disputed or by reference</Text></Stack></Card>
           <Card><Stack space="space.0"><Text size="small">Checked</Text><Heading size="medium">{`${matrix.adCount} ADs`}</Heading><Text size="small">{`× ${matrix.assets.length} items in ${((matrix.evalMs ?? 0) / 1000).toFixed(1)} s`}</Text></Stack></Card>
         </Inline>
       ) : null}
       <Inline space="space.100" shouldWrap>
         {totals.map(([s, n]) => <Inline key={s} space="space.050" alignBlock="center"><StatusLozenge status={s} /><Badge>{n}</Badge></Inline>)}
       </Inline>
-      <Inline space="space.100" alignBlock="center"><Heading size="small">Fleet compliance</Heading><Button spacing="compact" appearance="subtle" onClick={() => setLegend(!legend)}>{legend ? 'Hide legend' : 'What do the cells mean?'}</Button></Inline>
+      <Inline space="space.100" alignBlock="center"><Heading size="small">Fleet compliance</Heading>{decisionQueue(matrix).length ? <Button appearance="primary" spacing="compact" onClick={onReview}>{`Review decisions (${decisionQueue(matrix).length})`}</Button> : null}<Button spacing="compact" appearance="subtle" onClick={() => setLegend(!legend)}>{legend ? 'Hide legend' : 'What do the cells mean?'}</Button></Inline>
       {legend ? <Text size="small">Cells: Overdue · Due soon · Decision = needs an applicability decision (e.g. defined by an EASA AD or a service bulletin; the safety default, never a silent "not applicable") · Due point = applies, enter the due point from the referenced document · Open = not yet due · Complied. — = not applicable.</Text> : null}
       {pages > 1 ? (
         <Inline space="space.100" alignBlock="center">
@@ -319,7 +333,7 @@ interface Detail {
   asset: { id: string; kind: string; tail?: string; model: string; serialNumber: string; make: string; effectivityConfirmations?: Record<string, string>; utilisation?: { hoursTotal: number; cyclesTotal: number; hoursPerDay: number; cyclesPerDay: number; asOf: string } };
 }
 
-function CellModal({ matrix, adNumber, tail, siteUrl, onClose, onChanged }: { matrix: Matrix; adNumber: string; tail: string; siteUrl?: string; onClose: () => void; onChanged: () => Promise<void> }) {
+function CellModal({ matrix, adNumber, tail, siteUrl, onClose, onChanged, onNext, queueLeft }: { matrix: Matrix; adNumber: string; tail: string; siteUrl?: string; onClose: () => void; onChanged: () => Promise<void>; onNext?: () => void; queueLeft?: number }) {
   const cells = matrix.cells.filter((c) => c.adNumber === adNumber && c.tail === tail);
   const [assetId, setAssetId] = useState(cells.find((c) => c.status !== 'NOT_APPLICABLE')?.assetId ?? cells[0]?.assetId);
   const [d, setD] = useState<Detail | null>(null);
@@ -475,6 +489,7 @@ function CellModal({ matrix, adNumber, tail, siteUrl, onClose, onChanged }: { ma
           <LoadingButton appearance="primary" isLoading={busy} onClick={async () => { const r = await act('createWorkItem', { adNumber, assetId }); if (r) await load(); }}>{d.record?.state === 'COMPLIED' ? 'Create next recurring work item' : 'Create compliance work item'}</LoadingButton>
         ) : null}
         {d && d.verdict.verdict === 'NEEDS_REVIEW' && !d.record?.issueKey ? <Text size="small">Record the applicability decision first.</Text> : null}
+        {onNext ? <Button onClick={onNext}>{`Next decision → (${queueLeft ?? 0} waiting)`}</Button> : null}
         <Button appearance="subtle" onClick={onClose}>Close</Button>
       </ModalFooter>
     </Modal>
@@ -762,6 +777,7 @@ function SetupView({ boot, onChanged, startJob }: { boot: Bootstrap; onChanged: 
   const [spaceKey, setSpaceKey] = useState('');
   const [confirmWipe, setConfirmWipe] = useState(false);
   const [confirmClean, setConfirmClean] = useState(false);
+  const [llm, setLlm] = useState<any>(null);
   const load = useCallback(async () => { const r = await call<any>('setupStatus'); if (r.ok) setSt(r.data); else setErr(r.error ?? null); }, []);
   useEffect(() => { if (boot.isAdmin) void load(); }, [boot.isAdmin, load]);
   if (!boot.isAdmin) return <SectionMessage appearance="information" title="Administrators only"><Text>Setup is available to Jira administrators. Everyone with project access can use the matrix, import ADs and create work items.</Text></SectionMessage>;
@@ -815,6 +831,16 @@ function SetupView({ boot, onChanged, startJob }: { boot: Bootstrap; onChanged: 
                 <Toggle id="cc" isChecked={confirmClean} onChange={() => setConfirmClean(!confirmClean)} /><Label labelFor="cc">Confirm</Label>
               </Inline>
               <Text size="small">Remove sample data deletes only sample data: the sample aircraft (and their Assets objects), their records, the work items linked to them and their AD status record pages. Aircraft you added or imported, and their work items and pages, are kept.</Text>
+            </Stack>
+          </Card>
+          <Card>
+            <Stack space="space.100">
+              <Heading size="small">AI cross-check of compliance times</Heading>
+              <Text size="small">Each imported AD's compliance times are re-read by a Forge LLM (Claude) that must quote the exact AD sentence; code verifies every quote and number. Agreement confirms the due point; disagreement shows "Needs due point" with both readings. The AI never sets a date on its own.</Text>
+              <Inline space="space.100"><LoadingButton isLoading={busy === 'llm'} onClick={async () => { setBusy('llm'); const r = await call<any>('llmUsage'); setBusy(null); setErr(r.ok ? null : r.error ?? null); if (r.ok) setLlm(r.data); }}>Show AI usage</LoadingButton>
+                <LoadingButton isLoading={busy === 'all'} onClick={async () => { setBusy('all'); await startJob('llm-all'); setBusy(null); }}>Cross-check all ADs</LoadingButton>
+                <LoadingButton isLoading={busy === 'eval'} onClick={async () => { setBusy('eval'); await startJob('llm-eval'); setBusy(null); }}>Run held-out evaluation</LoadingButton></Inline>
+              {llm ? <Text size="small">{`${llm.calls} calls · ${llm.inputTokens} in / ${llm.outputTokens} out tokens · ${llm.credits.toFixed(2)} credits · at most $${llm.usdUpper.toFixed(2)} of $${llm.budgetUsd} budget`}</Text> : null}
             </Stack>
           </Card>
           <Card>

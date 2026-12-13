@@ -1,0 +1,31 @@
+{
+  "frDoc": "2025-17026",
+  "adNumber": "2025-17-11",
+  "effectiveDate": "2025-10-10",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["369","369A","369D","369E","369F","369FF","369H","369HE","369HM","369HS","500N","600N"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": ["369A7505-7","369A7505-8","369A7505-14","369A7505-15","369N2640-1","369N2640-2"],
+    "byReference": [],
+    "otherConditions": ["tail rotor pedal support bracket P/N 369A7505-7, -8, -14, -15, 369N2640-1 or -2 installed"]
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(g)(1)", "initial": [{"amount":25,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [{"amount":100,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(1)(i)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(1)(ii)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(2)", "initial": [{"amount":50,"unit":"hours","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [{"amount":300,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(g)(2)(i)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(g)(2)(ii)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"369A","serialNumber":"0250","installedParts":[{"partNumber":"369A7505-8","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "Model 369A (Army OH-6A) listed with magnesium bracket P/N 369A7505-8 installed" },
+    { "asset": {"kind":"aircraft","model":"MD900","serialNumber":"900-00150","installedParts":[{"partNumber":"369N2640-1","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "MD900 not listed" },
+    { "asset": {"kind":"aircraft","model":"500N","serialNumber":"LN050","installedParts":[{"partNumber":"369N2640-2","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "replacement-design bracket 369N2640-2 is itself listed in (c), so still in scope" }
+  ],
+  "notes": "(g)(1) 'within 25 hours TIS' and (g)(2) 'within 50 hours TIS' state no anchor; recorded as after effective date (EFFECTIVE_DATE) per (f) - interpretation. Military names (Army YOH-6A/OH-6A) dropped. Note the serviceable replacement P/N 369N2640-1/-2 are also in applicability. All before-further-flight items are follow-on to the inspections ((i) conditional on findings, (ii) refinish when no findings)."
+}

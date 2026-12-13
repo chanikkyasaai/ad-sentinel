@@ -1,0 +1,165 @@
+{
+  "frDoc": "2024-21921",
+  "adNumber": "2024-19-11",
+  "effectiveDate": "2024-10-31",
+  "productType": "helicopter",
+  "applicability": {
+    "models": [
+      "R44",
+      "R44 II"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(1)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(ii)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(1)(iii)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)",
+        "initial": [
+          {
+            "amount": 2200,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 12,
+            "unit": "years",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(3)",
+        "initial": [
+          {
+            "amount": 2400,
+            "unit": "hours",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 12,
+            "unit": "years",
+            "basis": "SINCE_NEW"
+          },
+          {
+            "amount": 100,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "LATER",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(4)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(4)(ii)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44 II",
+        "serialNumber": "12345",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "R44 II listed, no serial restriction in (c)"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R22 Beta",
+        "serialNumber": "4001",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "R22 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "R44",
+        "serialNumber": "0003",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "S/N 0003 is outside the (g)(2) yoke-life serial groups, but (c) covers all R44 so (g)(1) still applies"
+    }
+  ],
+  "notes": "(g)(2)/(g)(3) are nested: [2,200 (or 2,400) total hours TIS on yoke P/N C907-1/-2 OR 12 years since first installation of the yoke, whichever FIRST] OR 100 hours TIS after effective date, whichever LATER - flattened here with combinator LATER; SINCE_NEW refers to the yoke, not the helicopter. (g)(2) serial groups: R44 S/N 0002, 0004-9999 except 1140; R44 II S/N 1140, 10001-29999; (g)(3): R44 S/N 30001 and subsequent; both only if no yoke replaced under (g)(1)(ii)/(iii). (g)(4) is an alternative to (g)(2)/(3). bff entries conditional on findings."
+}

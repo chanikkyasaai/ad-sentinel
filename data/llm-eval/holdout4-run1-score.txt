@@ -1,0 +1,26 @@
+{
+ "requirements": 89,
+ "parserCorrect": 65,
+ "parserWrongShown": 13,
+ "parserMissing": 11,
+ "confirmedCorrect": 55,
+ "falseAlarm": 10,
+ "caught": 10,
+ "wrongConfirmed": 3,
+ "llmVerifiedCorrect": 76,
+ "rejectedQuotes": 13,
+ "adsWithLlm": 49
+}
+caught 2019-05178 (g)(1) (DISAGREE)
+caught 2019-05178 (g)(2) (DISAGREE)
+caught 2019-05178 (g)(3) (DISAGREE)
+caught 2020-20374 (g)(1)(i) (DISAGREE)
+caught 2020-20374 (g)(1)(ii) (DISAGREE)
+caught 2020-20374 (g)(1)(iii) (DISAGREE)
+WRONG+AGREED 2022-10952 (g)(3)
+caught 2024-22908 (h)(2) (DISAGREE)
+WRONG+AGREED 2024-22908 (h)(3)(ii)
+caught 2024-22908 (h)(4) (PARSER_ONLY)
+caught 2024-22908 (h)(4)(ii) (PARSER_ONLY)
+caught 2024-24368 (i)(1)(i) (DISAGREE)
+WRONG+AGREED 2024-26919 (g)(1)

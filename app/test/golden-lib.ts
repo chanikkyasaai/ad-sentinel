@@ -23,7 +23,7 @@ export interface Label {
   notes?: string;
 }
 
-export function loadLabels(set: 'labels' | 'holdout' | 'holdout2' | 'holdout3' = 'labels'): Label[] {
+export function loadLabels(set: 'labels' | 'holdout' | 'holdout2' | 'holdout3' | 'holdout4' = 'labels'): Label[] {
   const dir = join(ROOT, 'golden', set);
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')) as Label);
@@ -52,7 +52,7 @@ export interface GoldenReport {
   perAd: { frDoc: string; adNumber: string; modelsOk: boolean; missingModels: string[]; extraModels: string[]; refsMissing: string[]; supersedesOk: boolean; complianceOk: boolean | null; cases: { expected: Verdict; got: Verdict; why: string; reason: string }[] }[];
 }
 
-export function runGolden(set: 'labels' | 'holdout' | 'holdout2' | 'holdout3' = 'labels'): GoldenReport {
+export function runGolden(set: 'labels' | 'holdout' | 'holdout2' | 'holdout3' | 'holdout4' = 'labels'): GoldenReport {
   const labels = loadLabels(set);
   const rep: GoldenReport = { ads: 0, modelsExact: 0, modelPrecision: 0, modelRecall: 0, refsLabelled: 0, refsFound: 0, supersedesExact: 0, complianceLabelled: 0, complianceInitialExact: 0, repeatLabelled: 0, repeatExact: 0, cases: 0, verdictCorrect: 0, unsafeMisses: 0, overCautious: 0, confusion: {}, perAd: [] };
   let tp = 0, fp = 0, fn = 0;

@@ -1,0 +1,28 @@
+{
+  "frDoc": "2024-24758",
+  "adNumber": "2024-19-08",
+  "effectiveDate": "2024-11-29",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["DA 40","DA 40F"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["2009-10-04"],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      { "paragraph": "(h)(1)", "initial": [{"amount":25,"unit":"hours","basis":"EFFECTIVE_DATE"},{"amount":30,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "FIRST", "repeat": [{"amount":110,"unit":"hours","basis":"LAST_DONE"}], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(h)(1)(iv)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true },
+      { "paragraph": "(h)(2)", "initial": [{"amount":2500,"unit":"hours","basis":"EFFECTIVE_DATE"},{"amount":24,"unit":"months","basis":"EFFECTIVE_DATE"}], "initialCombinator": "FIRST", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"DA 40","serialNumber":"40.1100","installedParts":[{"partNumber":"D41-3223-10-00_1","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "DA 40 all S/Ns; affected NLG leg P/N D41-3223-10-00_1 installed" },
+    { "asset": {"kind":"aircraft","model":"DA 42","serialNumber":"42.300","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "DA 42 not listed" },
+    { "asset": {"kind":"aircraft","model":"DA 40F","serialNumber":"40.FC050","installedParts":[{"partNumber":"D41-3223-10-00_2","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "(c) covers all DA 40F S/Ns regardless of parts; with serviceable NLG leg _2 the (h) actions are not triggered but the (i) installation prohibition still applies" }
+  ],
+  "notes": "(c) applicability is model-only, all serials; 'affected part' (NLG leg P/N D41-3223-10-00 or D41-3223-10-00_1) is defined in (g) and gates the (h) actions only, so not put in partNumbers. Model written 'DA 40F' in (c) but 'DA 40 F' in (g)(3)(ii). (h)(1)(iv) replacement before further flight only if cracking found. (h)(2) replacement terminates (h)(1) repeats."
+}

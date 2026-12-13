@@ -81,7 +81,7 @@ export function parseUsDate(s: string): string | undefined {
 export function productTypeFromTitle(title: string): ProductType {
   // The product noun is the LAST one in the title ("Safran Helicopter Engines" -> engines; "Airbus Helicopters" -> helicopters).
   const t = title.toLowerCase();
-  const nouns: [RegExp, ProductType][] = [[/airplanes?\b|aeroplanes?\b/g, 'airplane'], [/helicopters?\b|rotorcraft/g, 'helicopter'], [/engines?\b/g, 'engine'], [/propellers?\b/g, 'propeller'], [/gliders?\b|sailplanes?/g, 'glider'], [/balloons?\b/g, 'balloon']];
+  const nouns: [RegExp, ProductType][] = [[/\b(?:governors?|magnetos?|seats?|harness(?:es)?|altimeters?|transponders?|autopilots?|pumps?|valves?|actuators?|batteries|emergency locator transmitters?|fire extinguishers?|oxygen|displays?|avionics|appliances?|cylinders?|turbochargers?|starter[- ]generators?|wheels?|brakes?|hoses?|fuel (?:controls?|nozzles?)|engine (?:controls?|indicat\w+))\b/g, 'appliance'], [/airplanes?\b|aeroplanes?\b/g, 'airplane'], [/helicopters?\b|rotorcraft/g, 'helicopter'], [/engines?\b/g, 'engine'], [/propellers?\b/g, 'propeller'], [/gliders?\b|sailplanes?/g, 'glider'], [/balloons?\b/g, 'balloon']];
   let best: { at: number; type: ProductType } | undefined;
   for (const [re, type] of nouns) {
     for (const m of t.matchAll(re)) if (!best || (m.index ?? 0) > best.at) best = { at: m.index ?? 0, type };

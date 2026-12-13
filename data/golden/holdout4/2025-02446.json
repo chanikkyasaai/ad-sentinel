@@ -1,0 +1,94 @@
+{
+  "frDoc": "2025-02446",
+  "adNumber": "2025-02-15",
+  "effectiveDate": "2025-03-19",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "340A",
+      "SAAB 340B"
+    ],
+    "serials": {
+      "all": true,
+      "ranges": [],
+      "list": [],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [
+    "2017-21-05"
+  ],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      {
+        "paragraph": "(j)(2)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(j)(3)",
+        "initial": [
+          {
+            "amount": 90,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "SAAB 340B",
+        "serialNumber": "340B-300",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "All SAAB 340B airplanes"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "SAAB 2000",
+        "serialNumber": "2000-010",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "Saab 2000 not listed"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "340A",
+        "serialNumber": "340A-005",
+        "installedParts": [],
+        "modifications": [],
+        "manufactureDate": "1985-06-01"
+      },
+      "expected": "APPLIES",
+      "why": "340A listed (parenthetical SAAB/SF340A dropped); all S/Ns"
+    }
+  ],
+  "notes": "Compliance by reference to EASA AD 2024-0042 (with exceptions). (j)(2) program revision within 90 days after effective date (replaces EASA 12 months). (j)(3) initial tasks at the ALS thresholds or within 90 days after effective date, whichever LATER - only the FAA-stated 90-day term recorded. Retained (g) (airplanes with original CofA on/before Dec 1, 2016): 30 days after Nov 27, 2017 (effective date of AD 2017-21-05), initial tasks at ALM time or that date, whichever later - anchored to a fixed past date that cannot be expressed with the allowed bases (not this AD's effective date), so NOT recorded in requirements; (i) terminates (g)."
+}

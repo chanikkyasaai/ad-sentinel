@@ -1,0 +1,24 @@
+{
+  "frDoc": "2024-08153",
+  "adNumber": "2023-13-07R1",
+  "effectiveDate": "2024-04-18",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["SAAB 340B"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "EASA_AD", "id": "EASA AD 2023-0121" }],
+    "otherConditions": ["SAAB modification 2571 (extended wingtip modification) NOT embodied", "GE Aviation Systems LTD (Dowty Propellers) propellers installed"]
+  },
+  "supersedes": ["2023-13-07"],
+  "compliance": {
+    "byReference": false,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"SAAB 340B","serialNumber":"340B-350","installedParts":[],"modifications":[]}, "expected": "NEEDS_REVIEW", "why": "model listed; applicability narrowed by EASA AD 2023-0121, mod 2571 status and Dowty propeller fit not recorded" },
+    { "asset": {"kind":"aircraft","model":"SAAB 340A","serialNumber":"340A-100","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "SAAB 340A not listed" },
+    { "asset": {"kind":"aircraft","model":"SAAB 340B","serialNumber":"340B-420","installedParts":[],"modifications":["mod 2571"],"effectivityConfirmations":{"EASA AD 2023-0121":"out"}}, "expected": "NOT_APPLICABLE", "why": "mod 2571 embodied (carve-out) and EASA AD 2023-0121 effectivity confirmed out" }
+  ],
+  "notes": "Revision AD 2023-13-07R1 (labelled with R1 suffix). It replaces AD 2023-13-07 and (e) terminates all its requirements; this AD itself imposes no actions or compliance times (no Compliance/Required Actions paragraphs), so requirements is empty. Effectively a rescission-type revision; consider whether it belongs in a compliance test set."
+}

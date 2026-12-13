@@ -1,0 +1,207 @@
+{
+  "frDoc": "2025-19354",
+  "adNumber": "2025-20-11",
+  "effectiveDate": "2025-10-17",
+  "productType": "airplane",
+  "applicability": {
+    "models": [
+      "B200GT",
+      "B200CGT",
+      "B300",
+      "B300C"
+    ],
+    "serials": {
+      "all": false,
+      "ranges": [
+        {
+          "from": "BZ-4",
+          "to": "BZ-9"
+        },
+        {
+          "from": "FL-1173",
+          "to": "FL-1175"
+        },
+        {
+          "from": "FL-1184",
+          "to": "FL-1186"
+        },
+        {
+          "from": "FL-1197",
+          "to": "FL-1202"
+        },
+        {
+          "from": "FL-1220",
+          "to": "FL-1222"
+        },
+        {
+          "from": "FL-1228",
+          "to": "FL-1230"
+        },
+        {
+          "from": "FL-1240",
+          "to": "FL-1242"
+        },
+        {
+          "from": "FL-1249",
+          "to": "FL-1251"
+        },
+        {
+          "from": "FL-1257",
+          "to": "FL-1259"
+        },
+        {
+          "from": "FL-1315",
+          "to": "FL-1317"
+        },
+        {
+          "from": "FM-78",
+          "to": "FM-86"
+        },
+        {
+          "from": "FM-90",
+          "to": "FM-92"
+        },
+        {
+          "from": "FM-96",
+          "to": "FM-107"
+        }
+      ],
+      "list": [
+        "BY-335",
+        "BY-356",
+        "BY-443",
+        "BY-453",
+        "BY-454",
+        "FL-1177",
+        "FL-1181",
+        "FL-1189",
+        "FL-1193",
+        "FL-1210",
+        "FL-1211",
+        "FL-1213",
+        "FL-1218",
+        "FL-1225",
+        "FL-1232",
+        "FL-1233",
+        "FL-1244",
+        "FL-1245",
+        "FL-1253",
+        "FL-1262",
+        "FL-1265",
+        "FL-1266",
+        "FL-1269",
+        "FL-1271",
+        "FL-1275",
+        "FL-1276",
+        "FL-1277",
+        "FL-1280",
+        "FL-1284",
+        "FL-1286",
+        "FL-1287",
+        "FL-1290",
+        "FL-1291",
+        "FL-1293",
+        "FL-1296",
+        "FL-1305",
+        "FL-1310",
+        "FL-1319",
+        "FL-1320",
+        "FM-88",
+        "FM-94",
+        "FM-110"
+      ],
+      "excluded": []
+    },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": false,
+    "requirements": [
+      {
+        "paragraph": "(g)(1)",
+        "initial": [
+          {
+            "amount": 20,
+            "unit": "hours",
+            "basis": "EFFECTIVE_DATE"
+          },
+          {
+            "amount": 30,
+            "unit": "days",
+            "basis": "EFFECTIVE_DATE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      },
+      {
+        "paragraph": "(g)(2)(i)",
+        "initial": [],
+        "initialCombinator": "SINGLE",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": true
+      },
+      {
+        "paragraph": "(g)(2)(ii)",
+        "initial": [
+          {
+            "amount": 200,
+            "unit": "hours",
+            "basis": "LAST_DONE"
+          },
+          {
+            "amount": 12,
+            "unit": "months",
+            "basis": "LAST_DONE"
+          }
+        ],
+        "initialCombinator": "FIRST",
+        "repeat": [],
+        "repeatCombinator": "SINGLE",
+        "beforeFurtherFlight": false
+      }
+    ]
+  },
+  "testCases": [
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "B300",
+        "serialNumber": "FL-1198",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "FL-1198 within FL-1197 through FL-1202"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "B300",
+        "serialNumber": "FL-1176",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "NOT_APPLICABLE",
+      "why": "FL-1176 falls in the gap between FL-1175 and FL-1177"
+    },
+    {
+      "asset": {
+        "kind": "aircraft",
+        "model": "B300C",
+        "serialNumber": "FM-86",
+        "installedParts": [],
+        "modifications": []
+      },
+      "expected": "APPLIES",
+      "why": "FM-86 is the inclusive upper bound of FM-78 through FM-86 (FM-87 is not listed)"
+    }
+  ],
+  "notes": "Serials are per model prefix: BY- = B200GT, BZ- = B200CGT, FL- = B300, FM- = B300C (union stored). (g)(2)(ii) 200 flight hours or 12 months 'of the visual inspection required by (g)(1)' (recorded LAST_DONE), only if one soft + one hard rivet found. (g)(2)(i) before further flight only if two adjacent soft rivets found. Issued as final rule with request for comments."
+}

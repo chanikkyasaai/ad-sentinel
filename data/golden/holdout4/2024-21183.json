@@ -1,0 +1,29 @@
+{
+  "frDoc": "2024-21183",
+  "adNumber": "2024-15-12",
+  "effectiveDate": "2024-10-23",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["SAAB 2000"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": ["2021-26-05"],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      { "paragraph": "(h)(2)", "initial": [{"amount":90,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(h)(3)", "initial": [{"amount":90,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "LATER", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(k)(2)", "initial": [{"amount":90,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false },
+      { "paragraph": "(k)(3)", "initial": [{"amount":90,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "LATER", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"SAAB 2000","serialNumber":"2000-040","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all SAAB 2000 airplanes" },
+    { "asset": {"kind":"aircraft","model":"SAAB 340B","serialNumber":"340B-300","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "SAAB 340B not listed" },
+    { "asset": {"kind":"aircraft","model":"SAAB 2000","serialNumber":"2000-001","installedParts":[],"modifications":[],"effectivityConfirmations":{"EASA AD 2023-0220":"out"}}, "expected": "APPLIES", "why": "EASA ADs define actions only; FAA (c) applies to all SAAB 2000 regardless of EASA effectivity" }
+  ],
+  "notes": "ALS/maintenance-program AD. Actions per EASA AD 2021-0132 (g, retained) and EASA AD 2023-0220 (j, new; terminates g). (h)(2)/(h)(3) 90 days are after February 15, 2022 (effective date of superseded AD 2021-26-05, NOT this AD) - recorded as EFFECTIVE_DATE for lack of a fixed-date basis. (h)(3) and (k)(3): EASA-task thresholds (by reference) or 90 days, whichever later - only the FAA-stated 90-day term recorded, combinator LATER. (k)(2)/(k)(3) are after this AD's effective date."
+}

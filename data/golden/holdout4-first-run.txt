@@ -1,0 +1,119 @@
+ADs: 74
+Model set exact: 61/74 (82.4%)  precision 94.0% recall 82.0%
+By-reference sources found: 9/10 (90.0%)
+Supersedure exact: 70/74 (94.6%)
+Compliance initial terms exact: 33/48 (68.8%)
+Repeat intervals exact: 24/33 (72.7%)
+Verdicts: 187/222 (84.2%)  unsafe misses: 10  over-cautious (review): 25
+Confusion: {
+  'NEEDS_REVIEW->NEEDS_REVIEW': 18,
+  'NOT_APPLICABLE->NEEDS_REVIEW': 14,
+  'NOT_APPLICABLE->NOT_APPLICABLE': 96,
+  'APPLIES->APPLIES': 73,
+  'NEEDS_REVIEW->NOT_APPLICABLE': 3,
+  'APPLIES->NEEDS_REVIEW': 11,
+  'APPLIES->NOT_APPLICABLE': 7
+}
+
+# 2019-05178 2019-05-07 models missing=["TFE73120R","TFE73120AR","TFE73120BR","TFE73140","TFE73140AR","TFE73140BR","TFE73140R"] extra=[] refsMissing=["Honeywell SB TFE731-72-5256, Revision 0, Table 9"] COMPLIANCE
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: TFE731-2 not listed in (c) | engine: no installed-parts data to check P/N 3060287-2
+
+# 2020-18829 2020-18-08
+   NEEDS_REVIEW -> NOT_APPLICABLE | label: P/N A785-31 installed but hose material (orange silicone vs excluded black neoprene, same P/N) is not recorded | engine: Model listed, but serial/configuration excludes this asset
+
+# 2020-20374 2020-18-09 models missing=["ALF502L"] extra=[] COMPLIANCE
+   APPLIES -> NEEDS_REVIEW | label: All ALF502R-5 engines are affected | engine: Model matches; part of the applicability text needs a human reading
+
+# 2020-20930 2020-18-20 models missing=["369A","369D","369E","369FF","369H","369HE","369HM","369HS","500N","600N"] extra=[] COMPLIANCE
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: 369F not listed (369FF is) | engine: Applicability paragraph not machine-readable; review the AD text
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: parts recorded, none of the listed MR blade P/Ns installed | engine: Applicability paragraph not machine-readable; review the AD text
+
+# 2020-21440 2020-19-06 COMPLIANCE
+   APPLIES -> NOT_APPLICABLE | label: Model/serial effectivity confirmed in ASB273C; S/N within 170061-180501 | engine: AD covers propellers, not appliances
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: AD applies to McCauley governors only, not propellers | engine: Applicability paragraph not machine-readable; review the AD text
+   NEEDS_REVIEW -> NOT_APPLICABLE | label: S/N outside 170061-180501, but (c)(2) still captures it if installed after Jan 31, 2017 or install date unknow | engine: AD covers propellers, not appliances
+
+# 2020-25689 2020-24-06
+   APPLIES -> NEEDS_REVIEW | label: listed model with the Tamarack ATLAS STC SA03842NY recorded | engine: Model matches; part of the applicability text needs a human reading
+
+# 2020-26773 2020-25-01 models missing=["F90","6590","65A90","B90","C90","H90","E90","65A901","65A902","65A903","65A904","99","99A","A99","A99A","B99","C99","100","A100","B100"] extra=[]
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: Model C90A not listed (preamble confirms AD does not apply to C90A) | engine: Applicability paragraph not machine-readable; review the AD text
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: A100A is not a listed model (only A100); preamble notes A100A/A100C lack FAA type certificate | engine: Applicability paragraph not machine-readable; review the AD text
+
+# 2021-03478 2021-04-10 COMPLIANCE
+
+# 2021-03499 2021-04-07
+   APPLIES -> NEEDS_REVIEW | label: S/N explicitly listed in (c)(1) | engine: Model matches; part of the applicability text needs a human reading
+
+# 2021-03656 2021-04-12 models missing=["R66"] extra=[] COMPLIANCE
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: R44 not listed | engine: Applicability paragraph not machine-readable; review the AD text
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: parts recorded; D224-4 installed, not D224-3 | engine: Applicability paragraph not machine-readable; review the AD text
+
+# 2021-07422 2021-08-15 models missing=["GMN00962"] extra=[] COMPLIANCE
+   NEEDS_REVIEW -> NOT_APPLICABLE | label: model and P/N match the 011-02571-0( ) family, but installed software version (3.13 or earlier except 3.12.1)  | engine: none of P/N 011-02571-0 recorded as installed
+
+# 2021-07897 2021-09-02
+   APPLIES -> NEEDS_REVIEW | label: S/N explicitly listed in (c)(1) | engine: Model matches; part of the applicability text needs a human reading
+
+# 2021-08100 2021-08-06 SUPERSEDES COMPLIANCE
+   APPLIES -> NEEDS_REVIEW | label: serial in range and excepted A-frame P/Ns recorded as not installed | engine: Model matches; part of the applicability text needs a human reading
+
+# 2021-11443 2021-10-17 COMPLIANCE
+
+# 2021-12043 2021-11-16 SUPERSEDES COMPLIANCE
+
+# 2021-26332 2021-22-11
+   APPLIES -> NOT_APPLICABLE | label: listed model with torque tube P/N 369H7531-11 installed | engine: Model listed, but serial/configuration excludes this asset
+
+# 2021-26964 2021-24-16 COMPLIANCE
+
+# 2021-27408 2021-25-10
+   APPLIES -> NEEDS_REVIEW | label: listed model, listed duct P/N installed | engine: Model matches; part of the applicability text needs a human reading
+
+# 2021-27510 2021-25-11 SUPERSEDES
+
+# 2021-28136 2022-01-04
+   APPLIES -> NEEDS_REVIEW | label: Listed P/N with listed wheel S/N L343550 | engine: Model matches; part of the applicability text needs a human reading
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: P/N matches but wheel S/N L343551 is not in Figure 1 | engine: Model matches; part of the applicability text needs a human reading
+
+# 2022-00748 2022-02-01
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: parts recorded, no listed swashplate P/N installed | engine: Model matches; part of the applicability text needs a human reading
+
+# 2022-10952 2022-11-04
+   APPLIES -> NOT_APPLICABLE | label: Listed forward root fitting installed | engine: Model listed, but serial/configuration excludes this asset
+
+# 2022-11084 2022-10-06 COMPLIANCE
+   APPLIES -> NOT_APPLICABLE | label: listed model with 4th-stage wheel RR30000240 | engine: Model listed, but serial/configuration excludes this asset
+
+# 2022-20914 2022-20-14 models missing=["205B","210","212","412","412CF","412EP"] extra=["205A205B","205A210","205A212","205A412","205A412CF","205A412EP"]
+   APPLIES -> NOT_APPLICABLE | label: Bell 412EP listed, all serials | engine: Model 412EP is not listed
+
+# 2023-03605 2023-03-12 models missing=["JT15D1"] extra=[]
+   APPLIES -> NEEDS_REVIEW | label: Listed model and effectivity confirmed in TCCA AD CF-2022-27 | engine: Model matches; part of the applicability text needs a human reading
+
+# 2023-08624 2023-06-14 models missing=["PW308A","PW308C"] extra=[]
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: serial after PCE-CF0967 | engine: Applicability paragraph not machine-readable; review the AD text
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: PW308A limit is PCE-CE0180 and prior; a CF-prefix serial is outside the PW308A group | engine: Applicability paragraph not machine-readable; review the AD text
+
+# 2023-11136 2023-09-07
+   APPLIES -> NEEDS_REVIEW | label: S-92A with swashplate P/N 92104-15011-043 installed | engine: Model matches; part of the applicability text needs a human reading
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: parts recorded; swashplate dash -044 not affected (only -042/-043) | engine: Model matches; part of the applicability text needs a human reading
+
+# 2023-15634 2023-15-01 COMPLIANCE
+
+# 2023-21631 2023-19-06 models missing=["DHC2MK.I","DHC2MK.II","DHC2MK.III"] extra=["DHC2MK"] SUPERSEDES
+   APPLIES -> NEEDS_REVIEW | label: DHC-2 Mk. I all serial numbers | engine: Listed as series DHC-2 Mk; confirm DHC-2 Mk. I is covered
+   APPLIES -> NEEDS_REVIEW | label: Mk. III (Turbo Beaver) is listed; no serial restriction | engine: Listed as series DHC-2 Mk; confirm DHC-2 Mk. III is covered
+
+# 2023-26636 2023-24-04 COMPLIANCE
+
+# 2024-18580 2024-16-01 models missing=["205B"] extra=["205A205B","205A212","205A412","205A412CF","205A412EP"]
+
+# 2024-22095 2024-19-17 models missing=["205B","210","212"] extra=["205A205B","205A210","205A212"]
+   APPLIES -> NOT_APPLICABLE | label: listed model, listed TT strap P/N, STC SR03408CH recorded | engine: Model 212 is not listed
+   NOT_APPLICABLE -> NEEDS_REVIEW | label: parts recorded, no listed AA- TT strap P/N installed | engine: Model matches; part of the applicability text needs a human reading
+
+# 2024-22908 2024-17-02 models missing=["205B","210"] extra=["205A205B","205A210"]
+   APPLIES -> NOT_APPLICABLE | label: applicability is model-only; nickel-alloy barrel nut or ASB embodiment does not remove the helicopter from sco | engine: Model 210 is not listed
+
+# 2024-26919 2024-23-06 COMPLIANCE

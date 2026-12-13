@@ -1,0 +1,24 @@
+{
+  "frDoc": "2024-27641",
+  "adNumber": "2024-24-02",
+  "effectiveDate": "2024-12-10",
+  "productType": "engine",
+  "applicability": {
+    "models": ["ARRIUS 2F"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "EASA_AD", "id": "EASA AD 2024-0202-E" }],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": {"kind":"engine","model":"ARRIUS 2F","serialNumber":"34500","installedParts":[],"modifications":[],"effectivityConfirmations":{"EASA AD 2024-0202-E":"in"}}, "expected": "APPLIES", "why": "model listed and EASA AD 2024-0202-E effectivity confirmed in" },
+    { "asset": {"kind":"engine","model":"ARRIUS 2R","serialNumber":"52010","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "ARRIUS 2R not listed" },
+    { "asset": {"kind":"engine","model":"ARRIUS 2F","serialNumber":"34600","installedParts":[],"modifications":[]}, "expected": "NEEDS_REVIEW", "why": "model listed but affected engines (FCU serials) identified only in EASA AD 2024-0202-E; no confirmation recorded" }
+  ],
+  "notes": "Applicability and all actions/compliance times by reference to EASA Emergency AD 2024-0202-E; this AD's effective date substituted. No FAA-stated times."
+}

@@ -1,0 +1,24 @@
+{
+  "frDoc": "2025-12332",
+  "adNumber": "2025-13-07",
+  "effectiveDate": "2025-08-06",
+  "productType": "engine",
+  "applicability": {
+    "models": ["ARRIUS 2B2"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": {"kind":"engine","model":"ARRIUS 2B2","serialNumber":"40100","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all ARRIUS 2B2 engines" },
+    { "asset": {"kind":"engine","model":"ARRIUS 2B1","serialNumber":"40050","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "ARRIUS 2B1 not listed" },
+    { "asset": {"kind":"engine","model":"ARRIUS 2B1A","serialNumber":"40060","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "near-miss variant not listed; only 2B2" }
+  ],
+  "notes": "All actions and compliance times per EASA AD 2024-0195R1 with this AD's effective date substituted. No FAA-stated times."
+}

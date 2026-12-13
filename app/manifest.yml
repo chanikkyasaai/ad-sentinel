@@ -19,6 +19,16 @@ modules:
       resolver:
         function: resolver
 
+  jira:dashboardGadget:
+    - key: ad-sentinel-gadget
+      title: AD Sentinel — fleet AD status
+      description: Overdue, due soon and waiting-for-decision airworthiness directives across the fleet.
+      thumbnail: resource:static;icon.svg
+      resource: gadget
+      render: native
+      resolver:
+        function: resolver
+
   jira:issueContext:
     - key: ad-sentinel-issue
       title: Airworthiness directive
@@ -77,6 +87,11 @@ modules:
   sql:
     - key: main
       engine: mysql
+
+  llm:
+    - key: ad-sentinel-llm
+      model:
+        - claude
 
   action:
     - key: fleet-ad-status
@@ -227,6 +242,8 @@ resources:
     path: src/frontend/panel.tsx
   - key: confluence
     path: src/frontend/confluence.tsx
+  - key: gadget
+    path: src/frontend/gadget.tsx
   - key: static
     path: static
   - key: prompts

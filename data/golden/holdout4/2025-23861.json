@@ -1,0 +1,26 @@
+{
+  "frDoc": "2025-23861",
+  "adNumber": "2025-25-13",
+  "effectiveDate": "2026-01-13",
+  "productType": "helicopter",
+  "applicability": {
+    "models": ["A119","AW119 MKII"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      { "paragraph": "(h)(5)", "initial": [], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": true }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"AW119 MKII","serialNumber":"14750","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all AW119 MKII helicopters per (c)" },
+    { "asset": {"kind":"aircraft","model":"AW109SP","serialNumber":"22300","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "AW109SP not listed" },
+    { "asset": {"kind":"aircraft","model":"A119","serialNumber":"14001","installedParts":[{"partNumber":"3072962-01","serialNumber":"","manufactureDate":""}],"modifications":[]}, "expected": "APPLIES", "why": "(c) is model-only; EASA AD 2025-0199 affected engine/FCU/pneumatic-line definitions govern actions, not FAA applicability" }
+  ],
+  "notes": "All actions/compliance times per EASA AD 2025-0199 with this AD's effective date and hours TIS substituted. (h)(5) changes EASA para (5) 300 FH/24 months replacement to 'before further flight' only when required by EASA para (2) (conditional, by reference); otherwise optional terminating action. Pilot may perform acceleration checks ((h)(4)). Part number in test case 3 is illustrative."
+}

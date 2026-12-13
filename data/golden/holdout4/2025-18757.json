@@ -1,0 +1,26 @@
+{
+  "frDoc": "2025-18757",
+  "adNumber": "2025-19-05",
+  "effectiveDate": "2025-10-31",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["DHC-8-401","DHC-8-402"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [{ "kind": "TCCA_AD", "id": "Transport Canada AD CF-2024-10" }],
+    "otherConditions": []
+  },
+  "supersedes": ["2019-16-09"],
+  "compliance": {
+    "byReference": true,
+    "requirements": [
+      { "paragraph": "(h)(6)", "initial": [{"amount":90,"unit":"days","basis":"EFFECTIVE_DATE"}], "initialCombinator": "SINGLE", "repeat": [], "repeatCombinator": "SINGLE", "beforeFurtherFlight": false }
+    ]
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"DHC-8-402","serialNumber":"4100","installedParts":[],"modifications":[],"effectivityConfirmations":{"Transport Canada AD CF-2024-10":"in"}}, "expected": "APPLIES", "why": "model listed and TCCA AD CF-2024-10 effectivity confirmed in" },
+    { "asset": {"kind":"aircraft","model":"DHC-8-315","serialNumber":"600","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "DHC-8-315 (Dash 8-300) not listed" },
+    { "asset": {"kind":"aircraft","model":"DHC-8-401","serialNumber":"4059","installedParts":[],"modifications":[]}, "expected": "NEEDS_REVIEW", "why": "model listed but affected airplanes identified in TCCA AD CF-2024-10; no confirmation recorded (S/N 4059 is a (j) terminating-action boundary, not an applicability limit)" }
+  ],
+  "notes": "Actions/compliance times per TCCA AD CF-2024-10. Only FAA-stated time: (h)(6) permits the repeat inspection of Part I para B / Part II para A to be done within 90 days after this AD's effective date (an allowance, likely 'later of' with the TCCA time - recorded as single 90-day term). (h)(1) substitutes October 9, 2019 for CF-2018-34 date. (j) optional terminating action by S/N groups 4001, 4003-4058 and 4059-4580."
+}

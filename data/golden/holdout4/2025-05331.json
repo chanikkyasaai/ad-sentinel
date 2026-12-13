@@ -1,0 +1,24 @@
+{
+  "frDoc": "2025-05331",
+  "adNumber": "2025-06-09",
+  "effectiveDate": "2025-04-14",
+  "productType": "airplane",
+  "applicability": {
+    "models": ["ERJ 190-300","ERJ 190-400"],
+    "serials": { "all": true, "ranges": [], "list": [], "excluded": [] },
+    "partNumbers": [],
+    "byReference": [],
+    "otherConditions": []
+  },
+  "supersedes": [],
+  "compliance": {
+    "byReference": true,
+    "requirements": []
+  },
+  "testCases": [
+    { "asset": {"kind":"aircraft","model":"ERJ 190-300","serialNumber":"19020010","installedParts":[],"modifications":[]}, "expected": "APPLIES", "why": "all ERJ 190-300 airplanes" },
+    { "asset": {"kind":"aircraft","model":"ERJ 190-100 STD","serialNumber":"19000100","installedParts":[],"modifications":[]}, "expected": "NOT_APPLICABLE", "why": "E1 ERJ 190-100 not listed (only E2 -300/-400)" },
+    { "asset": {"kind":"aircraft","model":"ERJ 190-400","serialNumber":"19030001","installedParts":[],"modifications":[],"effectivityConfirmations":{"ANAC AD 2024-08-01":"out"}}, "expected": "APPLIES", "why": "FAA (c) applies to all ERJ 190-400; ANAC AD referenced only for actions/compliance times, so its effectivity does not narrow scope" }
+  ],
+  "notes": "All actions and compliance times per ANAC AD 2024-08-01; this AD's effective date substituted; ANAC paragraph (d) not adopted. No FAA-stated times. Test case 3 tests that a by-reference compliance document is not treated as an applicability reference."
+}

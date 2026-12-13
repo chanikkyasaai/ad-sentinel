@@ -11,6 +11,7 @@ import { sampleFleet } from './sampleFleet';
 import { createObject, deleteObject, detectAssets, ensureSchema, readObjects, type AssetsSchemaInfo } from './assets';
 import { recordPageBody, upsertRecordPage, deleteRecordPages } from './confluence';
 import { deleteIssues } from './jira';
+import { enqueue } from './jobs';
 
 export const today = () => new Date().toISOString().slice(0, 10);
 
@@ -24,7 +25,7 @@ export async function loadSeedCorpus(): Promise<number> {
 }
 
 /** Bump when the engine changes so stored rule/plan JSON is re-analysed on the next install/upgrade job. */
-export const ENGINE_VERSION = 6;
+export const ENGINE_VERSION = 7;
 
 export async function ensureCorpus(): Promise<void> {
   const s = await getSettings();
@@ -71,6 +72,18 @@ export function computeCells(ctx: Ctx, onlyAd?: string): { cell: MatrixCell; ad:
       const record = carryRecord(analysed, ctx.records, asset.id) as StoredRecord | undefined;
       if (v.verdict === 'NOT_APPLICABLE' && !record) continue;
       const cell = cellFor(analysed, asset, t, record, due, v);
+      // Constrained AI cross-check: if it DISAGREES with the parser on the requirement that drives the due date,
+      // the due point is not trusted -> "Needs due point" with both readings (never a silently wrong date).
+      const gov = cell.projection?.requirement;
+      const rc = gov ? ad.llm?.reconciled.find((r) => r.paragraph === gov) : undefined;
+      if ((rc?.status === 'DISAGREE' || rc?.status === 'PARSER_ONLY') && cell.dueDate && !record?.manualDue && cell.status !== 'COMPLIED' && cell.status !== 'NOT_APPLICABLE') {
+        cell.notes.push(`AI cross-check disagrees on ${gov}: parser read ${[...(rc.parser?.initial ?? []), ...(rc.parser?.repeat ?? []).map((x) => 'repeat ' + x)].join(', ') || 'nothing'}; AI quoted ${[...(rc.llm?.initial ?? []).map((x) => `${x.amount} ${x.unit} ("${x.quote}")`), ...(rc.llm?.repeat ?? []).map((x) => `repeat ${x.amount} ${x.unit} ("${x.quote}")`)].join(', ') || 'nothing'}. Confirm the due point.`);
+        cell.reason = `${cell.reason} — parser and AI cross-check disagree; confirm the due point`;
+        cell.status = 'REVIEW';
+        cell.reviewKind = 'DUE_POINT';
+      } else if (rc?.status === 'AGREE') {
+        cell.notes.push(`AI cross-check agrees on ${gov} (quoted from the AD text).`);
+      }
       out.push({ cell, ad, asset, verdict: v, record });
     }
   }
@@ -285,6 +298,7 @@ export async function importStored(s: StoredAd, source: 'api' | 'manual', actor:
   const ctx = await load();
   const rows = computeCells(ctx, s.adNumber);
   const affected = rows.filter((r) => r.verdict.verdict !== 'NOT_APPLICABLE').map((r) => ({ tail: r.asset.tail, assetId: r.asset.id, verdict: r.verdict.verdict, reason: r.verdict.reason }));
+  await enqueue('llm-check', { adNumber: s.adNumber }).catch(() => undefined);
   await logEvent(source === 'api' ? 'import' : 'import-manual', s.adNumber, `Imported AD ${s.adNumber}: ${affected.length} fleet item(s) affected or needing review`, actor);
   return { adNumber: s.adNumber, affected };
 }

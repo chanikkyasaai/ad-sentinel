@@ -79,6 +79,7 @@ export function partMatches(pn: string, pattern: string): boolean {
   const norm = (x: string) => x.toUpperCase().replace(/\s+/g, '');
   const p = norm(pattern);
   const v = norm(pn);
+  if (p.endsWith('*')) return v.startsWith(p.slice(0, -1)); // family "011-02571-0( )"
   if (/X{2,}|Y{2,}/.test(p)) {
     const re = new RegExp('^' + p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/X|Y/g, '[A-Z0-9]') + '$');
     return re.test(v);
@@ -226,7 +227,14 @@ export function evaluateMachine(rule: ApplicabilityRule, asset: Asset): Applicab
   if (best.verdict === 'NOT_APPLICABLE') return done('NOT_APPLICABLE', best.reason);
 
   // Global conditions (e.g. "(2) This AD does not apply if ...").
+  const groupPns = new Set(rule.groups.flatMap((g) => g.conditions.filter((c) => !c.exclusion).flatMap((c) => c.partNumbers ?? [])).map((p) => p.toUpperCase()));
   for (const c of rule.conditions) {
+    if (c.exclusion && c.partNumbers?.length && c.partNumbers.every((p) => groupPns.has(p.toUpperCase()))) {
+      spans.push(c.span);
+      trace.push({ check: `exclusion: ${c.kind}`, result: 'unknown', detail: `the exclusion names the same P/N (${c.partNumbers.join(', ')}); the distinguishing feature is not in the asset record`, span: c.span });
+      if (best.verdict === 'APPLIES') best = { verdict: 'NEEDS_REVIEW', reason: 'Included and excluded parts share a P/N; confirm which one is installed' };
+      continue;
+    }
     const r = evalCondition(asset, c);
     spans.push(c.span);
     trace.push({ check: c.exclusion ? `exclusion: ${c.kind}` : `condition: ${c.kind}`, result: tri2res(r.result), detail: r.detail, span: c.span });
@@ -295,7 +303,29 @@ function evalGroup(rule: ApplicabilityRule, g: ApplicabilityGroup, asset: Asset,
   if (s.result === 'no') return { verdict: 'NOT_APPLICABLE', reason: s.detail };
   let verdict: Verdict = s.result === 'unknown' ? 'NEEDS_REVIEW' : 'APPLIES';
   let reason = s.result === 'unknown' ? s.detail : `${asset.model} S/N ${asset.serialNumber} is in scope`;
-  for (const c of g.conditions) {
+  // Alternative part lists: satisfied if ANY is installed; unknown if none is but data is missing; no only if all are no.
+  const partConds = g.conditions.filter((c) => !c.exclusion && c.partNumbers?.length);
+  const others = partConds.length > 1 ? g.conditions.filter((c) => !partConds.includes(c)) : g.conditions;
+  if (partConds.length > 1) {
+    const results = partConds.map((c) => ({ c, r: evalCondition(asset, c) }));
+    results.forEach(({ c, r }) => { spans.push(c.span); trace.push({ check: `${label}: condition (any of) ${c.kind}`, result: tri2res(r.result), detail: r.detail, span: c.span }); });
+    const yes = results.find((x) => x.r.result === 'yes');
+    if (!yes) {
+      if (results.every((x) => x.r.result === 'no')) return { verdict: 'NOT_APPLICABLE', reason: 'none of the listed part numbers is recorded as installed' };
+      verdict = 'NEEDS_REVIEW';
+      reason = results.find((x) => x.r.result === 'unknown')!.r.detail;
+    }
+  }
+  const inclusionPns = new Set(g.conditions.filter((c) => !c.exclusion).flatMap((c) => c.partNumbers ?? []).map((p) => p.toUpperCase()));
+  for (const c of others) {
+    // An exclusion naming the SAME P/N as the inclusion is distinguished by something else (e.g. hose material): undecidable from P/N.
+    if (c.exclusion && c.partNumbers?.length && c.partNumbers.every((p) => inclusionPns.has(p.toUpperCase()))) {
+      spans.push(c.span);
+      trace.push({ check: `${label}: exclusion ${c.kind}`, result: 'unknown', detail: `the exclusion names the same P/N (${c.partNumbers.join(', ')}); the distinguishing feature is not in the asset record` , span: c.span });
+      verdict = 'NEEDS_REVIEW';
+      reason = 'Included and excluded parts share a P/N; confirm which one is installed';
+      continue;
+    }
     const r = evalCondition(asset, c);
     spans.push(c.span);
     trace.push({ check: `${label}: ${c.exclusion ? 'exclusion' : 'condition'} ${c.kind}`, result: tri2res(r.result), detail: r.detail, span: c.span });
